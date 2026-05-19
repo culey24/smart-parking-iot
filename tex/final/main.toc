@@ -1,83 +1,267 @@
-\contentsline {section}{\numberline {1}Activity Diagram}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}UC 1.1 - Enter Parking (Learners/Faculty)}{5}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}UC 1.2 - Enter Parking (Temporary Visitors)}{6}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}UC 1.3 - Exit Parking (Learners/Faculty)}{6}{subsection.1.3}%
-\contentsline {subsection}{\numberline {1.4}UC 1.4 - Exit Parking (Temporary Visitors)}{7}{subsection.1.4}%
-\contentsline {subsection}{\numberline {1.5}UC 1.5 - Manual Barrier Control}{7}{subsection.1.5}%
-\contentsline {subsection}{\numberline {1.6}UC 1.6 - Handle Lost Temporary Card}{8}{subsection.1.6}%
-\contentsline {subsection}{\numberline {1.7}UC 1.7 - Handle Lost Main User Card}{8}{subsection.1.7}%
-\contentsline {subsection}{\numberline {1.8}UC 1.8 - Handle Parking Full State}{9}{subsection.1.8}%
-\contentsline {subsection}{\numberline {1.9}UC 2.1 - Parking with Signage Guidance}{10}{subsection.1.9}%
-\contentsline {subsection}{\numberline {1.10}UC 2.2 - View \& Manage Parking Availability}{11}{subsection.1.10}%
-\contentsline {subsection}{\numberline {1.11}UC 2.3 - IoT Device \& Layout Mapping}{13}{subsection.1.11}%
-\contentsline {subsection}{\numberline {1.12}UC 2.4 - Infrastructure Alert Handling}{14}{subsection.1.12}%
-\contentsline {subsection}{\numberline {1.13}UC 2.5 - Personal Info \& Parking History}{15}{subsection.1.13}%
-\contentsline {subsection}{\numberline {1.14}UC 3.1 - Periodic Parking Fee Payment}{16}{subsection.1.14}%
-\contentsline {subsection}{\numberline {1.15}UC 3.2 - Temporary Visitor Fee Payment}{16}{subsection.1.15}%
-\contentsline {subsection}{\numberline {1.16}UC 3.3 - Pricing Policy Configuration}{17}{subsection.1.16}%
-\contentsline {subsection}{\numberline {1.17}UC 3.4 - View Billing History}{17}{subsection.1.17}%
-\contentsline {subsection}{\numberline {1.18}UC 3.5 - Overall Financial Reporting}{18}{subsection.1.18}%
-\contentsline {subsection}{\numberline {1.19}UC 3.6 - Payment Issue Reporting}{18}{subsection.1.19}%
-\contentsline {subsection}{\numberline {1.20}UC 3.7 - Financial Data Reconciliation}{19}{subsection.1.20}%
-\contentsline {subsection}{\numberline {1.21}UC 4.1 - Web Authentication (SSO)}{21}{subsection.1.21}%
-\contentsline {subsection}{\numberline {1.22}UC 4.2 - User \& Session Management}{23}{subsection.1.22}%
-\contentsline {subsection}{\numberline {1.23}UC 4.3 - Role-Based Access Control (RBAC)}{25}{subsection.1.23}%
-\contentsline {subsection}{\numberline {1.24}UC 4.4 - System Audit Logging}{27}{subsection.1.24}%
-\contentsline {subsection}{\numberline {1.25}UC 4.5 - System Statistics Monitoring}{29}{subsection.1.25}%
-\contentsline {subsection}{\numberline {1.26}UC 4.6 - IoT Device List Management}{31}{subsection.1.26}%
-\contentsline {subsection}{\numberline {1.27}UC 4.7 - System Settings Configuration}{33}{subsection.1.27}%
-\contentsline {section}{\numberline {2}Sequence Diagram}{34}{section.2}%
-\contentsline {subsection}{\numberline {2.1}UC 1.1 - Enter Parking (Learners/Faculty)}{34}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}UC 1.2 - Enter Parking (Temporary Visitors)}{35}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}UC 1.3 - Exit Parking (Learners/Faculty)}{36}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}UC 1.4 - Exit Parking (Temporary Visitors)}{37}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}UC 1.5 - Manual Barrier Control}{38}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}UC 1.6 - Handle Lost Temporary Card}{39}{subsection.2.6}%
-\contentsline {subsection}{\numberline {2.7}UC 1.7 - Handle Lost Main User Card}{40}{subsection.2.7}%
-\contentsline {subsection}{\numberline {2.8}UC 1.8 - Handle Parking Full State}{41}{subsection.2.8}%
-\contentsline {subsection}{\numberline {2.9}UC 2.1 - Parking with Signage Guidance}{42}{subsection.2.9}%
-\contentsline {subsection}{\numberline {2.10}UC 2.2 - View \& Manage Parking Availability}{43}{subsection.2.10}%
-\contentsline {subsection}{\numberline {2.11}UC 2.3 - IoT Device \& Layout Mapping}{44}{subsection.2.11}%
-\contentsline {subsection}{\numberline {2.12}UC 2.4 - Infrastructure Alert Handling}{45}{subsection.2.12}%
-\contentsline {subsection}{\numberline {2.13}UC 2.5 - Personal Info \& Parking History}{46}{subsection.2.13}%
-\contentsline {subsection}{\numberline {2.14}UC 3.1 - Periodic Parking Fee Payment}{48}{subsection.2.14}%
-\contentsline {subsection}{\numberline {2.15}UC 3.2 - Temporary Visitor Fee Payment}{49}{subsection.2.15}%
-\contentsline {subsection}{\numberline {2.16}UC 3.3 - Pricing Policy Configuration}{51}{subsection.2.16}%
-\contentsline {subsection}{\numberline {2.17}UC 3.4 - View Billing History}{52}{subsection.2.17}%
-\contentsline {subsection}{\numberline {2.18}UC 3.5 - Overall Financial Reporting}{53}{subsection.2.18}%
-\contentsline {subsection}{\numberline {2.19}UC 3.6 - Payment Issue Reporting}{54}{subsection.2.19}%
-\contentsline {subsection}{\numberline {2.20}UC 3.7 - Financial Data Reconciliation}{55}{subsection.2.20}%
-\contentsline {subsection}{\numberline {2.21}UC 4.1 - Web Authentication (SSO)}{56}{subsection.2.21}%
-\contentsline {subsection}{\numberline {2.22}UC 4.2 - User \& Session Management}{57}{subsection.2.22}%
-\contentsline {subsection}{\numberline {2.23}UC 4.3 - Role-Based Access Control (RBAC)}{58}{subsection.2.23}%
-\contentsline {subsection}{\numberline {2.24}UC 4.4 - System Audit Logging}{59}{subsection.2.24}%
-\contentsline {subsection}{\numberline {2.25}UC 4.5 - System Statistics Monitoring}{60}{subsection.2.25}%
-\contentsline {subsection}{\numberline {2.26}UC 4.6 - IoT Device List Management}{61}{subsection.2.26}%
-\contentsline {subsection}{\numberline {2.27}UC 4.7 - System Settings Configuration}{62}{subsection.2.27}%
-\contentsline {section}{\numberline {3}State-chart Diagram}{63}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Gateway State Diagram}{63}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Parking Session State Diagram}{64}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Parking Slot State Diagram}{64}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}IoT Device State Diagram}{65}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Temporary Card State Diagram}{66}{subsection.3.5}%
-\contentsline {section}{\numberline {4}UI Mockup}{67}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Login Screen}{67}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Main User Dashboard}{67}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Parking History}{68}{subsection.4.3}%
-\contentsline {subsection}{\numberline {4.4}Billing History}{68}{subsection.4.4}%
-\contentsline {subsection}{\numberline {4.5}Personal Info}{69}{subsection.4.5}%
-\contentsline {subsection}{\numberline {4.6}Live Parking Monitoring}{69}{subsection.4.6}%
-\contentsline {subsection}{\numberline {4.7}Gateway Dashboard}{70}{subsection.4.7}%
-\contentsline {subsection}{\numberline {4.8}Gateway Entry Screen}{70}{subsection.4.8}%
-\contentsline {subsection}{\numberline {4.9}Gateway Exit Screen}{71}{subsection.4.9}%
-\contentsline {subsection}{\numberline {4.10}Card Processing}{71}{subsection.4.10}%
-\contentsline {subsection}{\numberline {4.11}Financial Analysis}{72}{subsection.4.11}%
-\contentsline {subsection}{\numberline {4.12}System Statistics}{72}{subsection.4.12}%
-\contentsline {subsection}{\numberline {4.13}Pricing Policy Configuration}{73}{subsection.4.13}%
-\contentsline {subsection}{\numberline {4.14}Financial Reconciliation Screen}{73}{subsection.4.14}%
-\contentsline {subsection}{\numberline {4.15}Admin Dashboard}{74}{subsection.4.15}%
-\contentsline {subsection}{\numberline {4.16}Layout Mapping}{74}{subsection.4.16}%
-\contentsline {subsection}{\numberline {4.17}IoT Devices List}{75}{subsection.4.17}%
-\contentsline {subsection}{\numberline {4.18}User Management \& Permissions}{75}{subsection.4.18}%
-\contentsline {subsection}{\numberline {4.19}Audit Log}{76}{subsection.4.19}%
-\contentsline {subsection}{\numberline {4.20}System Configuration}{76}{subsection.4.20}%
+\contentsline {part}{I\hspace {1em}Submission 1: Requirements}{1}{part.1}%
+\contentsline {section}{\numberline {1}Overview}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Project Description}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Stakeholders}{1}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Objective \& Scope}{2}{subsection.1.3}%
+\contentsline {subsubsection}{\numberline {1.3.1}Objective}{2}{subsubsection.1.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.2}Scope}{3}{subsubsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.4}User Stories}{4}{subsection.1.4}%
+\contentsline {section}{\numberline {2}Requirements}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Functional Requirements}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Non-Functional Requirements}{7}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Use-case diagram \& Use-case detail}{9}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Module 1: Access Control}{9}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Use Case 1.1}{11}{subsubsection.3.1.1}%
+\contentsline {subsubsection}{\numberline {3.1.2}Use Case 1.2}{13}{subsubsection.3.1.2}%
+\contentsline {subsubsection}{\numberline {3.1.3}Use Case 1.3}{15}{subsubsection.3.1.3}%
+\contentsline {subsubsection}{\numberline {3.1.4}Use Case 1.4}{17}{subsubsection.3.1.4}%
+\contentsline {subsubsection}{\numberline {3.1.5}Use Case 1.5}{19}{subsubsection.3.1.5}%
+\contentsline {subsubsection}{\numberline {3.1.6}Use Case 1.6}{21}{subsubsection.3.1.6}%
+\contentsline {subsubsection}{\numberline {3.1.7}Use Case 1.7}{23}{subsubsection.3.1.7}%
+\contentsline {subsubsection}{\numberline {3.1.8}Use Case 1.8}{24}{subsubsection.3.1.8}%
+\contentsline {subsection}{\numberline {3.2}Module 2: Monitoring \& Guidance}{25}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Use Case 2.1}{26}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Use Case 2.2}{28}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}Use Case 2.3}{30}{subsubsection.3.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.4}Use Case 2.4}{32}{subsubsection.3.2.4}%
+\contentsline {subsubsection}{\numberline {3.2.5}Use Case 2.5}{34}{subsubsection.3.2.5}%
+\contentsline {subsection}{\numberline {3.3}Module 3: Billing \& Payment}{36}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Use Case 3.1}{37}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Use Case 3.2}{39}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Use Case 3.3}{41}{subsubsection.3.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.4}Use Case 3.4}{43}{subsubsection.3.3.4}%
+\contentsline {subsubsection}{\numberline {3.3.5}Use Case 3.5}{45}{subsubsection.3.3.5}%
+\contentsline {subsubsection}{\numberline {3.3.6}Use Case 3.6}{47}{subsubsection.3.3.6}%
+\contentsline {subsubsection}{\numberline {3.3.7}Use Case 3.7}{49}{subsubsection.3.3.7}%
+\contentsline {subsection}{\numberline {3.4}Module 4: System \& Admin}{51}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}Use Case 4.1}{51}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Use Case 4.2}{53}{subsubsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.3}Use Case 4.3}{55}{subsubsection.3.4.3}%
+\contentsline {subsubsection}{\numberline {3.4.4}Use Case 4.4}{57}{subsubsection.3.4.4}%
+\contentsline {subsubsection}{\numberline {3.4.5}Use Case 4.5}{59}{subsubsection.3.4.5}%
+\contentsline {subsubsection}{\numberline {3.4.6}Use Case 4.6}{61}{subsubsection.3.4.6}%
+\contentsline {subsubsection}{\numberline {3.4.7}Use Case 4.7}{63}{subsubsection.3.4.7}%
+\contentsline {part}{II\hspace {1em}Submission 2: Diagrams and UI Design}{65}{part.2}%
+\contentsline {section}{\numberline {4}Activity Diagram}{65}{section.4}%
+\contentsline {subsection}{\numberline {4.1}UC 1.1 - Enter Parking (Learners/Faculty)}{65}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}UC 1.2 - Enter Parking (Temporary Visitors)}{66}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}UC 1.3 - Exit Parking (Learners/Faculty)}{66}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}UC 1.4 - Exit Parking (Temporary Visitors)}{67}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}UC 1.5 - Manual Barrier Control}{67}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}UC 1.6 - Handle Lost Temporary Card}{68}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}UC 1.7 - Handle Lost Main User Card}{68}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}UC 1.8 - Handle Parking Full State}{69}{subsection.4.8}%
+\contentsline {subsection}{\numberline {4.9}UC 2.1 - Parking with Signage Guidance}{70}{subsection.4.9}%
+\contentsline {subsection}{\numberline {4.10}UC 2.2 - View \& Manage Parking Availability}{71}{subsection.4.10}%
+\contentsline {subsection}{\numberline {4.11}UC 2.3 - IoT Device \& Layout Mapping}{73}{subsection.4.11}%
+\contentsline {subsection}{\numberline {4.12}UC 2.4 - Infrastructure Alert Handling}{74}{subsection.4.12}%
+\contentsline {subsection}{\numberline {4.13}UC 2.5 - Personal Info \& Parking History}{75}{subsection.4.13}%
+\contentsline {subsection}{\numberline {4.14}UC 3.1 - Periodic Parking Fee Payment}{76}{subsection.4.14}%
+\contentsline {subsection}{\numberline {4.15}UC 3.2 - Temporary Visitor Fee Payment}{76}{subsection.4.15}%
+\contentsline {subsection}{\numberline {4.16}UC 3.3 - Pricing Policy Configuration}{77}{subsection.4.16}%
+\contentsline {subsection}{\numberline {4.17}UC 3.4 - View Billing History}{77}{subsection.4.17}%
+\contentsline {subsection}{\numberline {4.18}UC 3.5 - Overall Financial Reporting}{78}{subsection.4.18}%
+\contentsline {subsection}{\numberline {4.19}UC 3.6 - Payment Issue Reporting}{78}{subsection.4.19}%
+\contentsline {subsection}{\numberline {4.20}UC 3.7 - Financial Data Reconciliation}{79}{subsection.4.20}%
+\contentsline {subsection}{\numberline {4.21}UC 4.1 - Web Authentication (SSO)}{81}{subsection.4.21}%
+\contentsline {subsection}{\numberline {4.22}UC 4.2 - User \& Session Management}{83}{subsection.4.22}%
+\contentsline {subsection}{\numberline {4.23}UC 4.3 - Role-Based Access Control (RBAC)}{85}{subsection.4.23}%
+\contentsline {subsection}{\numberline {4.24}UC 4.4 - System Audit Logging}{87}{subsection.4.24}%
+\contentsline {subsection}{\numberline {4.25}UC 4.5 - System Statistics Monitoring}{89}{subsection.4.25}%
+\contentsline {subsection}{\numberline {4.26}UC 4.6 - IoT Device List Management}{91}{subsection.4.26}%
+\contentsline {subsection}{\numberline {4.27}UC 4.7 - System Settings Configuration}{93}{subsection.4.27}%
+\contentsline {section}{\numberline {5}Sequence Diagram}{94}{section.5}%
+\contentsline {subsection}{\numberline {5.1}UC 1.1 - Enter Parking (Learners/Faculty)}{94}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}UC 1.2 - Enter Parking (Temporary Visitors)}{95}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}UC 1.3 - Exit Parking (Learners/Faculty)}{96}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}UC 1.4 - Exit Parking (Temporary Visitors)}{97}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}UC 1.5 - Manual Barrier Control}{98}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}UC 1.6 - Handle Lost Temporary Card}{99}{subsection.5.6}%
+\contentsline {subsection}{\numberline {5.7}UC 1.7 - Handle Lost Main User Card}{100}{subsection.5.7}%
+\contentsline {subsection}{\numberline {5.8}UC 1.8 - Handle Parking Full State}{101}{subsection.5.8}%
+\contentsline {subsection}{\numberline {5.9}UC 2.1 - Parking with Signage Guidance}{102}{subsection.5.9}%
+\contentsline {subsection}{\numberline {5.10}UC 2.2 - View \& Manage Parking Availability}{103}{subsection.5.10}%
+\contentsline {subsection}{\numberline {5.11}UC 2.3 - IoT Device \& Layout Mapping}{104}{subsection.5.11}%
+\contentsline {subsection}{\numberline {5.12}UC 2.4 - Infrastructure Alert Handling}{105}{subsection.5.12}%
+\contentsline {subsection}{\numberline {5.13}UC 2.5 - Personal Info \& Parking History}{106}{subsection.5.13}%
+\contentsline {subsection}{\numberline {5.14}UC 3.1 - Periodic Parking Fee Payment}{108}{subsection.5.14}%
+\contentsline {subsection}{\numberline {5.15}UC 3.2 - Temporary Visitor Fee Payment}{109}{subsection.5.15}%
+\contentsline {subsection}{\numberline {5.16}UC 3.3 - Pricing Policy Configuration}{111}{subsection.5.16}%
+\contentsline {subsection}{\numberline {5.17}UC 3.4 - View Billing History}{112}{subsection.5.17}%
+\contentsline {subsection}{\numberline {5.18}UC 3.5 - Overall Financial Reporting}{113}{subsection.5.18}%
+\contentsline {subsection}{\numberline {5.19}UC 3.6 - Payment Issue Reporting}{114}{subsection.5.19}%
+\contentsline {subsection}{\numberline {5.20}UC 3.7 - Financial Data Reconciliation}{115}{subsection.5.20}%
+\contentsline {subsection}{\numberline {5.21}UC 4.1 - Web Authentication (SSO)}{116}{subsection.5.21}%
+\contentsline {subsection}{\numberline {5.22}UC 4.2 - User \& Session Management}{117}{subsection.5.22}%
+\contentsline {subsection}{\numberline {5.23}UC 4.3 - Role-Based Access Control (RBAC)}{118}{subsection.5.23}%
+\contentsline {subsection}{\numberline {5.24}UC 4.4 - System Audit Logging}{119}{subsection.5.24}%
+\contentsline {subsection}{\numberline {5.25}UC 4.5 - System Statistics Monitoring}{120}{subsection.5.25}%
+\contentsline {subsection}{\numberline {5.26}UC 4.6 - IoT Device List Management}{121}{subsection.5.26}%
+\contentsline {subsection}{\numberline {5.27}UC 4.7 - System Settings Configuration}{122}{subsection.5.27}%
+\contentsline {section}{\numberline {6}State-chart Diagram}{123}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Gateway State Diagram}{123}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Parking Session State Diagram}{124}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Parking Slot State Diagram}{124}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}IoT Device State Diagram}{125}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Temporary Card State Diagram}{126}{subsection.6.5}%
+\contentsline {section}{\numberline {7}UI Mockup}{127}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Login Screen}{127}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Main User Dashboard}{127}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Parking History}{128}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Billing History}{128}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Personal Info}{129}{subsection.7.5}%
+\contentsline {subsection}{\numberline {7.6}Live Parking Monitoring}{129}{subsection.7.6}%
+\contentsline {subsection}{\numberline {7.7}Gateway Dashboard}{130}{subsection.7.7}%
+\contentsline {subsection}{\numberline {7.8}Gateway Entry Screen}{130}{subsection.7.8}%
+\contentsline {subsection}{\numberline {7.9}Gateway Exit Screen}{131}{subsection.7.9}%
+\contentsline {subsection}{\numberline {7.10}Card Processing}{131}{subsection.7.10}%
+\contentsline {subsection}{\numberline {7.11}Financial Analysis}{132}{subsection.7.11}%
+\contentsline {subsection}{\numberline {7.12}System Statistics}{132}{subsection.7.12}%
+\contentsline {subsection}{\numberline {7.13}Pricing Policy Configuration}{133}{subsection.7.13}%
+\contentsline {subsection}{\numberline {7.14}Financial Reconciliation Screen}{133}{subsection.7.14}%
+\contentsline {subsection}{\numberline {7.15}Admin Dashboard}{134}{subsection.7.15}%
+\contentsline {subsection}{\numberline {7.16}Layout Mapping}{134}{subsection.7.16}%
+\contentsline {subsection}{\numberline {7.17}IoT Devices List}{135}{subsection.7.17}%
+\contentsline {subsection}{\numberline {7.18}User Management \& Permissions}{135}{subsection.7.18}%
+\contentsline {subsection}{\numberline {7.19}Audit Log}{136}{subsection.7.19}%
+\contentsline {subsection}{\numberline {7.20}System Configuration}{136}{subsection.7.20}%
+\contentsline {part}{III\hspace {1em}Submission 3: System Design}{137}{part.3}%
+\contentsline {section}{\numberline {8}Deployment View}{137}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Deployment Architecture}{137}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Technology Stack}{138}{subsection.8.2}%
+\contentsline {subsubsection}{\numberline {8.2.1}Frontend Technologies}{138}{subsubsection.8.2.1}%
+\contentsline {paragraph}{React 18 and Vite}{138}{section*.2}%
+\contentsline {paragraph}{Tailwind CSS}{138}{section*.3}%
+\contentsline {paragraph}{TypeScript}{138}{section*.4}%
+\contentsline {subsubsection}{\numberline {8.2.2}Backend Technologies}{139}{subsubsection.8.2.2}%
+\contentsline {paragraph}{Node.js}{139}{section*.5}%
+\contentsline {paragraph}{Express}{139}{section*.6}%
+\contentsline {paragraph}{MongoDB}{139}{section*.7}%
+\contentsline {paragraph}{Mongoose}{140}{section*.8}%
+\contentsline {subsubsection}{\numberline {8.2.3}Infrastructure and DevOps}{140}{subsubsection.8.2.3}%
+\contentsline {paragraph}{Docker Containerization}{140}{section*.9}%
+\contentsline {paragraph}{Version Control and GitHub}{140}{section*.10}%
+\contentsline {paragraph}{GitHub Actions CI/CD}{140}{section*.11}%
+\contentsline {subsubsection}{\numberline {8.2.4}Supporting Technologies}{141}{subsubsection.8.2.4}%
+\contentsline {paragraph}{TypeScript (Backend)}{141}{section*.12}%
+\contentsline {paragraph}{JWT (JSON Web Tokens)}{141}{section*.13}%
+\contentsline {paragraph}{Pino}{141}{section*.14}%
+\contentsline {paragraph}{Jest and Vitest}{141}{section*.15}%
+\contentsline {paragraph}{ESLint}{141}{section*.16}%
+\contentsline {subsubsection}{\numberline {8.2.5}Moreover APIs}{141}{subsubsection.8.2.5}%
+\contentsline {subsection}{\numberline {8.3}Business Flow Integration}{142}{subsection.8.3}%
+\contentsline {subsubsection}{\numberline {8.3.1}Authentication Flow}{142}{subsubsection.8.3.1}%
+\contentsline {subsubsection}{\numberline {8.3.2}Billing and Payment Flow}{142}{subsubsection.8.3.2}%
+\contentsline {subsubsection}{\numberline {8.3.3}IoT Data Flow (Planned)}{142}{subsubsection.8.3.3}%
+\contentsline {subsection}{\numberline {8.4}Security Considerations}{143}{subsection.8.4}%
+\contentsline {subsubsection}{\numberline {8.4.1}Data Protection}{143}{subsubsection.8.4.1}%
+\contentsline {subsubsection}{\numberline {8.4.2}Network Security}{143}{subsubsection.8.4.2}%
+\contentsline {subsection}{\numberline {8.5}Scalability and Performance}{143}{subsection.8.5}%
+\contentsline {subsubsection}{\numberline {8.5.1}Frontend Scaling}{143}{subsubsection.8.5.1}%
+\contentsline {subsubsection}{\numberline {8.5.2}Backend Scaling}{143}{subsubsection.8.5.2}%
+\contentsline {subsubsection}{\numberline {8.5.3}Database Scaling}{144}{subsubsection.8.5.3}%
+\contentsline {section}{\numberline {9}Development/Implementation View}{144}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Architecture Overview}{144}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Technology Stack}{145}{subsection.9.2}%
+\contentsline {subsubsection}{\numberline {9.2.1}Backend Technology Stack}{145}{subsubsection.9.2.1}%
+\contentsline {subsubsection}{\numberline {9.2.2}Frontend Technology Stack}{145}{subsubsection.9.2.2}%
+\contentsline {subsection}{\numberline {9.3}Package Structure}{146}{subsection.9.3}%
+\contentsline {subsubsection}{\numberline {9.3.1}Backend Package Structure}{146}{subsubsection.9.3.1}%
+\contentsline {subsubsection}{\numberline {9.3.2}Frontend Package Structure}{147}{subsubsection.9.3.2}%
+\contentsline {subsection}{\numberline {9.4}Data Flow Architecture}{147}{subsection.9.4}%
+\contentsline {subsubsection}{\numberline {9.4.1}Authentication Flow}{147}{subsubsection.9.4.1}%
+\contentsline {subsubsection}{\numberline {9.4.2}Parking Session Flow}{148}{subsubsection.9.4.2}%
+\contentsline {subsubsection}{\numberline {9.4.3}Billing and Payment Flow}{148}{subsubsection.9.4.3}%
+\contentsline {subsection}{\numberline {9.5}Component Relationships}{148}{subsection.9.5}%
+\contentsline {subsubsection}{\numberline {9.5.1}Backend Component Dependencies}{148}{subsubsection.9.5.1}%
+\contentsline {subsubsection}{\numberline {9.5.2}Frontend Component Dependencies}{149}{subsubsection.9.5.2}%
+\contentsline {subsection}{\numberline {9.6}Design Patterns}{149}{subsection.9.6}%
+\contentsline {subsubsection}{\numberline {9.6.1}Backend Patterns}{149}{subsubsection.9.6.1}%
+\contentsline {subsubsection}{\numberline {9.6.2}Frontend Patterns}{149}{subsubsection.9.6.2}%
+\contentsline {subsection}{\numberline {9.7}Development Workflow}{150}{subsection.9.7}%
+\contentsline {subsubsection}{\numberline {9.7.1}Backend Development}{150}{subsubsection.9.7.1}%
+\contentsline {subsubsection}{\numberline {9.7.2}Frontend Development}{150}{subsubsection.9.7.2}%
+\contentsline {section}{\numberline {10}Class Diagram}{150}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Class Diagram Overview}{151}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Domain Model Classes}{151}{subsection.10.2}%
+\contentsline {subsubsection}{\numberline {10.2.1}Core Entities}{151}{subsubsection.10.2.1}%
+\contentsline {subsubsection}{\numberline {10.2.2}IoT and Infrastructure}{152}{subsubsection.10.2.2}%
+\contentsline {subsubsection}{\numberline {10.2.3}Business Entities}{152}{subsubsection.10.2.3}%
+\contentsline {subsubsection}{\numberline {10.2.4}Supporting Entities}{152}{subsubsection.10.2.4}%
+\contentsline {subsection}{\numberline {10.3}Service Layer Classes}{152}{subsection.10.3}%
+\contentsline {subsubsection}{\numberline {10.3.1}Business Services}{152}{subsubsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.4}Controller Layer Classes}{153}{subsection.10.4}%
+\contentsline {subsubsection}{\numberline {10.4.1}API Controllers}{153}{subsubsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.5}Frontend Types}{153}{subsection.10.5}%
+\contentsline {subsubsection}{\numberline {10.5.1}UI Mapping Types}{153}{subsubsection.10.5.1}%
+\contentsline {subsection}{\numberline {10.6}Key Relationships}{153}{subsection.10.6}%
+\contentsline {subsubsection}{\numberline {10.6.1}Inheritance Relationships}{153}{subsubsection.10.6.1}%
+\contentsline {subsubsection}{\numberline {10.6.2}Association Relationships}{153}{subsubsection.10.6.2}%
+\contentsline {subsubsection}{\numberline {10.6.3}Dependency Relationships}{154}{subsubsection.10.6.3}%
+\contentsline {subsection}{\numberline {10.7}Design Patterns Applied}{154}{subsection.10.7}%
+\contentsline {subsubsection}{\numberline {10.7.1}Structural Patterns}{154}{subsubsection.10.7.1}%
+\contentsline {subsubsection}{\numberline {10.7.2}Behavioral Patterns}{154}{subsubsection.10.7.2}%
+\contentsline {subsection}{\numberline {10.8}Database Mapping}{154}{subsection.10.8}%
+\contentsline {subsubsection}{\numberline {10.8.1}MongoDB Collections}{154}{subsubsection.10.8.1}%
+\contentsline {subsubsection}{\numberline {10.8.2}Indexing Strategy}{155}{subsubsection.10.8.2}%
+\contentsline {subsubsection}{\numberline {10.8.3}Denormalization Strategy}{155}{subsubsection.10.8.3}%
+\contentsline {section}{\numberline {11}Method Descriptions}{155}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Domain Model Methods}{155}{subsection.11.1}%
+\contentsline {subsubsection}{\numberline {11.1.1}User Class}{155}{subsubsection.11.1.1}%
+\contentsline {subsubsection}{\numberline {11.1.2}ParkingSession Class}{156}{subsubsection.11.1.2}%
+\contentsline {subsubsection}{\numberline {11.1.3}Zone Class}{157}{subsubsection.11.1.3}%
+\contentsline {subsubsection}{\numberline {11.1.4}ParkingSlot Class}{157}{subsubsection.11.1.4}%
+\contentsline {subsubsection}{\numberline {11.1.5}IoTDevice Classes}{158}{subsubsection.11.1.5}%
+\contentsline {subsection}{\numberline {11.2}Service Layer Methods}{158}{subsection.11.2}%
+\contentsline {subsubsection}{\numberline {11.2.1}AuthService Class}{158}{subsubsection.11.2.1}%
+\contentsline {subsubsection}{\numberline {11.2.2}BillingService Class}{159}{subsubsection.11.2.2}%
+\contentsline {subsubsection}{\numberline {11.2.3}NavigationService Class}{159}{subsubsection.11.2.3}%
+\contentsline {subsubsection}{\numberline {11.2.4}ReportService Class}{159}{subsubsection.11.2.4}%
+\contentsline {subsubsection}{\numberline {11.2.5}SystemAdminService Class}{160}{subsubsection.11.2.5}%
+\contentsline {subsubsection}{\numberline {11.2.6}SystemLogService Class}{160}{subsubsection.11.2.6}%
+\contentsline {subsection}{\numberline {11.3}Controller Layer Methods}{161}{subsection.11.3}%
+\contentsline {subsubsection}{\numberline {11.3.1}EntryExitController Class}{161}{subsubsection.11.3.1}%
+\contentsline {subsubsection}{\numberline {11.3.2}PaymentController Class}{161}{subsubsection.11.3.2}%
+\contentsline {subsubsection}{\numberline {11.3.3}SessionController Class}{162}{subsubsection.11.3.3}%
+\contentsline {subsection}{\numberline {11.4}Frontend Component Methods}{162}{subsection.11.4}%
+\contentsline {subsubsection}{\numberline {11.4.1}PlacedDevice Class}{162}{subsubsection.11.4.1}%
+\contentsline {subsubsection}{\numberline {11.4.2}CanvasTransform Class}{163}{subsubsection.11.4.2}%
+\contentsline {subsubsection}{\numberline {11.4.3}ParkingMap Class}{163}{subsubsection.11.4.3}%
+\contentsline {subsection}{\numberline {11.5}Supporting Class Methods}{163}{subsection.11.5}%
+\contentsline {subsubsection}{\numberline {11.5.1}MappingConfig Class}{163}{subsubsection.11.5.1}%
+\contentsline {subsubsection}{\numberline {11.5.2}InfrastructureAlert Class}{164}{subsubsection.11.5.2}%
+\contentsline {subsubsection}{\numberline {11.5.3}SystemConfig Class}{164}{subsubsection.11.5.3}%
+\contentsline {subsubsection}{\numberline {11.5.4}AuditLog Class}{164}{subsubsection.11.5.4}%
+\contentsline {subsubsection}{\numberline {11.5.5}SystemLog Class}{165}{subsubsection.11.5.5}%
+\contentsline {subsubsection}{\numberline {11.5.6}TemporaryCard Class}{165}{subsubsection.11.5.6}%
+\contentsline {subsubsection}{\numberline {11.5.7}Location Class}{165}{subsubsection.11.5.7}%
+\contentsline {section}{\numberline {12}Test Cases}{166}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Backend Unit Tests}{166}{subsection.12.1}%
+\contentsline {subsubsection}{\numberline {12.1.1}Authentication Middleware Tests}{166}{subsubsection.12.1.1}%
+\contentsline {subsubsection}{\numberline {12.1.2}User Model Tests}{167}{subsubsection.12.1.2}%
+\contentsline {subsubsection}{\numberline {12.1.3}Card Controller Tests}{168}{subsubsection.12.1.3}%
+\contentsline {subsubsection}{\numberline {12.1.4}Session Controller Tests}{169}{subsubsection.12.1.4}%
+\contentsline {subsection}{\numberline {12.2}Frontend Unit Tests}{169}{subsection.12.2}%
+\contentsline {subsubsection}{\numberline {12.2.1}API Service Tests}{169}{subsubsection.12.2.1}%
+\contentsline {subsubsection}{\numberline {12.2.2}Monitoring Service Tests}{170}{subsubsection.12.2.2}%
+\contentsline {subsubsection}{\numberline {12.2.3}Pricing Policy Service Tests}{171}{subsubsection.12.2.3}%
+\contentsline {subsection}{\numberline {12.3}Integration Test Scenarios}{172}{subsection.12.3}%
+\contentsline {subsubsection}{\numberline {12.3.1}Authentication Flow Integration}{172}{subsubsection.12.3.1}%
+\contentsline {subsubsection}{\numberline {12.3.2}Parking Session Flow Integration}{173}{subsubsection.12.3.2}%
+\contentsline {subsubsection}{\numberline {12.3.3}Payment Flow Integration}{173}{subsubsection.12.3.3}%
+\contentsline {subsection}{\numberline {12.4}Test Coverage Metrics}{174}{subsection.12.4}%
+\contentsline {subsubsection}{\numberline {12.4.1}Backend Test Coverage}{174}{subsubsection.12.4.1}%
+\contentsline {subsubsection}{\numberline {12.4.2}Frontend Test Coverage}{175}{subsubsection.12.4.2}%
+\contentsline {subsection}{\numberline {12.5}Test Execution Results}{175}{subsection.12.5}%
+\contentsline {subsubsection}{\numberline {12.5.1}Automated Test Suite}{175}{subsubsection.12.5.1}%
+\contentsline {subsubsection}{\numberline {12.5.2}Performance Benchmarks}{175}{subsubsection.12.5.2}%
+\contentsline {subsection}{\numberline {12.6}Quality Assurance Process}{175}{subsection.12.6}%
+\contentsline {subsubsection}{\numberline {12.6.1}Code Quality Gates}{175}{subsubsection.12.6.1}%
+\contentsline {subsubsection}{\numberline {12.6.2}Continuous Integration Pipeline}{176}{subsubsection.12.6.2}%
+\contentsline {part}{IV\hspace {1em}Final Requirements}{176}{part.4}%
+\contentsline {section}{\numberline {13}Generative AI Usage}{176}{section.13}%
+\contentsline {section}{\numberline {14}Demonstration}{177}{section.14}%
+\contentsline {subsection}{\numberline {14.1}User Registration and Login}{177}{subsection.14.1}%
+\contentsline {subsection}{\numberline {14.2}Parking Availability and Navigation}{177}{subsection.14.2}%
+\contentsline {subsection}{\numberline {14.3}Check-in and Check-out Process}{177}{subsection.14.3}%
+\contentsline {subsection}{\numberline {14.4}Admin Dashboard and Reports}{178}{subsection.14.4}%

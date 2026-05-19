@@ -11,6 +11,33 @@ The \texttt{User} class represents a system user, containing identity informatio
 \centering
 \footnotesize
 \renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{userId} & \texttt{string} & Unique internal identifier for the user \\
+\hline
+\texttt{schoolCardId} & \texttt{number} & HCMUT student or faculty card ID number \\
+\hline
+\texttt{fullName} & \texttt{string} & Complete name of the user \\
+\hline
+\texttt{role} & \texttt{enum} & User permission level (ADMIN, LEARNER, FACULTY, etc.) \\
+\hline
+\texttt{email} & \texttt{string} & Primary contact email address \\
+\hline
+\texttt{userStatus} & \texttt{enum} & Current account state (ACTIVE or INACTIVE) \\
+\hline
+\texttt{password} & \texttt{string} & Bcrypt-hashed password for local authentication \\
+\hline
+\end{tabularx}
+\caption{User Class Attributes}
+\label{tab:user-attributes}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|}
 \hline
 \textbf{Method} & \textbf{Parameters} & \textbf{Return Type} & \textbf{Description} \\
@@ -23,16 +50,124 @@ The \texttt{User} class represents a system user, containing identity informatio
 \end{table}
 
 \subsubsection{ParkingSession Class}
-No public methods defined - data container class with automatic timestamps.
+The \texttt{ParkingSession} class tracks the lifecycle of a vehicle's stay in the parking facility, including timing and billing data.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{sessionId} & \texttt{string} & Unique identifier for the parking event \\
+\hline
+\texttt{startTime} & \texttt{Date} & Timestamp of vehicle entry \\
+\hline
+\texttt{endTime} & \texttt{Date} & Timestamp of vehicle exit (null if active) \\
+\hline
+\texttt{sessionStatus} & \texttt{enum} & Current state (ACTIVE, COMPLETED, CANCELLED) \\
+\hline
+\texttt{paymentStatus} & \texttt{enum} & Billing state (UNPAID, PENDING, PAID) \\
+\hline
+\texttt{type} & \texttt{enum} & Access type (REGISTERED or TEMPORARY) \\
+\hline
+\texttt{userRole} & \texttt{string} & Role of the user at the time of parking \\
+\hline
+\texttt{vehicleType} & \texttt{string} & Category of vehicle (MOTORBIKE, CAR, etc.) \\
+\hline
+\texttt{subjectID} & \texttt{string} & Reference to User ID or Temporary Card ID \\
+\hline
+\texttt{deviceId} & \texttt{string} & ID of the sensor monitoring the occupied slot \\
+\hline
+\texttt{plateNumber} & \texttt{string} & Captured vehicle license plate number \\
+\hline
+\texttt{fee} & \texttt{number} & Calculated parking fee in VND \\
+\hline
+\texttt{invoiceId} & \texttt{string} & Reference to the generated invoice record \\
+\hline
+\end{tabularx}
+\caption{ParkingSession Class Attributes}
+\label{tab:parking-session-attributes}
+\end{table}
 
 \subsubsection{Zone Class}
-No public methods defined - data container class with capacity tracking.
+The \texttt{Zone} class defines a logical area within the parking facility with a specific capacity.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{zoneId} & \texttt{string} & Unique identifier for the parking zone \\
+\hline
+\texttt{zoneName} & \texttt{string} & Human-readable name (e.g., "Zone A1") \\
+\hline
+\texttt{capacity} & \texttt{number} & Total number of slots in the zone \\
+\hline
+\texttt{currentUsage} & \texttt{number} & Number of currently occupied slots \\
+\hline
+\end{tabularx}
+\caption{Zone Class Attributes}
+\label{tab:zone-attributes}
+\end{table}
 
 \subsubsection{ParkingSlot Class}
-No public methods defined - data container class for slot state management.
+The \texttt{ParkingSlot} class represents an individual parking space within a zone.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{slotId} & \texttt{string} & Unique identifier for the parking space \\
+\hline
+\texttt{zoneId} & \texttt{string} & ID of the parent zone \\
+\hline
+\texttt{isAvailable} & \texttt{boolean} & Current occupancy state of the slot \\
+\hline
+\end{tabularx}
+\caption{ParkingSlot Class Attributes}
+\label{tab:parking-slot-attributes}
+\end{table}
 
 \subsubsection{IoTDevice Classes}
-No public methods defined - data container classes with device-specific attributes.
+The \texttt{IoTDevice} hierarchy represents the physical hardware deployed in the parking facility.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{deviceId} & \texttt{string} & Unique hardware identifier \\
+\hline
+\texttt{status} & \texttt{enum} & Connectivity state (ONLINE, OFFLINE, ERROR, etc.) \\
+\hline
+\texttt{lastOnline} & \texttt{Date} & Timestamp of last successful heartbeat \\
+\hline
+\texttt{zoneId} & \texttt{string} & Deployment zone ID \\
+\hline
+\texttt{deviceType} & \texttt{string} & Hardware category (SENSOR, GATE, CAMERA, etc.) \\
+\hline
+\texttt{parkingSlotId} & \texttt{string} & (Sensor only) ID of the monitored slot \\
+\hline
+\texttt{gateType} & \texttt{string} & (Gate only) ENTRY or EXIT orientation \\
+\hline
+\texttt{streamURL} & \texttt{string} & (Camera only) RTSP or HLS video stream source \\
+\hline
+\end{tabularx}
+\caption{IoTDevice Class Attributes}
+\label{tab:iot-device-attributes}
+\end{table}
 
 \subsection{Service Layer Methods}
 
@@ -235,36 +370,241 @@ getRecent & req: Request, res: Response & Promise<Response> & Provides recent pa
 \subsection{Frontend Component Methods}
 
 \subsubsection{PlacedDevice Class}
-No public methods defined - data structure for UI mapping.
+The \texttt{PlacedDevice} class represents the visual positioning and configuration of an IoT device on the interactive map.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{id} & \texttt{string} & Logical UUID for the layout element \\
+\hline
+\texttt{deviceId} & \texttt{string} & Reference to the actual IoTDevice MongoDB ID \\
+\hline
+\texttt{type} & \texttt{enum} & Visualization type (sensor, gate, zone, road, etc.) \\
+\hline
+\texttt{x, y} & \texttt{number} & Percentage-based coordinates (0-100) on the map \\
+\hline
+\texttt{width, height} & \texttt{number} & Optional dimensions for rectangular elements \\
+\hline
+\texttt{points} & \texttt{Point[]} & Vertices for polygon shapes (zones, roads) \\
+\hline
+\texttt{shape} & \texttt{enum} & Geometric primitive (rectangle, polygon, triangle) \\
+\hline
+\end{tabularx}
+\caption{PlacedDevice Class Attributes}
+\label{tab:placed-device-attributes}
+\end{table}
 
 \subsubsection{CanvasTransform Class}
-No public methods defined - data structure for map transformations.
+The \texttt{CanvasTransform} class maintains the current state of the map's viewport interaction.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{scale} & \texttt{number} & Current zoom level (1.0 = 100\%) \\
+\hline
+\texttt{offsetX} & \texttt{number} & Horizontal pan displacement in pixels \\
+\hline
+\texttt{offsetY} & \texttt{number} & Vertical pan displacement in pixels \\
+\hline
+\end{tabularx}
+\caption{CanvasTransform Class Attributes}
+\label{tab:canvas-transform-attributes}
+\end{table}
 
 \subsubsection{ParkingMap Class}
-No public methods defined - data structure for complete map configuration.
+The \texttt{ParkingMap} class is the root container for a complete facility layout definition.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{mapName} & \texttt{string} & Unique name of the parking facility map \\
+\hline
+\texttt{dimensions} & \texttt{object} & Width, height, and unit (px) of the map canvas \\
+\hline
+\texttt{zones} & \texttt{Zone[]} & List of parking zones defined in this layout \\
+\hline
+\end{tabularx}
+\caption{ParkingMap Class Attributes}
+\label{tab:parking-map-attributes}
+\end{table}
 
 \subsection{Supporting Class Methods}
 
 \subsubsection{MappingConfig Class}
-No public methods defined - configuration data container.
+The \texttt{MappingConfig} class persists the UI layout metadata in the database.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{facilityId} & \texttt{string} & Reference to the parking facility \\
+\hline
+\texttt{layout} & \texttt{Array} & Collection of PlacedDevice configuration objects \\
+\hline
+\end{tabularx}
+\caption{MappingConfig Class Attributes}
+\label{tab:mapping-config-attributes}
+\end{table}
 
 \subsubsection{InfrastructureAlert Class}
-No public methods defined - alert data container.
+The \texttt{InfrastructureAlert} class tracks system health issues and hardware failures.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{deviceId} & \texttt{string} & ID of the device generating the alert \\
+\hline
+\texttt{alertType} & \texttt{enum} & Severity/Type (OFFLINE, ERROR, WARNING) \\
+\hline
+\texttt{message} & \texttt{string} & Detailed error message or diagnostic info \\
+\hline
+\texttt{status} & \texttt{enum} & Resolution state (ACTIVE, RESOLVED) \\
+\hline
+\texttt{timestamp} & \texttt{Date} & When the alert was generated \\
+\hline
+\end{tabularx}
+\caption{InfrastructureAlert Class Attributes}
+\label{tab:infrastructure-alert-attributes}
+\end{table}
 
 \subsubsection{SystemConfig Class}
-No public methods defined - configuration data container.
+The \texttt{SystemConfig} class stores dynamic application settings.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{settingKey} & \texttt{string} & Unique configuration key (e.g., "pricingCycleDays") \\
+\hline
+\texttt{settingValue} & \texttt{any} & Stored value (supports mixed types) \\
+\hline
+\texttt{description} & \texttt{string} & Purpose of the configuration setting \\
+\hline
+\end{tabularx}
+\caption{SystemConfig Class Attributes}
+\label{tab:system-config-attributes}
+\end{table}
 
 \subsubsection{AuditLog Class}
-No public methods defined - audit data container.
+The \texttt{AuditLog} class records security-sensitive administrative actions.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{userId} & \texttt{string} & Administrator who performed the action \\
+\hline
+\texttt{action} & \texttt{string} & Description of the operation performed \\
+\hline
+\texttt{targetResource} & \texttt{string} & ID of the entity affected by the action \\
+\hline
+\texttt{details} & \texttt{object} & Captured state changes or parameters \\
+\hline
+\texttt{timestamp} & \texttt{Date} & When the action occurred \\
+\hline
+\end{tabularx}
+\caption{AuditLog Class Attributes}
+\label{tab:audit-log-attributes}
+\end{table}
 
 \subsubsection{SystemLog Class}
-No public methods defined - log data container with TTL indexing.
+The \texttt{SystemLog} class stores operational events with automatic TTL expiration.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{logId} & \texttt{string} & Unique UUID for the log entry \\
+\hline
+\texttt{level} & \texttt{enum} & Severity level (INFO, SUCCESS, WARNING, ERROR) \\
+\hline
+\texttt{source} & \texttt{string} & Component or service that generated the log \\
+\hline
+\texttt{message} & \texttt{string} & Textual description of the event \\
+\hline
+\texttt{metadata} & \texttt{object} & Contextual data for debugging \\
+\hline
+\end{tabularx}
+\caption{SystemLog Class Attributes}
+\label{tab:system-log-attributes}
+\end{table}
 
 \subsubsection{TemporaryCard Class}
-No public methods defined - temporary access data container.
+The \texttt{TemporaryCard} class manages access for non-registered visitors.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{tempCardID} & \texttt{string} & Unique identifier for the guest card \\
+\hline
+\texttt{cardStatus} & \texttt{enum} & State of the card (ACTIVATING, DEACTIVATED) \\
+\hline
+\end{tabularx}
+\caption{TemporaryCard Class Attributes}
+\label{tab:temporary-card-attributes}
+\end{table}
 
 \subsubsection{Location Class}
-No public methods defined - geographic data container.
+The \texttt{Location} class defines points of interest within the facility coordinate system.
 
-\subsubsection{Invoice Class}
-No public methods defined - financial transaction data container.
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}l|>{\RaggedRight\arraybackslash}X|}
+\hline
+\textbf{Attribute} & \textbf{Type} & \textbf{Description} \\
+\hline
+\texttt{locationId} & \texttt{string} & Unique identifier for the location point \\
+\hline
+\texttt{locationName} & \texttt{string} & Label for the location \\
+\hline
+\texttt{coordinates} & \texttt{number[]} & [x, y] coordinates in the facility grid \\
+\hline
+\texttt{locationType} & \texttt{enum} & Function (GATE, SLOT, INTERSECTION, etc.) \\
+\hline
+\end{tabularx}
+\caption{Location Class Attributes}
+\label{tab:location-attributes}
+\end{table}

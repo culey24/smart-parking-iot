@@ -1,14 +1,13 @@
+\pdfminorversion=7
+\pdfobjcompresslevel=0
 \documentclass[12pt]{article}
 \renewcommand{\refname}{}
 % --- Encoding & fonts ---
-\usepackage[T5]{fontenc}
-\usepackage{lmodern}        % Latin Modern fonts
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage{tikz}
 \usepackage{eso-pic}
 \usetikzlibrary{positioning,arrows.meta}
-% --- Hyperlinks (clickable TOC, links) ---
-\usepackage{hyperref}
-\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
 
 % --- Page geometry & headers/footers ---
 \usepackage{geometry}
@@ -32,7 +31,7 @@
 
 % --- Graphics & TikZ & plots ---
 \usepackage{graphicx}
-\graphicspath{{figures/activity/}{figures/sequence/}{figures/state/}{figures/}{mockups/}{assets/}}
+\graphicspath{{figures/activity/}{figures/sequence/}{figures/state/}{figures/}{mockups/}{assets/} {../sub1/figures/} {../sub2/figures/activity/} {../sub2/figures/sequence/} {../sub2/figures/state/} {../sub2/figures/} {../sub2/mockups/} {../sub3/figures/} {../sub3/}}
 \usepackage{tikz}
 \usepackage{amsfonts}
 \usepackage{pgfplots}
@@ -40,9 +39,11 @@
 
 % --- Tables & floats ---
 \usepackage{booktabs}
+\usepackage{float}
+\usepackage{tabularx}
+\usepackage{colortbl}
 \usepackage{tabularray}
 \UseTblrLibrary{booktabs}
-\usepackage{float}
 
 % --- Math & lists ---
 \usepackage{amsmath}
@@ -53,7 +54,6 @@
 \usepackage{listings}
 \usepackage{xcolor}
 
-% --- Cấu hình hiển thị Code R ---
 \lstset{
   language=R,
   basicstyle=\ttfamily\small, % Font chữ code
@@ -73,23 +73,26 @@
 
 % --- Misc ---
 \usepackage{indentfirst}
-
-% --- textcomp ---
 \usepackage{textcomp}
-
-% --- multirow ---\
 \usepackage{multirow}
 
 %---- tabularx -----
 \usepackage{longtable}
 \usepackage{tabularx}
-
+\usepackage{colortbl}
+\usepackage{seqsplit}
+\usepackage{ragged2e}
 
 % pseudocode
 \usepackage[ruled,vlined]{algorithm2e}
 
+% --- Hyperlinks (clickable TOC, links) ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
+
 \begin{document}
 
+\pagenumbering{roman}
 \begin{titlepage}
       \begin{tikzpicture}[remember picture,overlay,inner sep=0,outer sep=0]
      \draw[blue!70!black,line width=4pt] ([xshift=-1.5cm,yshift=-2cm]current page.north east) coordinate (A)--([xshift=1.5cm,yshift=-2cm]current page.north west) coordinate(B)--([xshift=1.5cm,yshift=2cm]current page.south west) coordinate (C)--([xshift=-1.5cm,yshift=2cm]current page.south east) coordinate(D)--cycle;
@@ -108,8 +111,7 @@
     HO CHI MINH CITY UNIVERSITY OF TECHNOLOGY\\[0.5em]\par}
    \vspace{1em}
   \includegraphics[width=9cm]{assets/hcmut.png}\par
-  {\Large\textbf{Submission 1}}\par
-  \vspace{2em}
+  {\Large\textbf{Final Report}}\par
   
   {\LARGE\textbf{Smart Parking System for University Campus}}\par
 
@@ -120,8 +122,6 @@
   \end{align*}
   }
   \vfill
-
-
 
 \begin{table}[h!]
   \centering
@@ -139,29 +139,41 @@
     DANG TRAN THAI BAO & 2452120\\
     \hline
   \end{tabular}
+  \caption{List of Team Members}
   \label{tab:students}
 \end{table}
-  {\footnotesize Ho Chi Minh City, March 1, 2026}
+  {\footnotesize Ho Chi Minh City, May 2026}
 \end{titlepage}
 
-
-\newpage
-\input{sections/contribution}
 \newpage
 \tableofcontents
 
 \newpage
-\input{sections/1-activity-diagram}
-\input{sections/2-sequence-diagram}
-\input{sections/3-state-chart-diagram}
-\input{sections/4-ui-mockup}
+\pagenumbering{arabic}
+
+\part{Submission 1: Requirements}
+\input{../sub1/sections/1-overview}
+\input{../sub1/sections/2-requirements}
+\input{../sub1/sections/3-usecase}
+
+\part{Submission 2: Diagrams and UI Design}
+\input{../sub2/sections/1-activity-diagram}
+\input{../sub2/sections/2-sequence-diagram}
+\input{../sub2/sections/3-state-chart-diagram}
+\input{../sub2/sections/4-ui-mockup}
+
+\part{Submission 3: System Design}
+\input{../sub3/sections/1-deployment-view}
+\input{../sub3/sections/2-development-view}
+\input{../sub3/sections/3-class-diagram}
+\input{../sub3/sections/4-method-descriptions}
+\input{../sub3/sections/5-test-cases}
+
+\part{Final Requirements}
+\input{sections/gen-ai}
+\input{sections/demonstration}
 
 \newpage
-%\section*{References}
-%\begin{thebibliography}{00}
-%    \item Haykin, S. (2002). Adaptive Filter Theory (4th ed.). Pearson Education.
-%    \item Patterson, D. A., \& Hennessy, J. L. (2017). Computer Organization and Design: The %Hardware/Software Interface (6th ed.). Morgan Kaufmann.
-%    \item Phạm, Q. C. (2017). Kiến trúc máy tính. Đại học Quốc gia TP. Hồ Chí Minh.
-%    \item Voss, K. O. (2010). MARS: MIPS Assembly and Runtime Simulator User Manual. Central %Michigan University.
-%end{thebibliography}
+\input{sections/contribution}
+
 \end{document}

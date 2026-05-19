@@ -5,23 +5,25 @@ This section documents the unit test cases implemented for the Smart Parking IoT
 \subsection{Backend Unit Tests}
 
 \subsubsection{Authentication Middleware Tests}
+The authentication middleware is a critical security component that intercepts all incoming API requests. These tests ensure that the middleware correctly validates JWT tokens, handles preflight CORS requests, and rejects unauthorized access with appropriate HTTP status codes. We use Jest mocks for the Express \texttt{Request}, \texttt{Response}, and \texttt{Next} functions to isolate the middleware logic.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-AUTH-001 & OPTIONS preflight request & Passes without token validation & \texttt{method: 'OPTIONS'} \\
+AUTH-001 & Verify that HTTP OPTIONS requests bypass authentication for CORS preflight support. & Calls \texttt{next()} and does not check for headers. & \texttt{method: 'OPTIONS'} \\
 \hline
-AUTH-002 & Missing authorization header & Returns 401 Unauthorized & No Authorization header \\
+AUTH-002 & Check behavior when the Authorization header is completely missing from the request. & Returns 401 Unauthorized with "No token provided" message. & No Authorization header \\
 \hline
-AUTH-003 & Invalid JWT token & Returns 401 Unauthorized & Invalid JWT string \\
+AUTH-003 & Test handling of malformed or incorrectly signed JWT tokens. & Returns 401 Unauthorized with "Invalid token" message. & \texttt{Bearer invalid.jwt.str} \\
 \hline
-AUTH-004 & Valid JWT token & Calls next() middleware & Valid JWT with correct signature \\
+AUTH-004 & Verify that a correctly signed, non-expired token allows the request to proceed. & Calls \texttt{next()} and attaches user data to request object. & Valid JWT (secret: 'secret') \\
 \hline
-AUTH-005 & Expired JWT token & Returns 401 Unauthorized & Expired JWT token \\
+AUTH-005 & Ensure that tokens past their expiration date are rejected. & Returns 401 Unauthorized with "Token expired" message. & Expired JWT token \\
 \hline
 \end{tabularx}
 \caption{Authentication Middleware Test Cases}
@@ -29,19 +31,21 @@ AUTH-005 & Expired JWT token & Returns 401 Unauthorized & Expired JWT token \\
 \end{table}
 
 \subsubsection{User Model Tests}
+The \texttt{User} model tests focus on data integrity and security logic embedded within the schema. This includes verifying that passwords are automatically hashed before saving and that the \texttt{comparePassword} method correctly validates credentials. These tests use an in-memory MongoDB instance to ensure a clean state for every test run.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-USER-001 & Password comparison with correct password & Returns true & Valid password string \\
+USER-001 & Validate that \texttt{comparePassword} returns true when given the correct plaintext password. & Boolean \texttt{true} returned. & Correct password string \\
 \hline
-USER-002 & Password comparison with incorrect password & Returns false & Wrong password string \\
+USER-002 & Ensure that \texttt{comparePassword} returns false when given an incorrect password. & Boolean \texttt{false} returned. & Incorrect password string \\
 \hline
-USER-003 & Password hashing during user creation & Password stored as hash & Plain text password \\
+USER-003 & Verify that the Mongoose 'pre-save' hook successfully hashes the password using bcrypt. & Database record contains hash, not plaintext. & New User document \\
 \hline
 \end{tabularx}
 \caption{User Model Test Cases}
@@ -49,19 +53,21 @@ USER-003 & Password hashing during user creation & Password stored as hash & Pla
 \end{table}
 
 \subsubsection{Card Controller Tests}
+The \texttt{CardController} handles user lookups via physical hardware IDs. These tests verify that the controller correctly maps school card IDs to system users and handles non-existent or malformed IDs with appropriate error responses.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-CARD-001 & Valid card ID validation & Returns user data & Valid school card ID \\
+CARD-001 & Search for a user using a known, valid school card ID. & Returns 200 OK with User object. & \texttt{schoolCardId: 12345} \\
 \hline
-CARD-002 & Invalid card ID validation & Returns 404 error & Non-existent card ID \\
+CARD-002 & Attempt to retrieve a user using an ID that does not exist in the database. & Returns 404 Not Found. & \texttt{schoolCardId: 99999} \\
 \hline
-CARD-003 & Card ID format validation & Returns 400 error & Malformed card ID \\
+CARD-003 & Test behavior when the provided card ID is not a numeric string. & Returns 400 Bad Request. & \texttt{schoolCardId: 'abc'} \\
 \hline
 \end{tabularx}
 \caption{Card Controller Test Cases}
@@ -69,21 +75,23 @@ CARD-003 & Card ID format validation & Returns 400 error & Malformed card ID \\
 \end{table}
 
 \subsubsection{Session Controller Tests}
+The \texttt{SessionController} tests ensure that parking session data is correctly retrieved and filtered according to user roles and session states. These tests validate the API's ability to provide historical data to both users and administrators.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-SESS-001 & Retrieve user sessions & Returns session array & Valid user ID \\
+SESS-001 & Retrieve all parking sessions associated with a specific, valid user ID. & Returns 200 OK with session array. & \texttt{userId: 'U123'} \\
 \hline
-SESS-002 & Filter sessions by status & Returns filtered results & Status: 'ACTIVE' \\
+SESS-002 & Apply a status filter (e.g., 'ACTIVE') to the session retrieval request. & Returns only sessions matching the status. & \texttt{status: 'ACTIVE'} \\
 \hline
-SESS-003 & Session pagination & Returns paginated results & Page: 1, limit: 10 \\
+SESS-003 & Verify that the API correctly handles pagination parameters for large datasets. & Returns a subset of data with pagination metadata. & \texttt{page: 1, limit: 10} \\
 \hline
-SESS-004 & Invalid user ID & Returns 404 error & Non-existent user ID \\
+SESS-004 & Ensure that requests for non-existent users return a clean error response. & Returns 404 Not Found. & \texttt{userId: 'INVALID'} \\
 \hline
 \end{tabularx}
 \caption{Session Controller Test Cases}
@@ -93,21 +101,23 @@ SESS-004 & Invalid user ID & Returns 404 error & Non-existent user ID \\
 \subsection{Frontend Unit Tests}
 
 \subsubsection{API Service Tests}
+The frontend \texttt{apiService} acts as the primary bridge between the UI and the backend. These tests use Vitest to mock the browser's \texttt{fetch} API, ensuring that the service correctly handles various network conditions, authentication failures, and response formats.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-API-001 & Successful API call & Returns response data & Valid endpoint and data \\
+API-001 & Verify successful parsing of a standard JSON response from the server. & Returns resolved data object. & \texttt{\{success: true\}} \\
 \hline
-API-002 & API call with authentication error & Throws authentication error & Invalid JWT token \\
+API-002 & Ensure that 401 Unauthorized responses trigger an automatic logout or token refresh. & Throws AuthError and clears local token. & 401 HTTP status \\
 \hline
-API-003 & Network error handling & Throws network error & Network failure simulation \\
+API-003 & Test the service's resilience when the backend is unreachable or the network is down. & Throws NetworkError with descriptive message. & Connection refused \\
 \hline
-API-004 & API timeout handling & Throws timeout error & Delayed response \\
+API-004 & Validate that long-running requests are terminated after a predefined timeout period. & Throws TimeoutError. & 30s delay simulation \\
 \hline
 \end{tabularx}
 \caption{API Service Test Cases}
@@ -115,21 +125,23 @@ API-004 & API timeout handling & Throws timeout error & Delayed response \\
 \end{table}
 
 \subsubsection{Monitoring Service Tests}
+The \texttt{MonitoringService} handles real-time updates via Server-Sent Events (SSE). These tests ensure that the service correctly manages connection lifecycles and parses incoming events into the frontend state.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-MON-001 & Real-time data subscription & Receives data updates & Valid WebSocket connection \\
+MON-001 & Verify that the service correctly opens an EventSource connection to the monitoring endpoint. & Connection state becomes 'OPEN'. & Valid SSE URL \\
 \hline
-MON-002 & Connection error handling & Reconnects automatically & Network interruption \\
+MON-002 & Test the automatic reconnection logic when the SSE stream is interrupted. & Retries connection after specified interval. & Stream closed by server \\
 \hline
-MON-003 & Data parsing validation & Parses data correctly & Valid monitoring data format \\
+MON-003 & Ensure that 'update' events correctly refresh the UI state for specific parking slots. & State update function called with new data. & \texttt{event: 'slotUpdate'} \\
 \hline
-MON-004 & Invalid data handling & Ignores invalid data & Malformed data packet \\
+MON-004 & Validate that malformed or unexpected event data is safely ignored without crashing. & No state change, error logged to console. & Invalid JSON payload \\
 \hline
 \end{tabularx}
 \caption{Monitoring Service Test Cases}
@@ -137,23 +149,25 @@ MON-004 & Invalid data handling & Ignores invalid data & Malformed data packet \
 \end{table}
 
 \subsubsection{Pricing Policy Service Tests}
+The \texttt{PricingPolicyService} contains the core business logic for fee calculation. These tests verify that various policies, discounts, and temporal rules (such as weekend rates) are correctly applied to parking durations.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}p{3.5cm}|}
 \hline
-\textbf{ID} & \textbf{Test Scenario} & \textbf{Expected Result} & \textbf{Test Data} \\
+\textbf{ID} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Test Data} \\
 \hline
-PRICE-001 & Fee calculation for student & Returns discounted fee & Student role, 2 hours \\
+PRICE-001 & Calculate the total fee for a student role with a standard 2-hour duration. & Returns discounted fee (e.g., 2000 VND). & Role: 'LEARNER', Duration: 2h \\
 \hline
-PRICE-002 & Fee calculation for faculty & Returns standard fee & Faculty role, 2 hours \\
+PRICE-002 & Calculate the fee for a faculty member, ensuring the professional discount is applied. & Returns faculty rate (e.g., 0 VND or discounted). & Role: 'FACULTY', Duration: 4h \\
 \hline
-PRICE-003 & Weekend pricing application & Applies weekend discount & Weekend timestamp \\
+PRICE-003 & Verify that the system applies special weekend rates for sessions occurring on Saturday/Sunday. & Returns rate with weekend multiplier. & Sat 10:00 AM timestamp \\
 \hline
-PRICE-004 & Invalid role handling & Throws validation error & Unknown user role \\
+PRICE-004 & Test the service's reaction to an undefined or unsupported user role. & Throws ValidationError. & Role: 'UNKNOWN' \\
 \hline
-PRICE-005 & Negative duration handling & Throws validation error & Negative parking duration \\
+PRICE-005 & Ensure that attempts to calculate fees for negative time durations are rejected. & Throws RangeError. & Entry > Exit timestamp \\
 \hline
 \end{tabularx}
 \caption{Pricing Policy Service Test Cases}
@@ -163,19 +177,21 @@ PRICE-005 & Negative duration handling & Throws validation error & Negative park
 \subsection{Integration Test Scenarios}
 
 \subsubsection{Authentication Flow Integration}
+Integration tests for the authentication flow verify the coordination between the \texttt{AuthService}, the JWT utility, and the database. These scenarios ensure that a user can travel from login to resource access seamlessly.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|}
 \hline
-\textbf{ID} & \textbf{Test Flow} & \textbf{Expected Outcome} \\
+\textbf{ID} & \textbf{Test Flow Description} & \textbf{Expected Outcome} \\
 \hline
-INT-AUTH-001 & User login → JWT generation → API access & Successful authentication and authorization \\
+INT-AUTH-001 & Submit valid credentials $\rightarrow$ Receive JWT $\rightarrow$ Use JWT to access protected route. & Successfully retrieves protected resource. \\
 \hline
-INT-AUTH-002 & Invalid credentials → Error response & Proper error handling without information leakage \\
+INT-AUTH-002 & Submit invalid credentials $\rightarrow$ Validate error response $\rightarrow$ Attempt route access without token. & Access denied at both steps. \\
 \hline
-INT-AUTH-003 & Token expiration → Automatic refresh & Seamless token renewal \\
+INT-AUTH-003 & Use a token nearing expiration $\rightarrow$ Call refresh endpoint $\rightarrow$ Use new token for access. & Session continues without re-login. \\
 \hline
 \end{tabularx}
 \caption{Authentication Integration Test Scenarios}
@@ -183,19 +199,21 @@ INT-AUTH-003 & Token expiration → Automatic refresh & Seamless token renewal \
 \end{table}
 
 \subsubsection{Parking Session Flow Integration}
+These scenarios test the high-level business process of parking, from the moment a vehicle is detected at the gate to its final departure. It verifies state synchronization across the \texttt{Zone}, \texttt{ParkingSlot}, and \texttt{ParkingSession} models.
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|}
 \hline
-\textbf{ID} & \textbf{Test Flow} & \textbf{Expected Outcome} \\
+\textbf{ID} & \textbf{Test Flow Description} & \textbf{Expected Outcome} \\
 \hline
-INT-PARK-001 & Check-in → Session creation → Zone update & Successful session initiation with capacity update \\
+INT-PARK-001 & Execute Check-in $\rightarrow$ Create active session $\rightarrow$ Verify zone occupancy count increase. & Slot marked as occupied; capacity decreases by 1. \\
 \hline
-INT-PARK-002 & Check-out → Fee calculation → Payment processing & Complete session closure with billing \\
+INT-PARK-002 & Execute Check-out $\rightarrow$ Calculate fee $\rightarrow$ Close session $\rightarrow$ Reset slot availability. & Slot marked as available; capacity increases by 1. \\
 \hline
-INT-PARK-003 & Concurrent check-ins → Capacity limits & Proper queue handling and rejection when full \\
+INT-PARK-003 & Attempt Check-in when zone capacity is zero $\rightarrow$ Verify rejection. & Returns 403 Forbidden with "Zone Full" message. \\
 \hline
 \end{tabularx}
 \caption{Parking Session Integration Test Scenarios}
@@ -203,19 +221,21 @@ INT-PARK-003 & Concurrent check-ins → Capacity limits & Proper queue handling 
 \end{table}
 
 \subsubsection{Payment Flow Integration}
+The payment flow integration tests the system's ability to aggregate sessions into billing cycles and communicate with external payment gateways (BKPay simulation).
+
 \begin{table}[H]
 \centering
 \small
 \renewcommand{\arraystretch}{1.3}
 \begin{tabularx}{\textwidth}{|l|>{\RaggedRight\arraybackslash}X|>{\RaggedRight\arraybackslash}X|}
 \hline
-\textbf{ID} & \textbf{Test Flow} & \textbf{Expected Outcome} \\
+\textbf{ID} & \textbf{Test Flow Description} & \textbf{Expected Outcome} \\
 \hline
-INT-PAY-001 & Session accumulation → Billing cycle → BKPay integration & Successful payment processing \\
+INT-PAY-001 & Generate billing cycle $\rightarrow$ Request payment URL $\rightarrow$ Mock successful callback. & Session status updated to 'PAID'. \\
 \hline
-INT-PAY-002 & Payment failure → Retry mechanism → Notification & Proper error recovery and user notification \\
+INT-PAY-002 & Initiate payment $\rightarrow$ Mock gateway timeout $\rightarrow$ Verify retry availability. & Payment remains 'PENDING'; retry button active. \\
 \hline
-INT-PAY-003 & Partial payments → Debt tracking → Follow-up & Accurate debt calculation and tracking \\
+INT-PAY-003 & Close cycle with unpaid sessions $\rightarrow$ Check user debt balance. & User's total debt reflects the unpaid amount. \\
 \hline
 \end{tabularx}
 \caption{Payment Integration Test Scenarios}

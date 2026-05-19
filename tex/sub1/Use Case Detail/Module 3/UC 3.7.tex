@@ -33,12 +33,13 @@ Main Flow &
 11. If linked to a UC 3.6 ticket, the system marks it as ``Resolved'' and notifies the user. \\
 \hline
 Alternate Flows & 
-\textbf{A1 - 100\% Match (No Discrepancies):} If all records match, the system displays a ``Perfect Match'' green banner. The user clicks ``Approve \& Close Cycle.'' \par \vspace{0.5em}
+\textbf{A1 - 100\% Match (No Discrepancies):} If all records match, the system displays a ``Perfect Match'' green banner. The user clicks ``Approve \& Close Cycle.'' \par \vspace{0.5em} \\
 \textbf{A2 - Initiate Refund:} If an overcharge is detected, the Finance Officer clicks ``Initiate Refund.'' The system sends a request to BKPAY and sets the status to ``Refund Pending.'' \\
 \hline
 Exception Flows & 
-\textbf{E1 - BKPAY API Connection Failure:} The system fails to connect or the API key is expired. The system halts the process and displays: ``Unable to connect to BKPAY settlement server. Please check configuration or upload a manual file.'' \par \vspace{0.5em}
+\textbf{E1 - BKPAY API Connection Failure:} The system fails to connect or the API key is expired. The system halts the process and displays: ``Unable to connect to BKPAY settlement server. Please check configuration or upload a manual file.'' \par \vspace{0.5em} \\
 \hline
+
 \end{tabularx}
 \caption{UC 3.7: Reconcile Financial Data}
 \label{tab:uc3.7}
