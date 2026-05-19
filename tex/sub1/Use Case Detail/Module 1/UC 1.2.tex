@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 1.2: Enter Parking for Temporary Visitors} \label{tab:uc1.2} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -29,7 +29,4 @@ Alternate Flows &
 \textbf{E1: Parking Lot is Full:} The system transfers to UC 1.8 (Handle Parking Full State). The card dispenser is disabled, preventing new cards from being issued. \par \vspace{0.5em}
 \textbf{E2: Dispenser Empty or Hardware Failure:} If the card machine runs out of cards or malfunctions, the flow transfers to UC 1.5 (Manual Controlling) for the Parking Operator to manually process the entry. \\
 \hline
-\end{tabularx}
-\caption{UC 1.2: Enter Parking for Temporary Visitors}
-\label{tab:uc1.2}
-\end{table}
+\end{xltabular}

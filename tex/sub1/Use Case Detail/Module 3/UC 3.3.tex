@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.3: Configure Pricing Policy} \label{tab:uc3.3} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -38,7 +38,4 @@ Exception Flows &
 \textbf{E1 - Invalid Input Parameters:} At step 7, the system detects logical errors. It prevents saving, highlights erroneous fields in red, and displays: ``Invalid configuration detected. Please correct the highlighted fields and try again.'' \par \vspace{0.5em}
 \textbf{E2 - Unauthorized Access Attempt:} If a user without the ``Finance Admin'' role attempts to access this module, the system denies access immediately, logs the security warning, and redirects the user with an ``Access Denied'' message. \\
 \hline
-\end{tabularx}
-\caption{UC 3.3: Configure Pricing Policy}
-\label{tab:uc3.3}
-\end{table}
+\end{xltabular}

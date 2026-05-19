@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.4: View Billing History} \label{tab:uc3.4} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -35,7 +35,4 @@ Alternate Flows &
 Exception Flows & 
 \textbf{E1 - Database Connection Timeout / Retrieval Error:} At step 2 or 5, the system fails to connect or the query times out. The system safely aborts the loading process and displays: ``Unable to retrieve billing history at this time. Please check your connection or try refreshing the page.'' \\
 \hline
-\end{tabularx}
-\caption{UC 3.4: View Billing History}
-\label{tab:uc3.4}
-\end{table}
+\end{xltabular}

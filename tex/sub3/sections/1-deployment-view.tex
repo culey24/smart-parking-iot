@@ -42,6 +42,18 @@ The deployment view illustrates how the Smart Parking IoT system components are 
 \label{fig:deployment-arch}
 \end{figure}
 
+The physical deployment architecture of the Smart Parking IoT system is designed to provide high availability, horizontal scalability, and low-latency responses for both physical hardware and end-user applications. The system utilizes a modern, hybrid cloud deployment strategy, separating core concerns into distinct virtual hosting environments and physical edge devices.
+
+As illustrated in Figure~\ref{fig:deployment-arch}, the deployment topology is structured into three primary tiers:
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Client and Edge Tier:} This layer comprises the end-users accessing the system via web or mobile devices, alongside physical IoT hardware deployed on-site across campus parking facilities. Users interact directly with the client applications, while IoT devices (such as slot sensors, entrance/exit cameras, and gate controllers) communicate telemetry data and receive actuation commands.
+    \item \textbf{Application and Gateway Tier:} The core processing services are deployed in containerized environments. The frontend web application is hosted on Vercel's global Content Delivery Network (CDN) to ensure sub-second page loads. The Express.js backend application server is hosted on Railway, offering container orchestration, automated scaling, and secure environment isolation. An MQTT broker is integrated as an IoT Gateway to handle connection persistence and telemetry message queuing for edge devices.
+    \item \textbf{Data and Storage Tier:} Database services are fully decoupled from the application nodes. The system leverages MongoDB Atlas, a managed cloud database service, to store application metadata, user accounts, active parking sessions, transactional history, and device layouts. Atlas handles replica set clustering, automated backups, and connection pooling out of the box.
+\end{itemize}
+
+This architectural separation ensures that high traffic spikes on the user-facing web portal (e.g., students checking slot availability) do not block or interfere with critical real-time IoT events at physical parking gates. Each component can scale independently based on its operational demand.
+
 \subsection{Technology Stack}
 
 \subsubsection{Frontend Technologies}
@@ -141,69 +153,53 @@ Currently, several critical external integration points such as HCMUT\_SSO, HCMU
 \subsection{Business Flow Integration}
 
 \subsubsection{Authentication Flow}
-\begin{enumerate}
-\item User accesses frontend application on Vercel
-\item Frontend redirects to HCMUT SSO for authentication
-\item SSO returns JWT token to frontend
-\item Frontend stores token and calls backend APIs
-\item Backend validates JWT with Railway-hosted service
+The Authentication Flow utilizes a centralized Single Sign-On (SSO) mechanism, leveraging the university's HCMUT\_SSO system to verify user identities securely and issue stateless session tokens. The step-by-step sequence is described below:
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Initial Access:} The client (learner, faculty member, or administrator) navigates to the Smart Parking web or mobile frontend application hosted on Vercel's global Content Delivery Network (CDN).
+    \item \textbf{Redirection to Identity Provider:} If the frontend detects that the client has no valid session or JWT token in local storage, it redirects the client's browser to the official HCMUT\_SSO authentication portal.
+    \item \textbf{Credential Verification:} The user authenticates securely on the HCMUT\_SSO portal using their institutional credentials. Upon successful verification, the SSO server generates an authorization code and redirects the user back to the application's callback URL.
+    \item \textbf{Token Issuance:} The frontend application exchanges the authorization code for a signed JSON Web Token (JWT) containing the user's identity details and roles (e.g., student, teacher, system operator, finance admin).
+    \item \textbf{Stateless API Requests:} The frontend securely stores the JWT in local storage. For all subsequent requests to the Railway-hosted backend APIs, the frontend includes this token in the HTTP Authorization header (using the Bearer token scheme).
+    \item \textbf{Token Validation \& Authorization:} The Express.js backend receives the request, extracts the token, and verifies its signature against the SSO public key. It then parses the payload to authorize the specific request based on the user's Role-Based Access Control (RBAC) permissions before accessing MongoDB Atlas to retrieve or mutate data.
 \end{enumerate}
 
 \subsubsection{Billing and Payment Flow}
-\begin{enumerate}
-\item User initiates parking session via frontend
-\item Backend calculates fees using pricing policies
-\item Payment request sent to BKPay integration
-\item Payment confirmation updates session status in MongoDB
-\item Real-time updates sent to frontend via WebSocket/SSE
+The Billing and Payment Flow orchestrates the financial aspect of the parking session, linking physical vehicle entry with payment confirmation and real-time dashboard updates. The integration works as follows:
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Session Initiation:} When a vehicle enters the parking lot, the Access Control module creates a new active session in the database (recording license plate, card ID, and entryway timestamp). For visitors, this is triggered when they press the button at the card dispenser to receive a temporary card.
+    \item \textbf{Fee Calculation:} Upon requesting to exit (or when paying for a student's monthly fee), the backend's Billing Engine retrieves the active session from MongoDB Atlas. It queries the active Pricing Policy Collection to calculate the exact accrued fee based on user role, vehicle type, and elapsed time.
+    \item \textbf{Payment Request Generation:} The backend generates a unique payment request with a transaction reference ID and transmits it to the BKPAY integration portal. A payment link or dynamic QR code is returned to the frontend.
+    \item \textbf{Transaction Processing:} The user completes the transaction via their mobile banking app or e-wallet using the QR code. Once BKPAY successfully processes the transaction, it sends a secure asynchronous webhook notification to the backend.
+    \item \textbf{Database State Update:} The backend verifies the webhook's signature, marks the transaction as ``Paid'', and updates the parking session's status to ``Cleared for Exit'' in MongoDB Atlas. A receipt is archived in the database.
+    \item \textbf{Real-Time UI Update:} Concurrently, the backend broadcasts the payment status update. If the user is at the exit gate, this status change triggers a signal (via WebSocket or Server-Sent Events) to the physical gateway controller to lift the barrier, allowing the vehicle to exit.
 \end{enumerate}
 
 \subsubsection{IoT Data Flow (Planned)}
-\begin{enumerate}
-\item IoT sensors publish data to MQTT topics
-\item MQTT gateway receives and processes messages
-\item Processed data sent to Railway backend
-\item Backend updates parking slot status in MongoDB
-\item Real-time updates broadcast to connected frontends
+The IoT Data Flow is designed to support high-throughput, low-latency telemetry data streaming from thousands of slot sensors and display units across campus parking lots. It leverages the publish-subscribe pattern of MQTT:
+
+\begin{enumerate}[leftmargin=*]
+    \item \textbf{Telemetry Publishing:} Physical IoT sensors (installed at each parking bay) detect occupancy changes (occupied/vacant) using ultrasonic or geomagnetic sensing. Upon state change, the sensor publishes a lightweight JSON payload containing the sensor ID, slot ID, battery level, and state to a dedicated MQTT topic (e.g., \texttt{campus/parking/zoneA/slot042/state}).
+    \item \textbf{Message Brokering:} An MQTT Broker (such as EMQX or Mosquitto), deployed as a gateway, receives the telemetry stream. The broker handles device connection state monitoring, keep-alives, and QoS (Quality of Service) guarantees.
+    \item \textbf{Gateway Ingestion:} The IoT Gateway service subscribes to these topics. It parses the incoming payloads, performs basic validation and rate-limiting, and forwards the aggregated state transitions to the Railway-hosted Node.js backend via a secure internal API or message queue (such as Redis).
+    \item \textbf{State Persistence:} The backend receives the telemetry updates and performs bulk updates on the Slot Occupancy Collection in MongoDB Atlas, ensuring database records reflect the actual physical state of the campus parking lot.
+    \item \textbf{Dynamic Guidance Broadcast:} As soon as the database is updated, the backend triggers two dynamic guidance paths:
+        \begin{itemize}
+            \item It sends updated occupancy metrics to physical outdoor display boards (dynamic signage) situated at parking entrance junctions via MQTT publish messages, letting incoming drivers know how many slots are free in each direction.
+            \item It broadcasts the real-time slot map updates to all connected web and mobile frontend applications via WebSockets/SSE, enabling drivers to view vacant slots on their interactive campus map.
+        \end{itemize}
 \end{enumerate}
 
 \subsection{Security Considerations}
 
-\subsubsection{Data Protection}
-\begin{itemize}
-\item HTTPS encryption for all communications
-\item JWT tokens for API authentication
-\item MongoDB access control and encryption
-\item Secure environment variable management
-\end{itemize}
+Data protection is a critical priority for the system, especially given the handling of user profiles and continuous IoT event logs. To safeguard data in transit, all communications between the client applications and the server are encrypted using strict HTTPS protocols. For user authentication and authorization, the system employs JSON Web Tokens (JWT), enabling secure and stateless API access. At the storage layer, MongoDB is configured with role-based access controls and encryption at rest to prevent unauthorized data exposure. Furthermore, sensitive configuration details—such as external API keys and database URIs—are strictly managed through secure environment variables rather than being hard-coded into the repository.
 
-\subsubsection{Network Security}
-\begin{itemize}
-\item Vercel automatic HTTPS certificates
-\item Railway firewall and access controls
-\item API rate limiting and request validation
-\item CORS configuration for frontend-backend communication
-\end{itemize}
+At the network level, the architecture incorporates multiple defensive layers to mitigate external threats. By deploying the frontend on Vercel, the system benefits from automatically provisioned HTTPS certificates, ensuring secure connections by default. On the backend, Railway's built-in firewalls and access controls restrict inbound traffic, exposing only necessary ports. To protect the server against abuse or denial-of-service (DoS) attempts, the Express application implements strict API rate limiting and rigorous payload validation. Additionally, Cross-Origin Resource Sharing (CORS) is configured to accept requests exclusively from verified frontend domains, effectively preventing unauthorized cross-site interactions.
 
-\subsection{Scalability and Performance}
+Delivering a responsive user interface during peak campus hours requires a highly scalable frontend architecture. By hosting the React application on Vercel, the system leverages a global Content Delivery Network (CDN) to serve static assets with minimal latency. Vercel automatically optimizes and caches these assets, significantly reducing the initial load times for the interactive parking dashboard. Moreover, this serverless deployment model scales automatically, seamlessly accommodating sudden spikes in user traffic without requiring manual infrastructure adjustments.
 
-\subsubsection{Frontend Scaling}
-\begin{itemize}
-\item Vercel's global CDN for low-latency content delivery
-\item Static asset optimization and caching
-\item Automatic scaling based on traffic
-\end{itemize}
+The Node.js backend is specifically designed to handle high-frequency requests, such as real-time slot occupancy updates from IoT sensors and concurrent user queries. Deployed on Railway, the server architecture supports horizontal scaling, allowing the system to dynamically spin up additional application instances during high-demand periods. To maintain efficiency under heavy load, the backend utilizes MongoDB connection pooling and targeted indexing strategies, which drastically reduce query execution times. API response caching is also applied where appropriate to minimize redundant processing for frequently requested data.
 
-\subsubsection{Backend Scaling}
-\begin{itemize}
-\item Railway's horizontal scaling capabilities
-\item MongoDB connection pooling and indexing
-\item API response caching and optimization
-\end{itemize}
+As the parking system accumulates historical logs, session data, and transaction records over time, database scalability becomes essential. MongoDB Atlas provides a managed, auto-scaling environment that dynamically adjusts storage and compute resources based on real-time workloads. To further optimize performance as the system grows, the architecture is capable of read/write splitting, which directs heavy analytical queries (like generating admin reports) away from the primary transactional database. Finally, automated backup protocols and disaster recovery mechanisms are continuously maintained to ensure data integrity and system resilience in the event of unforeseen failures.
 
-\subsubsection{Database Scaling}
-\begin{itemize}
-\item MongoDB Atlas auto-scaling
-\item Read/write splitting capabilities
-\item Backup and disaster recovery
-\end{itemize}

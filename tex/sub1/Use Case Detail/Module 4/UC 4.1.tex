@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 4.1: Authenticate on WEB} \label{tab:uc4.1} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -30,7 +30,4 @@ Exception Flows &
 \textbf{E1 - Connection to Authentication Module/Host Lost:} The system displays a failsafe page indicating a lost connection to the pipeline or host. The user must refresh the page to check status. \par \vspace{0.5em}
 \textbf{E2 - Connection to HCMUT\_SSO Lost:} The system displays a failsafe page indicating that the SSO service is unreachable. Access is temporarily restricted until the connection is restored. \\
 \hline
-\end{tabularx}
-\caption{UC 4.1: Authenticate on WEB}
-\label{tab:uc4.1}
-\end{table}
+\end{xltabular}

@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 4.3: Manage user role (RBAC)} \label{tab:uc4.3} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -37,7 +37,4 @@ Exception Flows &
 \textbf{E1 - Connection to Authentication/Host Lost:} Displays a failsafe page. Actor must refresh to check connection status. \par \vspace{0.5em}
 \textbf{E2 - Connection to HCMUT\_DATACORE Lost:} Displays a connection lost message and temporarily disables role assignment capabilities. \\
 \hline
-\end{tabularx}
-\caption{UC 4.3: Manage user role (RBAC)}
-\label{tab:uc4.3}
-\end{table}
+\end{xltabular}

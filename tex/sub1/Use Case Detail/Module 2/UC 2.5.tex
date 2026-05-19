@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 2.5: View Personal Information \& Parking History} \label{tab:uc2.5} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -30,7 +30,4 @@ Exception Flows &
 \textbf{E1: HCMUT\_DATACORE unresponsive:} The system cannot communicate with the server (bad gateway/error). The app displays cached history and an error message: ``Personal profile information currently unavailable.'' The IT Team is alerted (UC 2.4). \par \vspace{0.5em}
 \textbf{E2: Local IoT gateway problem:} If data from sensors is lost, the WEB APP displays ``Active parking currently unavailable'' and triggers an alert to the IT Team (UC 2.4). \\
 \hline
-\end{tabularx}
-\caption{UC 2.5: View Personal Information \& Parking History}
-\label{tab:uc2.5}
-\end{table}
+\end{xltabular}

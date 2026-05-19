@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.1: Pay periodic parking fee} \label{tab:uc3.1} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -42,7 +42,4 @@ Exception Flows &
 \textbf{E1 - Payment failed/Declined:} BKPAY declines the transaction (insufficient funds, wrong OTP). The system displays: ``Payment failed. Please check details or try another method.'' \par \vspace{0.5em}
 \textbf{E2 - BKPAY Gateway Timeout:} The system fails to connect to BKPAY. The system logs the error and displays: ``Payment gateway is currently unavailable. Please try again later.'' \\
 \hline
-\end{tabularx}
-\caption{UC 3.1: Pay periodic parking fee}
-\label{tab:uc3.1}
-\end{table}
+\end{xltabular}

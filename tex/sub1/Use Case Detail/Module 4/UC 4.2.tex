@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 4.2: Manage user list and current sessions} \label{tab:uc4.2} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -29,7 +29,4 @@ Exception Flows &
 \textbf{E2 - Connection to HCMUT\_DATACORE Lost:} Displays a connection lost message and returns an empty user list. The actor must refresh to retry. \par \vspace{0.5em}
 \textbf{E3 - Connection to RBAC Module Lost:} Displays a connection error and returns an empty role-based information list. \\
 \hline
-\end{tabularx}
-\caption{UC 4.2: Manage user list and current sessions}
-\label{tab:uc4.2}
-\end{table}
+\end{xltabular}

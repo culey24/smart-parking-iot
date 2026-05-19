@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.5: View Overall Finance Report} \label{tab:uc3.5} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -35,7 +35,4 @@ Alternate Flows &
 Exception Flows & 
 \textbf{E1 - Data Retrieval Timeout (Large Data Volume):} At step 2 or 5, if a query causes a timeout, the system safely aborts the process and displays: ``The requested report is too large and timed out. Please select a narrower time range (e.g., up to 6 months) and try again.'' \\
 \hline
-\end{tabularx}
-\caption{UC 3.5: View Overall Finance Report}
-\label{tab:uc3.5}
-\end{table}
+\end{xltabular}

@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 4.4: Audit system logs} \label{tab:uc4.4} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -34,7 +34,4 @@ Exception Flows &
 \textbf{E1 - Connection to Authentication/Host Lost:} Displays a failsafe page. The actor must refresh to check the connection status. \par \vspace{0.5em}
 \textbf{E2 - Connection to Central Database Lost:} Displays a connection lost message and returns empty lists for the affected categories. \\
 \hline
-\end{tabularx}
-\caption{UC 4.4: Audit system logs}
-\label{tab:uc4.4}
-\end{table}
+\end{xltabular}

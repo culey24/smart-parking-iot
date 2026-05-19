@@ -51,6 +51,19 @@ The development view describes the software architecture and implementation deta
 \label{fig:layered-arch}
 \end{figure}
 
+To ensure maintainability, modularity, and clean separation of concerns, the Smart Parking IoT system's codebase follows a classic Layered Architecture pattern. This architectural style structures the software components into four distinct horizontal layers, each having a well-defined responsibility and exposing interfaces to the layers above it. By enforcing strict boundaries, developers can modify, test, or replace components within a single layer without propagating side-effects throughout the entire application.
+
+As shown in Figure~\ref{fig:layered-arch}, the logical stack is composed of the following layers, ordered from the top-most user-facing components to the bottom-most system integrations:
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Presentation Layer:} This is the entry point of the software architecture, responsible for translating raw user actions and network requests into application commands. On the client side, it consists of the React-based Frontend dashboard, which renders interactive layouts and manages client-side routing. On the server side, it exposes the REST API routes and endpoints that accept incoming HTTP requests, parse query parameters, and validate authentication headers.
+    \item \textbf{Application Layer:} Acting as the mediator of the system, this layer orchestrates the application's execution flow. It comprises Controllers (which receive requests from the Presentation layer, parse payloads, and delegate work) and Services (which coordinate domain interactions). The Application layer contains no core business rules or direct database access; instead, it guides the sequence of operations necessary to fulfill a specific use case.
+    \item \textbf{Domain Layer:} This represents the core brain of the system, encapsulating the fundamental business rules, domain models, and entities of the Smart Parking application. It defines the schemas and validations for critical resources (such as users, parking slots, sessions, and invoices) and houses the business logic engine (e.g., fee calculation policies and slot mapping algorithms). This layer is kept isolated from database details and communication protocols.
+    \item \textbf{Infrastructure Layer:} The bottom-most layer, which provides concrete implementations of the abstract interfaces defined in the upper layers. It manages database persistence (via Mongoose and MongoDB), handles outbound integrations to external networks (such as HCMUT SSO and BKPAY), and facilitates device telemetry ingestion. All lower-level details, including logging frameworks (Pino) and messaging systems (MQTT client), reside here.
+\end{itemize}
+
+The dependency flow between these layers is strictly unidirectional, running from top to bottom. Upper layers depend on the interfaces exposed by the layers immediately below them, preventing circular dependencies and rendering the domain logic completely agnostic of how data is physically stored or presented.
+
 \subsection{Technology Stack}
 
 \subsubsection{Backend Technology Stack}
@@ -170,6 +183,24 @@ Linting & ESLint & Code quality checking \\
 \label{fig:backend-structure}
 \end{figure}
 
+The backend project directory is structured to separate concern areas cleanly, ensuring that adding new endpoints or modifying database tables is straightforward and predictable. The physical codebase organization is detailed below:
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{src/:} The core directory containing the execution code of the backend application:
+        \begin{itemize}
+            \item \textbf{config/:} Contains configuration files for third-party integrations, environment variables parsing, and database initialization.
+            \item \textbf{controllers/:} Entry points for network requests. They validate client inputs, extract route parameters, and delegate execution to the service layer.
+            \item \textbf{services/:} Implements business logic and coordinates domain operations. This layer talks directly to models and external integrations.
+            \item \textbf{models/:} Defines the Mongoose schemas representing database collections in MongoDB Atlas, including indexing and validation rules.
+            \item \textbf{routes/:} Express router files that structure API endpoints into logical sub-routes (e.g., auth routes, billing routes).
+            \item \textbf{middlewares/:} Intermediate handlers that perform cross-cutting tasks such as validating JWT tokens, logging requests with Pino, and catching unhandled exceptions.
+            \item \textbf{utils/:} Houses small, stateless helper functions such as date formatters and password hashing wrappers.
+        \end{itemize}
+    \item \textbf{\_\_tests\_\_/:} Contains Jest unit and integration test suites, mimicking the folder structure of \texttt{src/} to test components in isolation.
+    \item \textbf{scripts/:} Utility scripts for database seeding, running maintenance procedures, and clearing logs.
+    \item \textbf{Entry Files:} \texttt{app.ts} instantiates the Express application and binds middlewares, while \texttt{server.ts} acts as the launcher that binds the app to a network port and starts the server.
+\end{itemize}
+
 \subsubsection{Frontend Package Structure}
 \begin{figure}[H]
 \centering
@@ -224,6 +255,24 @@ Linting & ESLint & Code quality checking \\
 \caption{Frontend Package Structure}
 \label{fig:frontend-structure}
 \end{figure}
+
+The frontend client codebase is structured following component-driven best practices, organizing reusable UI atoms separately from high-level page views. The physical files are arranged as follows:
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{src/:} The main source directory for the React application:
+        \begin{itemize}
+            \item \textbf{components/:} Reusable, presentational components (buttons, inputs, charts, cards) and layouts that compose the visual interface.
+            \item \textbf{pages/:} High-level page containers representing entire views linked to application routes (e.g., \texttt{DashboardPage}, \texttt{PaymentPage}).
+            \item \textbf{contexts/:} React context providers managing global, shared state like user authentication status, theme controls, or active parking zone metrics.
+            \item \textbf{hooks/:} Custom React hooks encapsulating stateful client logic, such as data fetching, form handling, and WebSocket event listening.
+            \item \textbf{services/:} API service functions that utilize Axios to communicate with Railway backend endpoints, handling serialization and type mapping.
+            \item \textbf{types/:} TypeScript interfaces, type aliases, and enums that define API payloads and application data structures to guarantee type safety.
+            \item \textbf{utils/:} Stateless client-side utilities such as string formatters and local storage wrappers.
+        \end{itemize}
+    \item \textbf{public/:} Houses static assets (icons, images, logos) served directly to the client without passing through the Vite bundler.
+    \item \textbf{\_\_tests\_\_/:} Houses Vitest unit tests for components and custom hooks to verify user interaction flows.
+    \item \textbf{Entry Files:} \texttt{main.tsx} acts as the application mounting point inside the DOM, while \texttt{App.tsx} configures global routing tables and wraps the app in necessary state context providers.
+\end{itemize}
 
 \subsection{Data Flow Architecture}
 

@@ -1,4 +1,14 @@
 \section{Use-case diagram \& Use-case detail}
+
+To design the smart parking system for the university campus, the system's functional requirements have been divided into 4 modules. The modular architecture is chosen to ensure scalability, facilitate independent deployment of hardware and software components, and ensure high availability and security across campus-wide installations. Each module addresses a distinct phase of the parking lifecycle or a key operational domain:
+
+\begin{enumerate}[label=\bfseries Module \arabic*:, leftmargin=*]
+    \item \textbf{Access Control:} Manages physical entry and exit points of the parking facility. It integrates hardware components (automatic barriers, RFID card readers, loop detectors, and license plate recognition cameras) with authentication services (HCMUT SSO for university members and a local dispenser for temporary visitors). This module ensures only authorized vehicles enter the campus parking areas and maintains strict security boundaries.
+    \item \textbf{Monitoring \& Guidance:} Focuses on real-time state tracking and driver guidance inside the parking zones. By utilizing ultrasonic or geomagnetic occupancy sensors in each slot, this module monitors parking availability. It dynamically communicates this data to dynamic signage boards at entryways and provides campus users with real-time navigation paths via mobile/web interfaces, minimizing congestion and searching time.
+    \item \textbf{Billing \& Payment:} Oversees the financial lifecycle of parking sessions. It automatically calculates fees based on flexible pricing policies (differentiating faculty, staff, students, and guests) and the duration of stay. It supports automated billing, integrates with secure payment gateways (such as BKPAY), generates electronic invoices, and provides comprehensive tools for financial reconciliation and dispute resolution.
+    \item \textbf{System \& Admin:} Serves as the central administrative backbone of the entire infrastructure. It allows system administrators to configure operating parameters, manage user accounts and permissions, monitor the operational health of IoT devices (sensors, gateways, cameras, signage), audit security logs, and generate business intelligence reports for campus planning.
+\end{enumerate}
+
 \subsection{Module 1: Access Control}
 \begin{figure}[H]
     \centering

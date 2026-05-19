@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.6: Report payment issue} \label{tab:uc3.6} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -39,7 +39,4 @@ Exception Flows &
 \textbf{E1 - Invalid File Upload:} At step 8, if the uploaded screenshot exceeds the limit (>5MB) or is in an unsupported format, the system rejects the submission and displays: ``File size must be under 5MB and in JPG, PNG, or PDF format. Please re-upload your proof.'' \par \vspace{0.5em}
 \textbf{E2 - Missing Mandatory Information:} At step 8, if the user leaves the Description or Issue Category blank, the system prevents submission and highlights the missing fields in red. \\
 \hline
-\end{tabularx}
-\caption{UC 3.6: Report payment issue}
-\label{tab:uc3.6}
-\end{table}
+\end{xltabular}

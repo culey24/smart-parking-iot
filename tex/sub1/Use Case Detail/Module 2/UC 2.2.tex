@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 2.2: View and manage parking availability} \label{tab:uc2.2} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -32,7 +32,4 @@ Alternate Flows &
 Exception Flows & 
 \textbf{A1: Sensors disconnection (at step 3):} The system detects lost connection or timeout from a specific IoT device. The status is updated to ``OFFLINE/UNKNOWN''. The system and/or Operators notify the IT team and System Admin. The system generates a maintenance ticket in the Error log. \\
 \hline
-\end{tabularx}
-\caption{UC 2.2: View and manage parking availability}
-\label{tab:uc2.2}
-\end{table}
+\end{xltabular}

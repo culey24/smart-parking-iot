@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 1.3: Exit Parking for Learners/Faculty Members} \label{tab:uc1.3} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -31,7 +31,4 @@ Exception Flows &
 \textbf{E2: Plate Mismatch or Barrier Stuck:} If the exit camera detects a mismatch or if the barrier malfunctions, the flow transfers to UC 1.5 (Manual Controlling) for manual verification. \par \vspace{0.5em}
 \textbf{E3: Unpaid Previous Debt:} The system detects an unpaid BKPAY bill. The barrier remains closed, prompting the user to settle their account. \\
 \hline
-\end{tabularx}
-\caption{UC 1.3: Exit Parking for Learners/Faculty Members}
-\label{tab:uc1.3}
-\end{table}
+\end{xltabular}

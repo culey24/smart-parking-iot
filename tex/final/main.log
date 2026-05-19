@@ -1,12 +1,12 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.4.28)  19 MAY 2026 17:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2026.4.28)  19 MAY 2026 23:47
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**main.tex
-(./main.tex
+**/home/culey/Developer/Projects/smart-parking-iot/tex/final/main.tex
+(/home/culey/Developer/Projects/smart-parking-iot/tex/final/main.tex
 LaTeX2e <2022-11-01> patch level 1
-L3 programming layer <2023-02-22>
-(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+L3 programming layer <2023-02-22> (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
 (/usr/share/texlive/texmf-dist/tex/latex/base/size12.clo
 File: size12.clo 2022/07/02 v1.4n Standard LaTeX file (size option)
@@ -22,67 +22,46 @@ File: size12.clo 2022/07/02 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip48
 \belowcaptionskip=\skip49
 \bibindent=\dimen140
-)
-(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
-)
-(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2021/02/14 v1.3d Input encoding file
 \inpenc@prehook=\toks16
 \inpenc@posthook=\toks17
-)
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
 \pgfutil@everybye=\toks18
 \pgfutil@tempdima=\dimen141
 \pgfutil@tempdimb=\dimen142
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
 \pgfutil@abb=\box51
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
 Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
 ))
 Package: pgf 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
-(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
-
-(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks19
-)
-(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
 Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
-
-(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
 Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 107.
-
-(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
 File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen143
 \Gin@req@width=\dimen144
-)
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
 Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks20
 \pgfkeys@temptoks=\toks21
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
-.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks22
 ))
 \pgf@x=\dimen145
@@ -109,31 +88,23 @@ Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
 File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
 )
 Driver file for pgf: pgfsys-pdftex.def
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
 File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
-f
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
-)))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
-tex
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfsyssoftpath@smallbuffer@items=\count198
 \pgfsyssoftpath@bigbuffer@items=\count199
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
-tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
 Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
-
-(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 227.
-
-(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1353.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1357.
 Package xcolor Info: Model `RGB' extended on input line 1369.
@@ -143,44 +114,18 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
 Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
 \pgfmath@dimen=\dimen155
 \pgfmath@count=\count266
 \pgfmath@box=\box52
 \pgfmath@toks=\toks26
 \pgfmath@stack@operand=\toks27
 \pgfmath@stack@operation=\toks28
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
-.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonomet
-ric.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.cod
-e.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison
-.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.
-tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code
-.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.
-tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerari
-thmetics.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count267
-))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
-x
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@picminx=\dimen156
 \pgf@picmaxx=\dimen157
@@ -196,116 +141,75 @@ File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@yy=\dimen167
 \pgf@zx=\dimen168
 \pgf@zy=\dimen169
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
-code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@path@lastx=\dimen170
 \pgf@path@lasty=\dimen171
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
-.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@shorten@end@additional=\dimen172
 \pgf@shorten@start@additional=\dimen173
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
-x
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfpic=\box53
 \pgf@hbox=\box54
 \pgf@layerbox@main=\box55
 \pgf@picture@serial@count=\count268
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
-ode.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgflinewidth=\dimen174
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
-s.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@pt@x=\dimen175
 \pgf@pt@y=\dimen176
 \pgf@pt@temp=\dimen177
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.t
-ex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
 File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing
-.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
-x
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfarrowsep=\dimen178
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@max=\dimen179
 \pgf@sys@shading@range@num=\count269
 \pgf@shadingcount=\count270
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
-tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfexternal@startupbox=\box56
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
-x
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.c
-ode.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
 File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.
-tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
 File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfnodeparttextbox=\box57
 ) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
-.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
 \pgf@nodesepstart=\dimen180
 \pgf@nodesepend=\dimen181
-)
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
-.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
-)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
-(/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
 \pgffor@iter=\dimen182
 \pgffor@skip=\dimen183
 \pgffor@stack=\toks29
 \pgffor@toks=\toks30
-))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
 Package: tikz 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
-.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgf@plot@mark@count=\count271
 \pgfplotmarksize=\dimen184
@@ -326,30 +230,22 @@ File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \tikznumberofchildren=\count273
 \tikznumberofcurrentchild=\count274
 \tikz@fig@count=\count275
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfmatrixcurrentrow=\count276
 \pgfmatrixcurrentcolumn=\count277
 \pgf@matrix@numberofcolumns=\count278
 )
 \tikz@expandcount=\count279
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarytopaths.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)))
-(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+))) (/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
 Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
 \ESO@tempdima=\dimen193
 \ESO@tempdimb=\dimen194
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarypositioning.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.
-code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfarrowinset=\dimen195
 \pgfarrowlength=\dimen196
@@ -357,11 +253,9 @@ File: pgflibraryarrows.meta.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \pgfarrowlinewidth=\dimen198
 ) (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
-
-(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
-
-(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2022/02/03 v1.0f TeX engine tests
 ))
 \Gm@cnth=\count280
@@ -376,20 +270,15 @@ Package: iftex 2022/02/03 v1.0f TeX engine tests
 \Gm@layouthoffset=\dimen261
 \Gm@layoutvoffset=\dimen262
 \Gm@dimlist=\toks31
-)
-(/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage.sty
 Package: lastpage 2023/03/07 v2.0a lastpage: 2.09 or 2e? (HMM)
-
-(/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage2e.sty
-Package: lastpage2e 2023/03/07 v2.0a Decide which 2e lastpage version to use (H
-MM)
-
-(/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpagemodern.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpage2e.sty
+Package: lastpage2e 2023/03/07 v2.0a Decide which 2e lastpage version to use (HMM)
+ (/usr/share/texlive/texmf-dist/tex/latex/lastpage/lastpagemodern.sty
 Package: lastpagemodern 2023-03-07 v2.0a Refers to last page's name (HMM; JPG)
 ) 
 )) (/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 Package: fancyhdr 2022/11/09 v4.1 Extensive control of page headers and footers
-
 \f@nch@headwidth=\skip50
 \f@nch@O@elh=\skip51
 \f@nch@O@erh=\skip52
@@ -399,8 +288,7 @@ Package: fancyhdr 2022/11/09 v4.1 Extensive control of page headers and footers
 \f@nch@O@erf=\skip56
 \f@nch@O@olf=\skip57
 \f@nch@O@orf=\skip58
-)
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks32
 \symAMSa=\mathgroup4
@@ -408,88 +296,28 @@ Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-)
-(/usr/share/texlive/texmf-dist/tex/latex/pgfplots/pgfplots.sty
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex)
+) (/usr/share/texlive/texmf-dist/tex/latex/pgfplots/pgfplots.sty (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
 \t@pgfplots@toka=\toks33
 \t@pgfplots@tokb=\toks34
 \t@pgfplots@tokc=\toks35
 \pgfplots@tmpa=\dimen263
 \c@pgfplots@coordindex=\count283
 \c@pgfplots@scanlineindex=\count284
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code
-.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.t
-ex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldp
-gfsupp_loader.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex
-)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_loader.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
 Package pgfplots: loading complementary utilities for your pgf version...
 \t@pgf@toka=\toks36
 \t@pgf@tokb=\toks37
 \t@pgf@tokc=\toks38
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldp
-gfsupp_pgfutil-common-lists.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotslists
-tructure.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotslists
-tructureext.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray
-.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructure.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructureext.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count285
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatri
-x.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshare
-d.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatrix.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshared.code.tex
 \c@pgfplotstable@counta=\count286
 \t@pgfplotstable@a=\toks39
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque
-.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.te
-x
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.co
-de.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code
-.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.sur
-fshading.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count287
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surf
-shading.pgfsys-pdftex.def)))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.code.
-tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.code.tex
-))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.code.t
-ex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.code.t
-ex
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandler.cod
-e.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.code.
-tex)))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessing.cod
-e.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.code.tex
-) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.tex
-) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.tex)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarydecorations.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.cod
-e.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandler.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.code.tex))) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessing.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen264
 \pgfdecoratedremainingdistance=\dimen265
 \pgfdecoratedinputsegmentcompleteddistance=\dimen266
@@ -500,17 +328,7 @@ e.tex
 \pgfdecorationsegmentlength=\dimen270
 )
 \tikz@lib@dec@box=\box62
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarydecorations.pathmorphing.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrary
-decorations.pathmorphing.code.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarydecorations.pathreplacing.code.tex
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrary
-decorations.pathreplacing.code.tex))
-(/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.co
-ntourlua.code.tex)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathmorphing.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathmorphing.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathreplacing.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathreplacing.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count289
 \pgfplots@xmin@reg=\dimen271
 \pgfplots@xmax@reg=\dimen272
@@ -518,13 +336,9 @@ ntourlua.code.tex)
 \pgfplots@ymax@reg=\dimen274
 \pgfplots@zmin@reg=\dimen275
 \pgfplots@zmax@reg=\dimen276
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibraryplotmarks.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.co
-de.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))) (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
@@ -545,19 +359,16 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count292
 \@lastruleclass=\count293
 \@thisrulewidth=\dimen289
-)
-(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count294
 \float@exts=\toks40
 \float@box=\box63
 \@float@everytoks=\toks41
 \@floatcapt=\box64
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
 Package: tabularx 2020/01/15 v2.11c `tabularx' package (DPC)
-
-(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
 Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
 \col@sep=\dimen290
 \ar@mcellbox=\box65
@@ -574,264 +385,245 @@ Package: array 2022/09/04 v2.5g Tabular extension package (FMi)
 \TX@delta=\dimen296
 \TX@cols=\count295
 \TX@ftn=\toks43
-)
-(/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/xltabular/xltabular.sty
+Package: xltabular 2020/11/04 v0.2e `xltabular' package (hv,RN)
+ (/usr/share/texlive/texmf-dist/tex/latex/ltablex/ltablex.sty
+Package: ltablex 2014/08/13 v1.1 Modified tabularx
+ (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
+\LTleft=\skip61
+\LTright=\skip62
+\LTpre=\skip63
+\LTpost=\skip64
+\LTchunksize=\count296
+\LTcapwidth=\dimen297
+\LT@head=\box67
+\LT@firsthead=\box68
+\LT@foot=\box69
+\LT@lastfoot=\box70
+\LT@gbox=\box71
+\LT@cols=\count297
+\LT@rows=\count298
+\c@LT@tables=\count299
+\c@LT@chunks=\count300
+\LT@p@ftn=\toks44
+))) (/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
 Package: colortbl 2022/06/20 v1.0f Color table columns (DPC)
-\everycr=\toks44
-\minrowclearance=\skip61
-\rownum=\count296
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tabularray/tabularray.sty
-(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+\everycr=\toks45
+\minrowclearance=\skip65
+\rownum=\count301
+) (/usr/share/texlive/texmf-dist/tex/latex/tabularray/tabularray.sty (/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
 Package: expl3 2023-02-22 L3 programming layer (loader) 
-
-(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2023-01-16 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count297
-\l__pdf_internal_box=\box67
+\l__color_backend_stack_int=\count302
+\l__pdf_internal_box=\box72
 ))
 Package: tabularray 2023-03-01 v2023A Typeset tabulars and arrays with LaTeX3
-\l__tblr_a_int=\count298
-\l__tblr_c_int=\count299
-\l__tblr_r_int=\count300
-\l__tblr_d_dim=\dimen297
-\l__tblr_h_dim=\dimen298
-\l__tblr_o_dim=\dimen299
-\l__tblr_p_dim=\dimen300
-\l__tblr_q_dim=\dimen301
-\l__tblr_r_dim=\dimen302
-\l__tblr_s_dim=\dimen303
-\l__tblr_t_dim=\dimen304
-\l__tblr_v_dim=\dimen305
-\l__tblr_w_dim=\dimen306
-\l__tblr_a_box=\box68
-\l__tblr_b_box=\box69
-\l__tblr_c_box=\box70
-\l__tblr_d_box=\box71
-\g__tblr_table_count_int=\count301
-\c@colnum=\count302
-\c@rowcount=\count303
-\c@colcount=\count304
-\abovesep=\dimen307
-\belowsep=\dimen308
-\leftsep=\dimen309
-\rightsep=\dimen310
-\g_tblr_level_int=\count305
-\g__tblr_data_row_key_count_int=\count306
-\g__tblr_data_column_key_count_int=\count307
-\g__tblr_data_cell_key_count_int=\count308
-\g__tblr_array_int=\count309
-\l__tblr_key_count_int=\count310
-\l__tblr_key_quotient_int=\count311
-\l__tblr_key_quotient_two_int=\count312
-\l__tblr_key_remainder_int=\count313
-\g__tblr_data_str_value_count_int=\count314
-\rulewidth=\dimen311
-\l__tblr_strut_dp_dim=\dimen312
-\l__tblr_strut_ht_dim=\dimen313
-\g__tblr_cell_wd_dim=\dimen314
-\g__tblr_cell_ht_dim=\dimen315
-\g__tblr_cell_head_dim=\dimen316
-\g__tblr_cell_foot_dim=\dimen317
-\l__column_target_dim=\dimen318
-\l__tblr_caption_box=\box72
-\l__tblr_caption_left_box=\box73
-\l__tblr_row_head_box=\box74
-\l__tblr_row_foot_box=\box75
-\l__tblr_row_head_foot_dim=\dimen319
-\tablewidth=\dimen320
-\l__tblr_table_firsthead_box=\box76
-\l__tblr_table_middlehead_box=\box77
-\l__tblr_table_lasthead_box=\box78
-\l__tblr_table_firstfoot_box=\box79
-\l__tblr_table_middlefoot_box=\box80
-\l__tblr_table_lastfoot_box=\box81
-\l__tblr_remain_height_dim=\dimen321
-\l__tblr_long_from_int=\count315
-\l__tblr_long_to_int=\count316
-\l__tblr_curr_i_int=\count317
-\l__tblr_prev_i_int=\count318
-\l__tblr_table_page_int=\count319
-\l__tblr_table_head_box=\box82
-\l__tblr_table_foot_box=\box83
-\l__tblr_table_head_foot_dim=\dimen322
-\l__tblr_table_head_body_foot_dim=\dimen323
-\l__tblr_table_box=\box84
-\l__tblr_table_hlines_box=\box85
-\l__tblr_hline_box=\box86
-\l__tblr_row_box=\box87
-\l__tblr_col_o_wd_dim=\dimen324
-\l__tblr_col_b_wd_dim=\dimen325
-\l__tblr_hline_leftskip_dim=\dimen326
-\l__tblr_hline_rightskip_dim=\dimen327
-\l__tblr_row_ht_dim=\dimen328
-\l__tblr_row_dp_dim=\dimen329
-\l__tblr_row_abovesep_dim=\dimen330
-\l__tblr_row_belowsep_dim=\dimen331
-\l__tblr_row_vlines_box=\box88
-\l__tblr_vline_box=\box89
-\l__tblr_cell_box=\box90
-\l__row_upper_dim=\dimen332
-\l__row_lower_dim=\dimen333
-\l__row_vpace_dim=\dimen334
-\l__tblr_vline_aboveskip_dim=\dimen335
-\l__tblr_vline_belowskip_dim=\dimen336
-\l__tblr_cell_wd_dim=\dimen337
-\l__tblr_cell_ht_dim=\dimen338
-\l__tblr_diag_box=\box91
-)
-(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+\l__tblr_a_int=\count303
+\l__tblr_c_int=\count304
+\l__tblr_r_int=\count305
+\l__tblr_d_dim=\dimen298
+\l__tblr_h_dim=\dimen299
+\l__tblr_o_dim=\dimen300
+\l__tblr_p_dim=\dimen301
+\l__tblr_q_dim=\dimen302
+\l__tblr_r_dim=\dimen303
+\l__tblr_s_dim=\dimen304
+\l__tblr_t_dim=\dimen305
+\l__tblr_v_dim=\dimen306
+\l__tblr_w_dim=\dimen307
+\l__tblr_a_box=\box73
+\l__tblr_b_box=\box74
+\l__tblr_c_box=\box75
+\l__tblr_d_box=\box76
+\g__tblr_table_count_int=\count306
+\c@colnum=\count307
+\c@rowcount=\count308
+\c@colcount=\count309
+\abovesep=\dimen308
+\belowsep=\dimen309
+\leftsep=\dimen310
+\rightsep=\dimen311
+\g_tblr_level_int=\count310
+\g__tblr_data_row_key_count_int=\count311
+\g__tblr_data_column_key_count_int=\count312
+\g__tblr_data_cell_key_count_int=\count313
+\g__tblr_array_int=\count314
+\l__tblr_key_count_int=\count315
+\l__tblr_key_quotient_int=\count316
+\l__tblr_key_quotient_two_int=\count317
+\l__tblr_key_remainder_int=\count318
+\g__tblr_data_str_value_count_int=\count319
+\rulewidth=\dimen312
+\l__tblr_strut_dp_dim=\dimen313
+\l__tblr_strut_ht_dim=\dimen314
+\g__tblr_cell_wd_dim=\dimen315
+\g__tblr_cell_ht_dim=\dimen316
+\g__tblr_cell_head_dim=\dimen317
+\g__tblr_cell_foot_dim=\dimen318
+\l__column_target_dim=\dimen319
+\l__tblr_caption_box=\box77
+\l__tblr_caption_left_box=\box78
+\l__tblr_row_head_box=\box79
+\l__tblr_row_foot_box=\box80
+\l__tblr_row_head_foot_dim=\dimen320
+\tablewidth=\dimen321
+\l__tblr_table_firsthead_box=\box81
+\l__tblr_table_middlehead_box=\box82
+\l__tblr_table_lasthead_box=\box83
+\l__tblr_table_firstfoot_box=\box84
+\l__tblr_table_middlefoot_box=\box85
+\l__tblr_table_lastfoot_box=\box86
+\l__tblr_remain_height_dim=\dimen322
+\l__tblr_long_from_int=\count320
+\l__tblr_long_to_int=\count321
+\l__tblr_curr_i_int=\count322
+\l__tblr_prev_i_int=\count323
+\l__tblr_table_page_int=\count324
+\l__tblr_table_head_box=\box87
+\l__tblr_table_foot_box=\box88
+\l__tblr_table_head_foot_dim=\dimen323
+\l__tblr_table_head_body_foot_dim=\dimen324
+\l__tblr_table_box=\box89
+\l__tblr_table_hlines_box=\box90
+\l__tblr_hline_box=\box91
+\l__tblr_row_box=\box92
+\l__tblr_col_o_wd_dim=\dimen325
+\l__tblr_col_b_wd_dim=\dimen326
+\l__tblr_hline_leftskip_dim=\dimen327
+\l__tblr_hline_rightskip_dim=\dimen328
+\l__tblr_row_ht_dim=\dimen329
+\l__tblr_row_dp_dim=\dimen330
+\l__tblr_row_abovesep_dim=\dimen331
+\l__tblr_row_belowsep_dim=\dimen332
+\l__tblr_row_vlines_box=\box93
+\l__tblr_vline_box=\box94
+\l__tblr_cell_box=\box95
+\l__row_upper_dim=\dimen333
+\l__row_lower_dim=\dimen334
+\l__row_vpace_dim=\dimen335
+\l__tblr_vline_aboveskip_dim=\dimen336
+\l__tblr_vline_belowskip_dim=\dimen337
+\l__tblr_cell_wd_dim=\dimen338
+\l__tblr_cell_ht_dim=\dimen339
+\l__tblr_diag_box=\box96
+) (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count320
-)
-(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+\etb@tempcnta=\count325
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
 Package: amsmath 2022/04/08 v2.17n AMS math features
-\@mathmargin=\skip62
+\@mathmargin=\skip66
 
 For additional information on amsmath, use the `?' option.
 (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
 Package: amstext 2021/08/26 v2.01 AMS text
-
-(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
-\@emptytoks=\toks45
-\ex@=\dimen339
-))
-(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+\@emptytoks=\toks46
+\ex@=\dimen340
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen340
-)
-(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+\pmbraise@=\dimen341
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count321
+\inf@bad=\count326
 LaTeX Info: Redefining \frac on input line 234.
-\uproot@=\count322
-\leftroot@=\count323
+\uproot@=\count327
+\leftroot@=\count328
 LaTeX Info: Redefining \overline on input line 399.
 LaTeX Info: Redefining \colon on input line 410.
-\classnum@=\count324
-\DOTSCASE@=\count325
+\classnum@=\count329
+\DOTSCASE@=\count330
 LaTeX Info: Redefining \ldots on input line 496.
 LaTeX Info: Redefining \dots on input line 499.
 LaTeX Info: Redefining \cdots on input line 620.
-\Mathstrutbox@=\box92
-\strutbox@=\box93
+\Mathstrutbox@=\box97
+\strutbox@=\box98
 LaTeX Info: Redefining \big on input line 722.
 LaTeX Info: Redefining \Big on input line 723.
 LaTeX Info: Redefining \bigg on input line 724.
 LaTeX Info: Redefining \Bigg on input line 725.
-\big@size=\dimen341
+\big@size=\dimen342
 LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
-\macc@depth=\count326
+\macc@depth=\count331
 LaTeX Info: Redefining \bmod on input line 905.
 LaTeX Info: Redefining \pmod on input line 910.
 LaTeX Info: Redefining \smash on input line 940.
 LaTeX Info: Redefining \relbar on input line 970.
 LaTeX Info: Redefining \Relbar on input line 971.
-\c@MaxMatrixCols=\count327
+\c@MaxMatrixCols=\count332
 \dotsspace@=\muskip16
-\c@parentequation=\count328
-\dspbrk@lvl=\count329
-\tag@help=\toks46
-\row@=\count330
-\column@=\count331
-\maxfields@=\count332
-\andhelp@=\toks47
-\eqnshift@=\dimen342
-\alignsep@=\dimen343
-\tagshift@=\dimen344
-\tagwidth@=\dimen345
-\totwidth@=\dimen346
-\lineht@=\dimen347
-\@envbody=\toks48
-\multlinegap=\skip63
-\multlinetaggap=\skip64
-\mathdisplay@stack=\toks49
+\c@parentequation=\count333
+\dspbrk@lvl=\count334
+\tag@help=\toks47
+\row@=\count335
+\column@=\count336
+\maxfields@=\count337
+\andhelp@=\toks48
+\eqnshift@=\dimen343
+\alignsep@=\dimen344
+\tagshift@=\dimen345
+\tagwidth@=\dimen346
+\totwidth@=\dimen347
+\lineht@=\dimen348
+\@envbody=\toks49
+\multlinegap=\skip67
+\multlinetaggap=\skip68
+\mathdisplay@stack=\toks50
 LaTeX Info: Redefining \[ on input line 2953.
 LaTeX Info: Redefining \] on input line 2954.
-)
-(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2019/06/20 v3.9 Customized lists
-\labelindent=\skip65
-\enit@outerparindent=\dimen348
-\enit@toks=\toks50
-\enit@inbox=\box94
-\enit@count@id=\count333
-\enitdp@description=\count334
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tools/indentfirst.sty
+\labelindent=\skip69
+\enit@outerparindent=\dimen349
+\enit@toks=\toks51
+\enit@inbox=\box99
+\enit@count@id=\count338
+\enitdp@description=\count339
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/indentfirst.sty
 Package: indentfirst 1995/11/23 v1.03 Indent first paragraph (DPC)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
-\lst@mode=\count335
-\lst@gtempboxa=\box95
-\lst@token=\toks51
-\lst@length=\count336
-\lst@currlwidth=\dimen349
-\lst@column=\count337
-\lst@pos=\count338
-\lst@lostspace=\dimen350
-\lst@width=\dimen351
-\lst@newlines=\count339
-\lst@lineno=\count340
-\lst@maxwidth=\dimen352
-
-(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count340
+\lst@gtempboxa=\box100
+\lst@token=\toks52
+\lst@length=\count341
+\lst@currlwidth=\dimen350
+\lst@column=\count342
+\lst@pos=\count343
+\lst@lostspace=\dimen351
+\lst@width=\dimen352
+\lst@newlines=\count344
+\lst@lineno=\count345
+\lst@maxwidth=\dimen353
+ (/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty
 File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
-\c@lstnumber=\count341
-\lst@skipnumbers=\count342
-\lst@framebox=\box96
-)
-(/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg
+\c@lstnumber=\count346
+\lst@skipnumbers=\count347
+\lst@framebox=\box101
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg
 File: listings.cfg 2023/02/27 1.9 listings configuration
 ))
 Package: listings 2023/02/27 1.9 (Carsten Heinz)
-
-(/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2023/02/27 1.9 listings language file
-)
-(/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang2.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang2.sty
 File: lstlang2.sty 2023/02/27 1.9 listings language file
-)
-(/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang3.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang3.sty
 File: lstlang3.sty 2023/02/27 1.9 listings language file
-)
-(/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty
 Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
-)
-(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
 Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
-\multirow@colwidth=\skip66
-\multirow@cntb=\count343
-\multirow@dima=\skip67
-\bigstrutjot=\dimen353
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
-Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
-\LTleft=\skip68
-\LTright=\skip69
-\LTpre=\skip70
-\LTpost=\skip71
-\LTchunksize=\count344
-\LTcapwidth=\dimen354
-\LT@head=\box97
-\LT@firsthead=\box98
-\LT@foot=\box99
-\LT@lastfoot=\box100
-\LT@gbox=\box101
-\LT@cols=\count345
-\LT@rows=\count346
-\c@LT@tables=\count347
-\c@LT@chunks=\count348
-\LT@p@ftn=\toks52
-)
-(/usr/share/texlive/texmf-dist/tex/latex/seqsplit/seqsplit.sty
-Package: seqsplit 2006/08/07 v0.1 Splitting long sequences (DNA, RNA, proteins,
- etc.) 
-)
-(/usr/share/texlive/texmf-dist/tex/latex/ragged2e/ragged2e.sty
+\multirow@colwidth=\skip70
+\multirow@cntb=\count348
+\multirow@dima=\skip71
+\bigstrutjot=\dimen354
+) (/usr/share/texlive/texmf-dist/tex/latex/seqsplit/seqsplit.sty
+Package: seqsplit 2006/08/07 v0.1 Splitting long sequences (DNA, RNA, proteins, etc.) 
+) (/usr/share/texlive/texmf-dist/tex/latex/ragged2e/ragged2e.sty
 Package: ragged2e 2023/02/25 v3.4 ragged2e Package
 \CenteringLeftskip=\skip72
 \RaggedLeftLeftskip=\skip73
@@ -847,24 +639,19 @@ Package: ragged2e 2023/02/25 v3.4 ragged2e Package
 \RaggedLeftParindent=\skip83
 \RaggedRightParindent=\skip84
 \JustifyingParindent=\skip85
-)
-(/usr/share/texlive/texmf-dist/tex/latex/algorithm2e/algorithm2e.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/algorithm2e/algorithm2e.sty
 Package: algorithm2e 2017/07/18 v5.2 algorithms environments
 \c@AlgoLine=\count349
-
-(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
 Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
 )
 \algocf@hangindent=\skip86
-
-(/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty
 Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
 \c@checkoddpage=\count350
-)
-(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty
 Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty
 Package: relsize 2013/03/29 ver 4.1
 )
 \skiptotal=\skip87
@@ -902,52 +689,37 @@ Package: relsize 2013/03/29 ver 4.1
 \c@algocf=\count353
 \algocf@algoframe=\box108
 \algocf@algobox=\box109
-)
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2023-02-07 v7.00v Hypertext links for LaTeX
-
-(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
-)
-
-(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)
-(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
 Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2022-05-17 v2.50 Cross-referencing by name of section
-
-(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
-
-(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count354
@@ -955,21 +727,17 @@ Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 \@linkdim=\dimen361
 \Hy@linkcounter=\count355
 \Hy@pagecounter=\count356
-
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
 File: pd1enc.def 2023-02-07 v7.00v Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-)
-(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
 Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
 )
 \Hy@SavedSpaceFactor=\count357
-
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
 File: puenc.def 2023-02-07 v7.00v Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -982,20 +750,16 @@ Package hyperref Info: Backreferencing OFF on input line 4197.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4425.
 \c@Hy@tempcnt=\count358
-
-(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4763.
 \XeTeXLinkMargin=\dimen362
-
-(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
-
-(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
-)
+ (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count359
 \Field@Width=\dimen363
@@ -1007,8 +771,7 @@ Package hyperref Info: backreferencing OFF on input line 6057.
 Package hyperref Info: Link coloring OFF on input line 6062.
 Package hyperref Info: Link coloring with OCG OFF on input line 6067.
 Package hyperref Info: PDF/A mode OFF on input line 6072.
-
-(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
@@ -1017,52 +780,45 @@ package with kernel methods
 \c@Hfootnote=\count362
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
-
-(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
 File: hpdftex.def 2023-02-07 v7.00v Hyperref driver for pdfTeX
-
-(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
-Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
-kage
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend package
 with kernel methods
 )
 \Fld@listcount=\count363
 \c@bookmark@seq@number=\count364
-
-(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
 Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
-
-(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
-85.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 285.
 )
 \Hy@SectionHShift=\skip105
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 91.
-
-(./main.aux)
+Package hyperref Info: Option `colorlinks' set `true' on input line 92.
+ (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
  (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count365
@@ -1078,12 +834,9 @@ LaTeX Font Info:    ... okay on input line 93.
 \everyMPtoPDFconversion=\toks54
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
-85.
-
-(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
-e
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1119,38 +872,30 @@ e
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package pgfplots notification 'compat/show suggested version=true': document ha
-s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
 (/usr/share/texlive/texmf-dist/tex/latex/ninecolors/ninecolors.sty
 Package: ninecolors 2022-02-13 vv2022D Select colors with proper color contrast
-
-
-(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
 Package: xparse 2023-02-02 L3 Experimental document command parser
 ))
 \c@lstlisting=\count371
-Package hyperref Info: Link coloring ON on input line 93.
-
-(./main.out) (./main.out)
+Package hyperref Info: Link coloring ON on input line 94.
+ (./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-<assets/hcmut.png, id=1014, 845.0772pt x 597.6729pt>
+<assets/hcmut.png, id=954, 845.0772pt x 597.6729pt>
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 113.
+Package pdftex.def Info: assets/hcmut.png  used on input line 114.
 (pdftex.def)             Requested size: 256.0748pt x 181.10895pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 119
-.
-
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+LaTeX Font Info:    Trying to load font information for U+msa on input line 120.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 119
-.
-
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+LaTeX Font Info:    Trying to load font information for U+msb on input line 120.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) [1
 
@@ -1162,17 +907,14 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 35.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 3
-5.
-
-(/usr/share/texlive/texmf-dist/tex/latex/base/t1cmtt.fd
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 35.
+ (/usr/share/texlive/texmf-dist/tex/latex/base/t1cmtt.fd
 File: t1cmtt.fd 2022/07/10 v2.5l Standard LaTeX font definitions
 )
-pdfTeX warning (ext4): destination with the same identifier (name{page.i}) has 
-been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{page.i}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.35 ...3.7}Use Case 3.7}{49}{subsubsection.3.3.7}
+l.35 ...3.7}Use Case 3.7}{47}{subsubsection.3.3.7}
                                                   % [1]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
@@ -1198,21 +940,15 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 229.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[6]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 264.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [7])
+ [6])
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 151.
+Package pdftex.def Info: assets/hcmut.png  used on input line 152.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [8] (../sub1/sections/1-overview.tex
+ [7] (../sub1/sections/1-overview.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 16.
@@ -1227,8 +963,7 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 74.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [3])
-(../sub1/sections/2-requirements.tex
+ [3]) (../sub1/sections/2-requirements.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 10.
@@ -1250,1188 +985,1103 @@ Package pdftex.def Info: assets/hcmut.png  used on input line 98.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
  [7]
 Overfull \hbox (8.54515pt too wide) in paragraph at lines 108--109
-[]\T1/cmr/m/n/12 The sys-tem must pro-vide au-to-mated billing re-quests com-pa
-t-i-ble with the BKPAY
+[]\T1/cmr/m/n/12 The sys-tem must pro-vide au-to-mated billing re-quests com-pat-i-ble with the BKPAY
  []
 
 ) (../sub1/sections/3-usecase.tex
-<assets/submission 1/Module 1 - Enter.pdf, id=1401, 834.71848pt x 476.98201pt>
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 7.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [8]
+<assets/submission 1/Module 1 - Enter.pdf, id=1335, 834.71848pt x 476.98201pt>
 File: assets/submission 1/Module 1 - Enter.pdf Graphic file (type pdf)
 <use assets/submission 1/Module 1 - Enter.pdf>
-Package pdftex.def Info: assets/submission 1/Module 1 - Enter.pdf  used on inpu
-t line 5.
+Package pdftex.def Info: assets/submission 1/Module 1 - Enter.pdf  used on input line 15.
 (pdftex.def)             Requested size: 430.00462pt x 245.72488pt.
-<assets/submission 1/Module 1 - Exit.pdf, id=1402, 788.14452pt x 537.90965pt>
+<assets/submission 1/Module 1 - Exit.pdf, id=1336, 788.14452pt x 537.90965pt>
 File: assets/submission 1/Module 1 - Exit.pdf Graphic file (type pdf)
 <use assets/submission 1/Module 1 - Exit.pdf>
-Package pdftex.def Info: assets/submission 1/Module 1 - Exit.pdf  used on input
- line 11.
+Package pdftex.def Info: assets/submission 1/Module 1 - Exit.pdf  used on input line 21.
 (pdftex.def)             Requested size: 430.00462pt x 293.47916pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 14.
+Package pdftex.def Info: assets/hcmut.png  used on input line 24.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [8]
+ [9]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 15.
+Package pdftex.def Info: assets/hcmut.png  used on input line 25.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [9 <./assets/submission 1/Module 1 - Enter.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1471, page=2, 922.40607pt x 529.
-98pt>
+ [10 <./assets/submission 1/Module 1 - Enter.pdf>]
+<assets/Class Diagram + UseCase.drawio.pdf, id=1400, page=2, 922.40607pt x 529.98pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 2>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page2 used
- on input line 19.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page2 used on input line 29.
 (pdftex.def)             Requested size: 344.005pt x 197.65836pt.
  (../sub1/Use Case Detail/Module 1/UC 1.1.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 38.
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [10 <./assets/submission 1/Module 1 - Exit.pdf>])
+ [11 <./assets/submission 1/Module 1 - Exit.pdf>]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 23.
+Package pdftex.def Info: assets/hcmut.png  used on input line 35.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [11 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (39.01141pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 23.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[12]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1560, page=3, 876.1533pt x 458.6
-7358pt>
+ [12
+pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.35 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1484, page=3, 876.1533pt x 458.67358pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 3>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page3 used
- on input line 27.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page3 used on input line 37.
 (pdftex.def)             Requested size: 344.005pt x 180.09276pt.
- (../sub1/Use Case Detail/Module 1/UC 1.2.tex)
+ (../sub1/Use Case Detail/Module 1/UC 1.2.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 31.
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [13 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1586, page=4, 855.195pt x 414.58
-888pt>
+ [13]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 32.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [14
+pdfTeX warning (ext4): destination with the same identifier (name{table.3}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.32 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1516, page=4, 855.195pt x 414.58888pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 4>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page4 used
- on input line 35.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page4 used on input line 45.
 (pdftex.def)             Requested size: 344.005pt x 166.76888pt.
  (../sub1/Use Case Detail/Module 1/UC 1.3.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 37.
+Package pdftex.def Info: assets/hcmut.png  used on input line 34.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [14])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 39.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[15 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1613, page=5, 803.8833pt x 324.2
-5137pt>
+ [15
+pdfTeX warning (ext4): destination with the same identifier (name{table.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.34 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1538, page=5, 803.8833pt x 324.25137pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 5>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page5 used
- on input line 43.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page5 used on input line 53.
 (pdftex.def)             Requested size: 344.005pt x 138.75743pt.
-
-(../sub1/Use Case Detail/Module 1/UC 1.4.tex
+ (../sub1/Use Case Detail/Module 1/UC 1.4.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 35.
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [16])
+ [16]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 47.
+Package pdftex.def Info: assets/hcmut.png  used on input line 32.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [17 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1641, page=6, 536.96606pt x 218.
-7372pt>
+ [17
+pdfTeX warning (ext4): destination with the same identifier (name{table.5}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.32 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1566, page=6, 536.96606pt x 218.7372pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 6>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page6 used
- on input line 51.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page6 used on input line 61.
 (pdftex.def)             Requested size: 344.005pt x 140.13817pt.
  (../sub1/Use Case Detail/Module 1/UC 1.5.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 35.
+Package pdftex.def Info: assets/hcmut.png  used on input line 32.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [18])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 55.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[19 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1669, page=7, 522.99388pt x 218.
-7372pt>
+ [18 <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1588, page=7, 522.99388pt x 218.7372pt>
 File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
 <use assets/Class Diagram + UseCase.drawio.pdf, page 7>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page7 used
- on input line 59.
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page7 used on input line 69.
 (pdftex.def)             Requested size: 344.005pt x 143.88303pt.
-
-(../sub1/Use Case Detail/Module 1/UC 1.6.tex
+ (../sub1/Use Case Detail/Module 1/UC 1.6.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 36.
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [20])
+ [19
+pdfTeX warning (ext4): destination with the same identifier (name{table.6}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.3 \begin{xltabular}{
+                      \textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{...]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 63.
+Package pdftex.def Info: assets/hcmut.png  used on input line 33.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [21 <./assets/Class Diagram + UseCase.drawio.pdf>] (../sub1/Use Case Detail/Mo
-dule 1/UC 1.7.tex)
+ [20
+pdfTeX warning (ext4): destination with the same identifier (name{table.7}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.33 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>]) (../sub1/Use Case Detail/Module 1/UC 1.7.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 66.
+Package pdftex.def Info: assets/hcmut.png  used on input line 32.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [22]
-(../sub1/Use Case Detail/Module 1/UC 1.8.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 69.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [23]
-<assets/submission 1/Module 2.pdf, id=1710, 757.42972pt x 669.4009pt>
-File: assets/submission 1/Module 2.pdf Graphic file (type pdf)
-<use assets/submission 1/Module 2.pdf>
-Package pdftex.def Info: assets/submission 1/Module 2.pdf  used on input line 7
-3.
-(pdftex.def)             Requested size: 430.00462pt x 380.03033pt.
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 77.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [24]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1717, page=8, 703.66888pt x 253.
-90858pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 8>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page8 used
- on input line 81.
-(pdftex.def)             Requested size: 344.005pt x 124.1296pt.
-
-(../sub1/Use Case Detail/Module 2/UC 2.1.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 40.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [25 <./assets/submission 1/Module 2.pdf>])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 85.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [26 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (65.60364pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 85.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[27]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1805, page=9, 602.25pt x 268.121
-69pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 9>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page9 used
- on input line 89.
-(pdftex.def)             Requested size: 344.005pt x 153.15823pt.
- (../sub1/Use Case Detail/Module 2/UC 2.2.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 93.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [28 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1828, page=10, 753.77606pt x 409
-.53pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 10>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page10 use
-d on input line 97.
-(pdftex.def)             Requested size: 344.005pt x 186.90509pt.
- (../sub1/Use Case Detail/Module 2/UC 2.3.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 40.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [29])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 101.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[30 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (106.40366pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 101.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[31]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1867, page=11, 760.76218pt x 409
-.53pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 11>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page11 use
-d on input line 105.
-(pdftex.def)             Requested size: 344.005pt x 185.18039pt.
- (../sub1/Use Case Detail/Module 2/UC 2.4.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 109.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [32 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1894, page=12, 645.37106pt x 349
-.305pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 12>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page12 use
-d on input line 113.
-(pdftex.def)             Requested size: 344.005pt x 186.19675pt.
- (../sub1/Use Case Detail/Module 2/UC 2.5.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 36.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [33])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 117.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[34 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/submission 1/Module 3.pdf, id=1923, 748.89786pt x 496.35437pt>
-File: assets/submission 1/Module 3.pdf Graphic file (type pdf)
-<use assets/submission 1/Module 3.pdf>
-Package pdftex.def Info: assets/submission 1/Module 3.pdf  used on input line 1
-21.
-(pdftex.def)             Requested size: 430.00462pt x 285.00014pt.
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 125.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [35]
-<assets/Class Diagram + UseCase.drawio.pdf, id=1930, page=13, 652.35718pt x 349
-.305pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 13>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page13 use
-d on input line 129.
-(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
-
-(../sub1/Use Case Detail/Module 3/UC 3.1.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 48.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [36 <./assets/submission 1/Module 3.pdf>])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 133.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [37 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (199.2875pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 133.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[38]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2012, page=14, 542.025pt x 268.1
-2169pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 14>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page14 use
-d on input line 137.
-(pdftex.def)             Requested size: 344.005pt x 170.17355pt.
- (../sub1/Use Case Detail/Module 3/UC 3.2.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 141.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [39 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (240.08752pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 141.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[40]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2041, page=15, 484.69078pt x 182
-.6022pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 15>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page15 use
-d on input line 145.
-(pdftex.def)             Requested size: 344.005pt x 129.5983pt.
- (../sub1/Use Case Detail/Module 3/UC 3.3.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 149.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [41 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (188.0037pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 149.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[42]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2069, page=16, 652.35718pt x 349
-.305pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 16>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page16 use
-d on input line 153.
-(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
- (../sub1/Use Case Detail/Module 3/UC 3.4.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 157.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [43 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (174.40369pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 157.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[44]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2097, page=17, 484.69078pt x 243
-.79079pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 17>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page17 use
-d on input line 161.
-(pdftex.def)             Requested size: 344.005pt x 173.02571pt.
- (../sub1/Use Case Detail/Module 3/UC 3.5.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 165.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [45 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (168.95975pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 165.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[46]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2126, page=18, 652.35718pt x 349
-.305pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 18>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page18 use
-d on input line 169.
-(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
- (../sub1/Use Case Detail/Module 3/UC 3.6.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 173.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [47 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (310.40375pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 173.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[48]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2154, page=19, 542.025pt x 280.1
-667pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 19>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page19 use
-d on input line 177.
-(pdftex.def)             Requested size: 344.005pt x 177.81837pt.
- (../sub1/Use Case Detail/Module 3/UC 3.7.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 181.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [49 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (335.26694pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 181.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[50]
-<assets/submission 1/Module 4.pdf, id=2182, 803.10036pt x 588.49861pt>
-File: assets/submission 1/Module 4.pdf Graphic file (type pdf)
-<use assets/submission 1/Module 4.pdf>
-Package pdftex.def Info: assets/submission 1/Module 4.pdf  used on input line 1
-85.
-(pdftex.def)             Requested size: 430.00462pt x 315.09956pt.
-<assets/Class Diagram + UseCase.drawio.pdf, id=2183, page=20, 551.1792pt x 155.
-6214pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 20>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page20 use
-d on input line 193.
-(pdftex.def)             Requested size: 344.005pt x 97.13014pt.
- (../sub1/Use Case Detail/Module 4/UC 4.1.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 197.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [51 <./assets/submission 1/Module 4.pdf> <./assets/Class Diagram + UseCase.dra
-wio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2262, page=21, 595.26389pt x 274
-.1442pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 21>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page21 use
-d on input line 201.
-(pdftex.def)             Requested size: 344.005pt x 158.43065pt.
-
-(../sub1/Use Case Detail/Module 4/UC 4.2.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 35.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [52])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 205.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [53 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (8.09555pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 205.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[54]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2297, page=22, 580.08719pt x 114
-.4275pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 22>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page22 use
-d on input line 209.
-(pdftex.def)             Requested size: 344.005pt x 67.86084pt.
- (../sub1/Use Case Detail/Module 4/UC 4.3.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 213.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [55 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (44.85129pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 213.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[56]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2325, page=23, 562.01968pt x 264
-.99pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 23>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page23 use
-d on input line 217.
-(pdftex.def)             Requested size: 344.005pt x 162.20164pt.
- (../sub1/Use Case Detail/Module 4/UC 4.4.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 221.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [57 <./assets/Class Diagram + UseCase.drawio.pdf>]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2342, page=24, 566.115pt x 366.4
-0887pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 24>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page24 use
-d on input line 225.
-(pdftex.def)             Requested size: 344.005pt x 222.65926pt.
- (../sub1/Use Case Detail/Module 4/UC 4.5.tex
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 39.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [58])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 229.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[59 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (144.09561pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 229.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[60]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2372, page=25, 746.79pt x 416.51
-61pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 25>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page25 use
-d on input line 233.
-(pdftex.def)             Requested size: 344.005pt x 191.86665pt.
- (../sub1/Use Case Detail/Module 4/UC 4.6.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 237.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [61 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (225.69565pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 237.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[62]
-<assets/Class Diagram + UseCase.drawio.pdf, id=2405, page=26, 580.08719pt x 114
-.4275pt>
-File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
-<use assets/Class Diagram + UseCase.drawio.pdf, page 26>
-Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page26 use
-d on input line 241.
-(pdftex.def)             Requested size: 344.005pt x 67.86084pt.
- (../sub1/Use Case Detail/Module 4/UC 4.7.tex))
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 158.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [63 <./assets/Class Diagram + UseCase.drawio.pdf>]
-Overfull \vbox (2.65161pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 158.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[64] (../sub2/sections/1-activity-diagram.tex
-<figures/activity/uc_1_1.pdf, id=2434, 1594.03526pt x 808.94218pt>
-File: figures/activity/uc_1_1.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_1.pdf>
-Package pdftex.def Info: figures/activity/uc_1_1.pdf  used on input line 7.
-(pdftex.def)             Requested size: 344.005pt x 174.57338pt.
-<figures/activity/uc_1_2.pdf, id=2435, 1281.82881pt x 808.94218pt>
-File: figures/activity/uc_1_2.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_2.pdf>
-Package pdftex.def Info: figures/activity/uc_1_2.pdf  used on input line 14.
-(pdftex.def)             Requested size: 344.005pt x 217.09656pt.
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 17.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [65 <./figures/activity/uc_1_1.pdf>]
-<figures/activity/uc_1_3.pdf, id=2451, 1594.03526pt x 808.94218pt>
-File: figures/activity/uc_1_3.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_3.pdf>
-Package pdftex.def Info: figures/activity/uc_1_3.pdf  used on input line 21.
-(pdftex.def)             Requested size: 344.005pt x 174.57338pt.
-<figures/activity/uc_1_4.pdf, id=2452, 1594.03526pt x 808.94218pt>
-File: figures/activity/uc_1_4.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_4.pdf>
-Package pdftex.def Info: figures/activity/uc_1_4.pdf  used on input line 28.
-(pdftex.def)             Requested size: 344.005pt x 174.57338pt.
+ [21
+pdfTeX warning (ext4): destination with the same identifier (name{table.8}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.32 \end{xltabular}
+                    ]) (../sub1/Use Case Detail/Module 1/UC 1.8.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 31.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [66 <./figures/activity/uc_1_2.pdf> <./figures/activity/uc_1_3.pdf>]
-<figures/activity/uc_1_5.pdf, id=2478, 1281.82881pt x 808.94218pt>
-File: figures/activity/uc_1_5.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_5.pdf>
-Package pdftex.def Info: figures/activity/uc_1_5.pdf  used on input line 35.
-(pdftex.def)             Requested size: 344.005pt x 217.09656pt.
-<figures/activity/uc_1_6.pdf, id=2479, 1594.03526pt x 808.94218pt>
-File: figures/activity/uc_1_6.pdf Graphic file (type pdf)
-<use figures/activity/uc_1_6.pdf>
-Package pdftex.def Info: figures/activity/uc_1_6.pdf  used on input line 42.
-(pdftex.def)             Requested size: 344.005pt x 174.57338pt.
+ [22
+pdfTeX warning (ext4): destination with the same identifier (name{table.9}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.31 \end{xltabular}
+                    ])
+<assets/submission 1/Module 2.pdf, id=1629, 757.42972pt x 669.4009pt>
+File: assets/submission 1/Module 2.pdf Graphic file (type pdf)
+<use assets/submission 1/Module 2.pdf>
+Package pdftex.def Info: assets/submission 1/Module 2.pdf  used on input line 83.
+(pdftex.def)             Requested size: 430.00462pt x 380.03033pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 87.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [23]
+<assets/Class Diagram + UseCase.drawio.pdf, id=1636, page=8, 703.66888pt x 253.90858pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 8>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page8 used on input line 91.
+(pdftex.def)             Requested size: 344.005pt x 124.1296pt.
+ (../sub1/Use Case Detail/Module 2/UC 2.1.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [24 <./assets/submission 1/Module 2.pdf>]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 37.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [25
+pdfTeX warning (ext4): destination with the same identifier (name{table.10}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.37 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1719, page=9, 602.25pt x 268.12169pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 9>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page9 used on input line 99.
+(pdftex.def)             Requested size: 344.005pt x 153.15823pt.
+ (../sub1/Use Case Detail/Module 2/UC 2.2.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [26]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 35.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [27
+pdfTeX warning (ext4): destination with the same identifier (name{table.11}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.35 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1747, page=10, 753.77606pt x 409.53pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 10>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page10 used on input line 107.
+(pdftex.def)             Requested size: 344.005pt x 186.90509pt.
+ (../sub1/Use Case Detail/Module 2/UC 2.3.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [28]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 37.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [29
+pdfTeX warning (ext4): destination with the same identifier (name{table.12}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.37 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1781, page=11, 760.76218pt x 409.53pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 11>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page11 used on input line 115.
+(pdftex.def)             Requested size: 344.005pt x 185.18039pt.
+ (../sub1/Use Case Detail/Module 2/UC 2.4.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [30]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 36.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [31
+pdfTeX warning (ext4): destination with the same identifier (name{table.13}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.36 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1814, page=12, 645.37106pt x 349.305pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 12>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page12 used on input line 123.
+(pdftex.def)             Requested size: 344.005pt x 186.19675pt.
+ (../sub1/Use Case Detail/Module 2/UC 2.5.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 33.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [32 <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/submission 1/Module 3.pdf, id=1836, 748.89786pt x 496.35437pt>
+File: assets/submission 1/Module 3.pdf Graphic file (type pdf)
+<use assets/submission 1/Module 3.pdf>
+Package pdftex.def Info: assets/submission 1/Module 3.pdf  used on input line 131.
+(pdftex.def)             Requested size: 430.00462pt x 285.00014pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 135.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [33
+pdfTeX warning (ext4): destination with the same identifier (name{table.14}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.135 
+      ]
+<assets/Class Diagram + UseCase.drawio.pdf, id=1843, page=13, 652.35718pt x 349.305pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 13>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page13 used on input line 139.
+(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.1.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [34 <./assets/submission 1/Module 3.pdf>]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 45.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[67 <./figures/activity/uc_1_4.pdf> <./figures/activity/uc_1_5.pdf>]
-<figures/activity/uc_1_7.pdf, id=2505, 1594.03526pt x 808.94218pt>
+ [35
+pdfTeX warning (ext4): destination with the same identifier (name{table.15}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.45 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1921, page=14, 542.025pt x 268.12169pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 14>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page14 used on input line 147.
+(pdftex.def)             Requested size: 344.005pt x 170.17355pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.2.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [36]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 44.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [37
+pdfTeX warning (ext4): destination with the same identifier (name{table.16}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.44 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1949, page=15, 484.69078pt x 182.6022pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 15>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page15 used on input line 155.
+(pdftex.def)             Requested size: 344.005pt x 129.5983pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.3.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [38]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 41.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [39
+pdfTeX warning (ext4): destination with the same identifier (name{table.17}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.41 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=1977, page=16, 652.35718pt x 349.305pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 16>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page16 used on input line 163.
+(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.4.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [40]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 38.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [41
+pdfTeX warning (ext4): destination with the same identifier (name{table.18}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.38 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2006, page=17, 484.69078pt x 243.79079pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 17>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page17 used on input line 171.
+(pdftex.def)             Requested size: 344.005pt x 173.02571pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.5.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [42]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 38.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [43
+pdfTeX warning (ext4): destination with the same identifier (name{table.19}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.38 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2034, page=18, 652.35718pt x 349.305pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 18>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page18 used on input line 179.
+(pdftex.def)             Requested size: 344.005pt x 184.19801pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.6.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [44]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 42.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [45
+pdfTeX warning (ext4): destination with the same identifier (name{table.20}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.42 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 42.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [46])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2067, page=19, 542.025pt x 280.1667pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 19>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page19 used on input line 187.
+(pdftex.def)             Requested size: 344.005pt x 177.81837pt.
+ (../sub1/Use Case Detail/Module 3/UC 3.7.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 43.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [47
+pdfTeX warning (ext4): destination with the same identifier (name{table.21}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.43 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 43.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [48])
+<assets/submission 1/Module 4.pdf, id=2096, 803.10036pt x 588.49861pt>
+File: assets/submission 1/Module 4.pdf Graphic file (type pdf)
+<use assets/submission 1/Module 4.pdf>
+Package pdftex.def Info: assets/submission 1/Module 4.pdf  used on input line 195.
+(pdftex.def)             Requested size: 430.00462pt x 315.09956pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 199.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [49]
+<assets/Class Diagram + UseCase.drawio.pdf, id=2102, page=20, 551.1792pt x 155.6214pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 20>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page20 used on input line 203.
+(pdftex.def)             Requested size: 344.005pt x 97.13014pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.1.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 33.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [50 <./assets/submission 1/Module 4.pdf> <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2181, page=21, 595.26389pt x 274.1442pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 21>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page21 used on input line 211.
+(pdftex.def)             Requested size: 344.005pt x 158.43065pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.2.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [51
+pdfTeX warning (ext4): destination with the same identifier (name{table.22}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.3 \begin{xltabular}{
+                      \textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{...]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 32.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [52
+pdfTeX warning (ext4): destination with the same identifier (name{table.23}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.32 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2210, page=22, 580.08719pt x 114.4275pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 22>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page22 used on input line 219.
+(pdftex.def)             Requested size: 344.005pt x 67.86084pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.3.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 40.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [53
+pdfTeX warning (ext4): destination with the same identifier (name{table.24}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.40 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 40.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [54])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2239, page=23, 562.01968pt x 264.99pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 23>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page23 used on input line 227.
+(pdftex.def)             Requested size: 344.005pt x 162.20164pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.4.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 37.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [55
+pdfTeX warning (ext4): destination with the same identifier (name{table.25}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.37 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2257, page=24, 566.115pt x 366.40887pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 24>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page24 used on input line 235.
+(pdftex.def)             Requested size: 344.005pt x 222.65926pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.5.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [56]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 36.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [57
+pdfTeX warning (ext4): destination with the same identifier (name{table.26}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.36 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2280, page=25, 746.79pt x 416.5161pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 25>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page25 used on input line 243.
+(pdftex.def)             Requested size: 344.005pt x 191.86665pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.6.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [58]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 37.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [59
+pdfTeX warning (ext4): destination with the same identifier (name{table.27}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.37 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])
+<assets/Class Diagram + UseCase.drawio.pdf, id=2314, page=26, 580.08719pt x 114.4275pt>
+File: assets/Class Diagram + UseCase.drawio.pdf Graphic file (type pdf)
+<use assets/Class Diagram + UseCase.drawio.pdf, page 26>
+Package pdftex.def Info: assets/Class Diagram + UseCase.drawio.pdf , page26 used on input line 251.
+(pdftex.def)             Requested size: 344.005pt x 67.86084pt.
+ (../sub1/Use Case Detail/Module 4/UC 4.7.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 3.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [60]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 34.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [61
+pdfTeX warning (ext4): destination with the same identifier (name{table.28}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.34 \end{xltabular}
+                     <./assets/Class Diagram + UseCase.drawio.pdf>])) (../sub2/sections/1-activity-diagram.tex
+<figures/activity/uc_1_1.pdf, id=2342, 1594.03526pt x 808.94218pt>
+File: figures/activity/uc_1_1.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_1.pdf>
+Package pdftex.def Info: figures/activity/uc_1_1.pdf  used on input line 7.
+(pdftex.def)             Requested size: 344.00002pt x 174.57338pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 10.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [62]
+<figures/activity/uc_1_2.pdf, id=2348, 1281.82881pt x 808.94218pt>
+File: figures/activity/uc_1_2.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_2.pdf>
+Package pdftex.def Info: figures/activity/uc_1_2.pdf  used on input line 14.
+(pdftex.def)             Requested size: 344.00558pt x 217.09656pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 17.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [63 <./figures/activity/uc_1_1.pdf>]
+<figures/activity/uc_1_3.pdf, id=2364, 1594.03526pt x 808.94218pt>
+File: figures/activity/uc_1_3.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_3.pdf>
+Package pdftex.def Info: figures/activity/uc_1_3.pdf  used on input line 21.
+(pdftex.def)             Requested size: 344.00002pt x 174.57338pt.
+<figures/activity/uc_1_4.pdf, id=2365, 1594.03526pt x 808.94218pt>
+File: figures/activity/uc_1_4.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_4.pdf>
+Package pdftex.def Info: figures/activity/uc_1_4.pdf  used on input line 28.
+(pdftex.def)             Requested size: 344.00002pt x 174.57338pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 31.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [64 <./figures/activity/uc_1_2.pdf> <./figures/activity/uc_1_3.pdf>]
+<figures/activity/uc_1_5.pdf, id=2391, 1281.82881pt x 808.94218pt>
+File: figures/activity/uc_1_5.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_5.pdf>
+Package pdftex.def Info: figures/activity/uc_1_5.pdf  used on input line 35.
+(pdftex.def)             Requested size: 344.00558pt x 217.09656pt.
+<figures/activity/uc_1_6.pdf, id=2392, 1594.03526pt x 808.94218pt>
+File: figures/activity/uc_1_6.pdf Graphic file (type pdf)
+<use figures/activity/uc_1_6.pdf>
+Package pdftex.def Info: figures/activity/uc_1_6.pdf  used on input line 42.
+(pdftex.def)             Requested size: 344.00002pt x 174.57338pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 45.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [65 <./figures/activity/uc_1_4.pdf> <./figures/activity/uc_1_5.pdf>]
+<figures/activity/uc_1_7.pdf, id=2419, 1594.03526pt x 808.94218pt>
 File: figures/activity/uc_1_7.pdf Graphic file (type pdf)
 <use figures/activity/uc_1_7.pdf>
 Package pdftex.def Info: figures/activity/uc_1_7.pdf  used on input line 49.
-(pdftex.def)             Requested size: 344.005pt x 174.57338pt.
-<figures/activity/uc_1_8.pdf, id=2506, 1288.815pt x 807.97856pt>
+(pdftex.def)             Requested size: 344.00002pt x 174.57338pt.
+<figures/activity/uc_1_8.pdf, id=2420, 1288.815pt x 807.97856pt>
 File: figures/activity/uc_1_8.pdf Graphic file (type pdf)
 <use figures/activity/uc_1_8.pdf>
 Package pdftex.def Info: figures/activity/uc_1_8.pdf  used on input line 56.
-(pdftex.def)             Requested size: 344.005pt x 215.66672pt.
+(pdftex.def)             Requested size: 344.01224pt x 215.66672pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 59.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [68 <./figures/activity/uc_1_6.pdf> <./figures/activity/uc_1_7.pdf>]
-<figures/activity/uc_2_1.pdf, id=2532, 1147.28625pt x 768.77216pt>
+ [66 <./figures/activity/uc_1_6.pdf> <./figures/activity/uc_1_7.pdf>]
+<figures/activity/uc_2_1.pdf, id=2446, 1147.28625pt x 768.77216pt>
 File: figures/activity/uc_2_1.pdf Graphic file (type pdf)
 <use figures/activity/uc_2_1.pdf>
 Package pdftex.def Info: figures/activity/uc_2_1.pdf  used on input line 63.
-(pdftex.def)             Requested size: 344.005pt x 230.50438pt.
+(pdftex.def)             Requested size: 343.99596pt x 230.50438pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 66.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [69 <./figures/activity/uc_1_8.pdf>]
-<figures/activity/uc_2_2.pdf, id=2548, 657.65701pt x 763.7534pt>
+ [67 <./figures/activity/uc_1_8.pdf>]
+<figures/activity/uc_2_2.pdf, id=2462, 657.65701pt x 763.7534pt>
 File: figures/activity/uc_2_2.pdf Graphic file (type pdf)
 <use figures/activity/uc_2_2.pdf>
 Package pdftex.def Info: figures/activity/uc_2_2.pdf  used on input line 70.
-(pdftex.def)             Requested size: 344.005pt x 399.5198pt.
+(pdftex.def)             Requested size: 344.02072pt x 399.5198pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 73.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [70 <./figures/activity/uc_2_1.pdf>]
-<figures/activity/uc_2_3.pdf, id=2620, 533.89465pt x 1102.1175pt>
+ [68 <./figures/activity/uc_2_1.pdf>]
+<figures/activity/uc_2_3.pdf, id=2533, 533.89465pt x 1102.1175pt>
 File: figures/activity/uc_2_3.pdf Graphic file (type pdf)
 <use figures/activity/uc_2_3.pdf>
 Package pdftex.def Info: figures/activity/uc_2_3.pdf  used on input line 77.
-(pdftex.def)             Requested size: 344.005pt x 710.14563pt.
+(pdftex.def)             Requested size: 202.18146pt x 417.36275pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 80.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [71 <./figures/activity/uc_2_2.pdf>]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 80.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [72]
-Overfull \vbox (214.04924pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 80.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[73 <./figures/activity/uc_2_3.pdf>]
-<figures/activity/uc_2_4.pdf, id=2748, 457.71pt x 463.7325pt>
+ [69 <./figures/activity/uc_2_2.pdf>]
+<figures/activity/uc_2_4.pdf, id=2588, 457.71pt x 463.7325pt>
 File: figures/activity/uc_2_4.pdf Graphic file (type pdf)
 <use figures/activity/uc_2_4.pdf>
 Package pdftex.def Info: figures/activity/uc_2_4.pdf  used on input line 84.
-(pdftex.def)             Requested size: 344.005pt x 348.54149pt.
-<figures/activity/uc_2_5.pdf, id=2749, 457.71pt x 463.7325pt>
+(pdftex.def)             Requested size: 344.01498pt x 348.54149pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 87.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [70 <./figures/activity/uc_2_3.pdf>]
+<figures/activity/uc_2_5.pdf, id=2657, 457.71pt x 463.7325pt>
 File: figures/activity/uc_2_5.pdf Graphic file (type pdf)
 <use figures/activity/uc_2_5.pdf>
 Package pdftex.def Info: figures/activity/uc_2_5.pdf  used on input line 91.
-(pdftex.def)             Requested size: 344.005pt x 348.54149pt.
+(pdftex.def)             Requested size: 344.01498pt x 348.54149pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 94.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [74 <./figures/activity/uc_2_4.pdf>]
-<figures/activity/uc_3_1.pdf, id=2771, 1799.72375pt x 926.86278pt>
+ [71 <./figures/activity/uc_2_4.pdf>]
+<figures/activity/uc_3_1.pdf, id=2680, 1799.72375pt x 926.86278pt>
 File: figures/activity/uc_3_1.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_1.pdf>
 Package pdftex.def Info: figures/activity/uc_3_1.pdf  used on input line 98.
-(pdftex.def)             Requested size: 344.005pt x 177.15231pt.
+(pdftex.def)             Requested size: 343.98322pt x 177.15231pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 101.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[75 <./figures/activity/uc_2_5.pdf>]
-<figures/activity/uc_3_2.pdf, id=2793, 1486.55376pt x 965.70786pt>
+ [72 <./figures/activity/uc_2_5.pdf>]
+<figures/activity/uc_3_2.pdf, id=2702, 1486.55376pt x 965.70786pt>
 File: figures/activity/uc_3_2.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_2.pdf>
 Package pdftex.def Info: figures/activity/uc_3_2.pdf  used on input line 105.
-(pdftex.def)             Requested size: 344.005pt x 223.46379pt.
-<figures/activity/uc_3_3.pdf, id=2794, 1830.84pt x 746.18777pt>
+(pdftex.def)             Requested size: 343.987pt x 223.46379pt.
+<figures/activity/uc_3_3.pdf, id=2703, 1830.84pt x 746.18777pt>
 File: figures/activity/uc_3_3.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_3.pdf>
 Package pdftex.def Info: figures/activity/uc_3_3.pdf  used on input line 112.
-(pdftex.def)             Requested size: 344.005pt x 140.20589pt.
+(pdftex.def)             Requested size: 344.00801pt x 140.20589pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 115.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [76 <./figures/activity/uc_3_1.pdf> <./figures/activity/uc_3_2.pdf>]
-<figures/activity/uc_3_4.pdf, id=2911, 1365.1pt x 892.53452pt>
+ [73 <./figures/activity/uc_3_1.pdf> <./figures/activity/uc_3_2.pdf>]
+<figures/activity/uc_3_4.pdf, id=2819, 1365.1pt x 892.53452pt>
 File: figures/activity/uc_3_4.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_4.pdf>
 Package pdftex.def Info: figures/activity/uc_3_4.pdf  used on input line 119.
-(pdftex.def)             Requested size: 344.005pt x 224.91716pt.
-<figures/activity/uc_3_5.pdf, id=2912, 1563.8425pt x 682.95152pt>
+(pdftex.def)             Requested size: 344.00285pt x 224.91716pt.
+<figures/activity/uc_3_5.pdf, id=2820, 1563.8425pt x 682.95152pt>
 File: figures/activity/uc_3_5.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_5.pdf>
 Package pdftex.def Info: figures/activity/uc_3_5.pdf  used on input line 126.
-(pdftex.def)             Requested size: 344.005pt x 150.22894pt.
+(pdftex.def)             Requested size: 343.99869pt x 150.22894pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 129.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [77 <./figures/activity/uc_3_3.pdf> <./figures/activity/uc_3_4.pdf>]
-<figures/activity/uc_3_6.pdf, id=3014, 1192.455pt x 782.32277pt>
+ [74 <./figures/activity/uc_3_3.pdf> <./figures/activity/uc_3_4.pdf>]
+<figures/activity/uc_3_6.pdf, id=2922, 1192.455pt x 782.32277pt>
 File: figures/activity/uc_3_6.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_6.pdf>
 Package pdftex.def Info: figures/activity/uc_3_6.pdf  used on input line 133.
-(pdftex.def)             Requested size: 344.005pt x 225.68599pt.
-<figures/activity/uc_3_7.pdf, id=3015, 2124.93875pt x 1042.89626pt>
+(pdftex.def)             Requested size: 344.00175pt x 225.68599pt.
+<figures/activity/uc_3_7.pdf, id=2923, 2124.93875pt x 1042.89626pt>
 File: figures/activity/uc_3_7.pdf Graphic file (type pdf)
 <use figures/activity/uc_3_7.pdf>
 Package pdftex.def Info: figures/activity/uc_3_7.pdf  used on input line 140.
-(pdftex.def)             Requested size: 344.005pt x 168.82414pt.
+(pdftex.def)             Requested size: 343.98529pt x 168.82414pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 143.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [78 <./figures/activity/uc_3_5.pdf> <./figures/activity/uc_3_6.pdf>]
-<figures/activity/uc_4_1.pdf, id=3110, 328.32663pt x 840.54027pt>
+ [75 <./figures/activity/uc_3_5.pdf> <./figures/activity/uc_3_6.pdf>]
+<figures/activity/uc_4_1.pdf, id=3018, 328.32663pt x 840.54027pt>
 File: figures/activity/uc_4_1.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_1.pdf>
 Package pdftex.def Info: figures/activity/uc_4_1.pdf  used on input line 147.
-(pdftex.def)             Requested size: 344.005pt x 880.70796pt.
+(pdftex.def)             Requested size: 163.02567pt x 417.35768pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 150.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [79 <./figures/activity/uc_3_7.pdf>]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 150.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [80]
-Overfull \vbox (386.07788pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 150.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[81 <./figures/activity/uc_4_1.pdf>]
-<figures/activity/uc_4_2.pdf, id=3234, 361.7515pt x 578.56152pt>
+ [76 <./figures/activity/uc_3_7.pdf>]
+<figures/activity/uc_4_2.pdf, id=3091, 361.7515pt x 578.56152pt>
 File: figures/activity/uc_4_2.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_2.pdf>
 Package pdftex.def Info: figures/activity/uc_4_2.pdf  used on input line 154.
-(pdftex.def)             Requested size: 344.005pt x 550.17767pt.
+(pdftex.def)             Requested size: 260.96869pt x 417.37616pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 157.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [82]
-Overfull \vbox (54.08128pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 157.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[83 <./figures/activity/uc_4_2.pdf>]
-<figures/activity/uc_4_3.pdf, id=3282, 277.3361pt x 813.43903pt>
+ [77 <./figures/activity/uc_4_1.pdf>]
+<figures/activity/uc_4_3.pdf, id=3139, 277.3361pt x 813.43903pt>
 File: figures/activity/uc_4_3.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_3.pdf>
 Package pdftex.def Info: figures/activity/uc_4_3.pdf  used on input line 161.
-(pdftex.def)             Requested size: 344.005pt x 1009.06358pt.
+(pdftex.def)             Requested size: 142.29858pt x 417.36806pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 164.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [84]
-Overfull \vbox (514.4335pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 164.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[85 <./figures/activity/uc_4_3.pdf>]
-<figures/activity/uc_4_4.pdf, id=3328, 307.549pt x 677.93277pt>
+ [78 <./figures/activity/uc_4_2.pdf>]
+<figures/activity/uc_4_4.pdf, id=3181, 307.549pt x 677.93277pt>
 File: figures/activity/uc_4_4.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_4.pdf>
 Package pdftex.def Info: figures/activity/uc_4_4.pdf  used on input line 168.
-(pdftex.def)             Requested size: 344.005pt x 758.32784pt.
+(pdftex.def)             Requested size: 189.34094pt x 417.36581pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 171.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [86]
-Overfull \vbox (262.23145pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 171.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[87 <./figures/activity/uc_4_4.pdf>]
-<figures/activity/uc_4_5.pdf, id=3373, 391.4625pt x 673.55638pt>
+ [79 <./figures/activity/uc_4_3.pdf>]
+<figures/activity/uc_4_5.pdf, id=3222, 391.4625pt x 673.55638pt>
 File: figures/activity/uc_4_5.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_5.pdf>
 Package pdftex.def Info: figures/activity/uc_4_5.pdf  used on input line 175.
-(pdftex.def)             Requested size: 344.005pt x 591.9298pt.
+(pdftex.def)             Requested size: 242.56685pt x 417.36426pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 178.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [88]
-Overfull \vbox (95.8334pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 178.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[89 <./figures/activity/uc_4_5.pdf>]
-<figures/activity/uc_4_6.pdf, id=3400, 406.3983pt x 941.43718pt>
+ [80 <./figures/activity/uc_4_4.pdf>]
+<figures/activity/uc_4_6.pdf, id=3262, 406.3983pt x 941.43718pt>
 File: figures/activity/uc_4_6.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_6.pdf>
 Package pdftex.def Info: figures/activity/uc_4_6.pdf  used on input line 182.
-(pdftex.def)             Requested size: 344.005pt x 796.93576pt.
+(pdftex.def)             Requested size: 180.16765pt x 417.36523pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 185.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [90]
-Overfull \vbox (300.83937pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 185.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[91 <./figures/activity/uc_4_6.pdf>]
-<figures/activity/uc_4_7.pdf, id=3426, 377.49028pt x 609.23605pt>
+ [81 <./figures/activity/uc_4_5.pdf>]
+<figures/activity/uc_4_7.pdf, id=3283, 377.49028pt x 609.23605pt>
 File: figures/activity/uc_4_7.pdf Graphic file (type pdf)
 <use figures/activity/uc_4_7.pdf>
 Package pdftex.def Info: figures/activity/uc_4_7.pdf  used on input line 189.
-(pdftex.def)             Requested size: 344.005pt x 555.22375pt.
+(pdftex.def)             Requested size: 258.60231pt x 417.36137pt.
 ) (../sub2/sections/2-sequence-diagram.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 2.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[92]
-Overfull \vbox (59.12737pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 2.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[93 <./figures/activity/uc_4_7.pdf>]
-<figures/sequence/uc_1_1.pdf, id=3452, 710.655pt x 797.86081pt>
+ [82 <./figures/activity/uc_4_6.pdf>]
+<figures/sequence/uc_1_1.pdf, id=3304, 710.655pt x 797.86081pt>
 File: figures/sequence/uc_1_1.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_1.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_1.pdf  used on input line 7.
-(pdftex.def)             Requested size: 344.005pt x 386.23157pt.
-<figures/sequence/uc_1_2.pdf, id=3453, 812.07388pt x 827.00969pt>
+(pdftex.def)             Requested size: 344.01663pt x 386.23157pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 10.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [83 <./figures/activity/uc_4_7.pdf>]
+<figures/sequence/uc_1_2.pdf, id=3326, 812.07388pt x 827.00969pt>
 File: figures/sequence/uc_1_2.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_2.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_2.pdf  used on input line 14.
-(pdftex.def)             Requested size: 344.005pt x 350.33244pt.
+(pdftex.def)             Requested size: 344.00543pt x 350.33244pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 17.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [94 <./figures/sequence/uc_1_1.pdf>]
-<figures/sequence/uc_1_3.pdf, id=3470, 710.655pt x 797.86081pt>
+ [84 <./figures/sequence/uc_1_1.pdf>]
+<figures/sequence/uc_1_3.pdf, id=3342, 710.655pt x 797.86081pt>
 File: figures/sequence/uc_1_3.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_3.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_3.pdf  used on input line 21.
-(pdftex.def)             Requested size: 344.005pt x 386.23157pt.
+(pdftex.def)             Requested size: 344.01663pt x 386.23157pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 24.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[95 <./figures/sequence/uc_1_2.pdf>]
-<figures/sequence/uc_1_4.pdf, id=3486, 710.655pt x 797.86081pt>
+ [85 <./figures/sequence/uc_1_2.pdf>]
+<figures/sequence/uc_1_4.pdf, id=3358, 710.655pt x 797.86081pt>
 File: figures/sequence/uc_1_4.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_4.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_4.pdf  used on input line 28.
-(pdftex.def)             Requested size: 344.005pt x 386.23157pt.
+(pdftex.def)             Requested size: 344.01663pt x 386.23157pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 31.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [96 <./figures/sequence/uc_1_3.pdf>]
-<figures/sequence/uc_1_5.pdf, id=3502, 696.68275pt x 442.53331pt>
+ [86 <./figures/sequence/uc_1_3.pdf>]
+<figures/sequence/uc_1_5.pdf, id=3374, 696.68275pt x 442.53331pt>
 File: figures/sequence/uc_1_5.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_5.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_5.pdf  used on input line 35.
-(pdftex.def)             Requested size: 344.005pt x 218.51784pt.
+(pdftex.def)             Requested size: 344.0139pt x 218.51784pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 38.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[97 <./figures/sequence/uc_1_4.pdf>]
-<figures/sequence/uc_1_6.pdf, id=3518, 876.1533pt x 1137.28882pt>
+ [87 <./figures/sequence/uc_1_4.pdf>]
+<figures/sequence/uc_1_6.pdf, id=3390, 876.1533pt x 1137.28882pt>
 File: figures/sequence/uc_1_6.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_6.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_6.pdf  used on input line 42.
-(pdftex.def)             Requested size: 344.005pt x 446.54303pt.
+(pdftex.def)             Requested size: 321.52458pt x 417.35426pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 45.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [98 <./figures/sequence/uc_1_5.pdf>]
-<figures/sequence/uc_1_7.pdf, id=3534, 1108.14pt x 1035.87pt>
+ [88 <./figures/sequence/uc_1_5.pdf>]
+<figures/sequence/uc_1_7.pdf, id=3406, 1108.14pt x 1035.87pt>
 File: figures/sequence/uc_1_7.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_7.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_7.pdf  used on input line 49.
-(pdftex.def)             Requested size: 344.005pt x 321.55894pt.
+(pdftex.def)             Requested size: 343.9933pt x 321.55894pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 52.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[99 <./figures/sequence/uc_1_6.pdf>]
-<figures/sequence/uc_1_8.pdf, id=3550, 884.34387pt x 566.115pt>
+ [89 <./figures/sequence/uc_1_6.pdf>]
+<figures/sequence/uc_1_8.pdf, id=3423, 884.34387pt x 566.115pt>
 File: figures/sequence/uc_1_8.pdf Graphic file (type pdf)
 <use figures/sequence/uc_1_8.pdf>
 Package pdftex.def Info: figures/sequence/uc_1_8.pdf  used on input line 56.
-(pdftex.def)             Requested size: 344.005pt x 220.22247pt.
+(pdftex.def)             Requested size: 344.01561pt x 220.22247pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 59.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [100 <./figures/sequence/uc_1_7.pdf>]
-<figures/sequence/uc_2_1.pdf, id=3567, 1228.59pt x 1212.53pt>
+ [90 <./figures/sequence/uc_1_7.pdf>]
+<figures/sequence/uc_2_1.pdf, id=3439, 1228.59pt x 1212.53pt>
 File: figures/sequence/uc_2_1.pdf Graphic file (type pdf)
 <use figures/sequence/uc_2_1.pdf>
 Package pdftex.def Info: figures/sequence/uc_2_1.pdf  used on input line 63.
-(pdftex.def)             Requested size: 344.005pt x 339.50609pt.
+(pdftex.def)             Requested size: 344.00285pt x 339.50609pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 66.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[101 <./figures/sequence/uc_1_8.pdf>]
-<figures/sequence/uc_2_2.pdf, id=3583, 791.35652pt x 923.24924pt>
+ [91 <./figures/sequence/uc_1_8.pdf>]
+<figures/sequence/uc_2_2.pdf, id=3455, 791.35652pt x 923.24924pt>
 File: figures/sequence/uc_2_2.pdf Graphic file (type pdf)
 <use figures/sequence/uc_2_2.pdf>
 Package pdftex.def Info: figures/sequence/uc_2_2.pdf  used on input line 70.
-(pdftex.def)             Requested size: 344.005pt x 401.34251pt.
+(pdftex.def)             Requested size: 344.00787pt x 401.34251pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 73.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [102 <./figures/sequence/uc_2_1.pdf>]
-<figures/sequence/uc_2_3.pdf, id=3642, 812.1341pt x 1084.05pt>
+ [92 <./figures/sequence/uc_2_1.pdf>]
+<figures/sequence/uc_2_3.pdf, id=3514, 812.1341pt x 1084.05pt>
 File: figures/sequence/uc_2_3.pdf Graphic file (type pdf)
 <use figures/sequence/uc_2_3.pdf>
 Package pdftex.def Info: figures/sequence/uc_2_3.pdf  used on input line 77.
-(pdftex.def)             Requested size: 344.005pt x 459.18509pt.
+(pdftex.def)             Requested size: 312.6664pt x 417.35228pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 80.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[103 <./figures/sequence/uc_2_2.pdf>]
-<figures/sequence/uc_2_4.pdf, id=3690, 460.6008pt x 581.2917pt>
+ [93 <./figures/sequence/uc_2_2.pdf>]
+<figures/sequence/uc_2_4.pdf, id=3562, 460.6008pt x 581.2917pt>
 File: figures/sequence/uc_2_4.pdf Graphic file (type pdf)
 <use figures/sequence/uc_2_4.pdf>
 Package pdftex.def Info: figures/sequence/uc_2_4.pdf  used on input line 84.
-(pdftex.def)             Requested size: 344.005pt x 434.1494pt.
+(pdftex.def)             Requested size: 330.70459pt x 417.35889pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 87.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [104 <./figures/sequence/uc_2_3.pdf>]
-<figures/sequence/uc_2_5.pdf, id=3744, 465.65968pt x 545.1567pt>
+ [94 <./figures/sequence/uc_2_3.pdf>]
+<figures/sequence/uc_2_5.pdf, id=3616, 465.65968pt x 545.1567pt>
 File: figures/sequence/uc_2_5.pdf Graphic file (type pdf)
 <use figures/sequence/uc_2_5.pdf>
 Package pdftex.def Info: figures/sequence/uc_2_5.pdf  used on input line 91.
-(pdftex.def)             Requested size: 344.005pt x 402.72752pt.
+(pdftex.def)             Requested size: 344.00012pt x 402.72752pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 94.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[105 <./figures/sequence/uc_2_4.pdf>]
-<figures/sequence/uc_3_1.pdf, id=3765, 854.0909pt x 1310.8975pt>
+ [95 <./figures/sequence/uc_2_4.pdf>]
+<figures/sequence/uc_3_1.pdf, id=3638, 854.0909pt x 1310.8975pt>
 File: figures/sequence/uc_3_1.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_1.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_1.pdf  used on input line 98.
-(pdftex.def)             Requested size: 344.005pt x 528.01021pt.
+(pdftex.def)             Requested size: 271.9202pt x 417.35548pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 101.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [106 <./figures/sequence/uc_2_5.pdf>]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 101.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[107]
-Overfull \vbox (31.91382pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 101.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[108 <./figures/sequence/uc_3_1.pdf>]
-<figures/sequence/uc_3_2.pdf, id=3851, 959.38423pt x 1048.91875pt>
+ [96 <./figures/sequence/uc_2_5.pdf>]
+<figures/sequence/uc_3_2.pdf, id=3654, 959.38423pt x 1048.91875pt>
 File: figures/sequence/uc_3_2.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_2.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_2.pdf  used on input line 105.
-(pdftex.def)             Requested size: 344.005pt x 376.10597pt.
-<figures/sequence/uc_3_3.pdf, id=3852, 644.50784pt x 1183.42125pt>
+(pdftex.def)             Requested size: 344.00198pt x 376.10597pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 108.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [97 <./figures/sequence/uc_3_1.pdf>]
+<figures/sequence/uc_3_3.pdf, id=3719, 644.50784pt x 1183.42125pt>
 File: figures/sequence/uc_3_3.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_3.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_3.pdf  used on input line 112.
-(pdftex.def)             Requested size: 344.005pt x 631.65244pt.
+(pdftex.def)             Requested size: 227.2923pt x 417.34566pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 115.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [109 <./figures/sequence/uc_3_2.pdf>]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 115.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[110]
-Overfull \vbox (135.55605pt too high) has occurred while \output is active []
-
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 115.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[111 <./figures/sequence/uc_3_3.pdf>]
-<figures/sequence/uc_3_4.pdf, id=3982, 1044.90375pt x 1473.505pt>
+ [98 <./figures/sequence/uc_3_2.pdf>]
+<figures/sequence/uc_3_4.pdf, id=3781, 1044.90375pt x 1473.505pt>
 File: figures/sequence/uc_3_4.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_4.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_4.pdf  used on input line 119.
-(pdftex.def)             Requested size: 344.005pt x 485.11148pt.
-<figures/sequence/uc_3_5.pdf, id=3983, 1151.30125pt x 1193.45876pt>
+(pdftex.def)             Requested size: 295.95117pt x 417.34517pt.
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 122.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [99 <./figures/sequence/uc_3_3.pdf>]
+<figures/sequence/uc_3_5.pdf, id=3845, 1151.30125pt x 1193.45876pt>
 File: figures/sequence/uc_3_5.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_5.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_5.pdf  used on input line 126.
-(pdftex.def)             Requested size: 344.005pt x 356.60175pt.
+(pdftex.def)             Requested size: 344.00522pt x 356.60175pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 129.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [112 <./figures/sequence/uc_3_4.pdf>]
-<figures/sequence/uc_3_6.pdf, id=4061, 1534.73375pt x 1211.52625pt>
+ [100 <./figures/sequence/uc_3_4.pdf>]
+<figures/sequence/uc_3_6.pdf, id=3922, 1534.73375pt x 1211.52625pt>
 File: figures/sequence/uc_3_6.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_6.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_6.pdf  used on input line 133.
-(pdftex.def)             Requested size: 344.005pt x 271.5464pt.
+(pdftex.def)             Requested size: 343.98878pt x 271.5464pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 136.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[113 <./figures/sequence/uc_3_5.pdf>]
-<figures/sequence/uc_3_7.pdf, id=4129, 1573.88pt x 1535.7375pt>
+ [101 <./figures/sequence/uc_3_5.pdf>]
+<figures/sequence/uc_3_7.pdf, id=3991, 1573.88pt x 1535.7375pt>
 File: figures/sequence/uc_3_7.pdf Graphic file (type pdf)
 <use figures/sequence/uc_3_7.pdf>
 Package pdftex.def Info: figures/sequence/uc_3_7.pdf  used on input line 140.
-(pdftex.def)             Requested size: 344.005pt x 335.66055pt.
+(pdftex.def)             Requested size: 343.99722pt x 335.66055pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 143.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [114 <./figures/sequence/uc_3_6.pdf>]
-<figures/sequence/uc_4_1.pdf, id=4203, 760.13986pt x 662.17389pt>
+ [102 <./figures/sequence/uc_3_6.pdf>]
+<figures/sequence/uc_4_1.pdf, id=4065, 760.13986pt x 662.17389pt>
 File: figures/sequence/uc_4_1.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_1.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_1.pdf  used on input line 147.
-(pdftex.def)             Requested size: 344.005pt x 299.67296pt.
+(pdftex.def)             Requested size: 344.00836pt x 299.67296pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 150.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[115 <./figures/sequence/uc_3_7.pdf>]
-<figures/sequence/uc_4_2.pdf, id=4287, 723.10153pt x 648.62326pt>
+ [103 <./figures/sequence/uc_3_7.pdf>]
+<figures/sequence/uc_4_2.pdf, id=4149, 723.10153pt x 648.62326pt>
 File: figures/sequence/uc_4_2.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_2.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_2.pdf  used on input line 154.
-(pdftex.def)             Requested size: 344.005pt x 308.57431pt.
+(pdftex.def)             Requested size: 344.00641pt x 308.57431pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 157.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [116 <./figures/sequence/uc_4_1.pdf>]
-<figures/sequence/uc_4_3.pdf, id=4330, 723.10153pt x 644.10638pt>
+ [104 <./figures/sequence/uc_4_1.pdf>]
+<figures/sequence/uc_4_3.pdf, id=4192, 723.10153pt x 644.10638pt>
 File: figures/sequence/uc_4_3.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_3.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_3.pdf  used on input line 161.
-(pdftex.def)             Requested size: 344.005pt x 306.42546pt.
+(pdftex.def)             Requested size: 344.00641pt x 306.42546pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 164.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[117 <./figures/sequence/uc_4_2.pdf>]
-<figures/sequence/uc_4_4.pdf, id=4377, 741.6709pt x 753.81625pt>
+ [105 <./figures/sequence/uc_4_2.pdf>]
+<figures/sequence/uc_4_4.pdf, id=4239, 741.6709pt x 753.81625pt>
 File: figures/sequence/uc_4_4.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_4.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_4.pdf  used on input line 168.
-(pdftex.def)             Requested size: 344.005pt x 349.63527pt.
+(pdftex.def)             Requested size: 344.002pt x 349.63527pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 171.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [118 <./figures/sequence/uc_4_3.pdf>]
-<figures/sequence/uc_4_5.pdf, id=4425, 646.33469pt x 403.5075pt>
+ [106 <./figures/sequence/uc_4_3.pdf>]
+<figures/sequence/uc_4_5.pdf, id=4286, 646.33469pt x 403.5075pt>
 File: figures/sequence/uc_4_5.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_5.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_5.pdf  used on input line 175.
-(pdftex.def)             Requested size: 344.005pt x 214.7692pt.
+(pdftex.def)             Requested size: 344.01537pt x 214.7692pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 178.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[119 <./figures/sequence/uc_4_4.pdf>]
-<figures/sequence/uc_4_6.pdf, id=4479, 652.35718pt x 797.86081pt>
+ [107 <./figures/sequence/uc_4_4.pdf>]
+<figures/sequence/uc_4_6.pdf, id=4341, 652.35718pt x 797.86081pt>
 File: figures/sequence/uc_4_6.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_6.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_6.pdf  used on input line 182.
-(pdftex.def)             Requested size: 344.005pt x 420.7337pt.
+(pdftex.def)             Requested size: 341.24837pt x 417.3614pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 185.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [120 <./figures/sequence/uc_4_5.pdf>]
-<figures/sequence/uc_4_7.pdf, id=4495, 400.37581pt x 272.93968pt>
+ [108 <./figures/sequence/uc_4_5.pdf>]
+<figures/sequence/uc_4_7.pdf, id=4357, 400.37581pt x 272.93968pt>
 File: figures/sequence/uc_4_7.pdf Graphic file (type pdf)
 <use figures/sequence/uc_4_7.pdf>
 Package pdftex.def Info: figures/sequence/uc_4_7.pdf  used on input line 189.
-(pdftex.def)             Requested size: 344.005pt x 234.52779pt.
-)
-(../sub2/sections/3-state-chart-diagram.tex
+(pdftex.def)             Requested size: 344.02934pt x 234.52779pt.
+) (../sub2/sections/3-state-chart-diagram.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 2.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [121 <./figures/sequence/uc_4_6.pdf>]
-<figures/state/st_1.pdf, id=4511, 753.77606pt x 566.115pt>
+ [109 <./figures/sequence/uc_4_6.pdf>]
+<figures/state/st_1.pdf, id=4373, 753.77606pt x 566.115pt>
 File: figures/state/st_1.pdf Graphic file (type pdf)
 <use figures/state/st_1.pdf>
 Package pdftex.def Info: figures/state/st_1.pdf  used on input line 7.
@@ -2440,8 +2090,8 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 10.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [122 <./figures/sequence/uc_4_7.pdf>]
-<figures/state/st_2.pdf, id=4527, 919.51526pt x 493.845pt>
+ [110 <./figures/sequence/uc_4_7.pdf>]
+<figures/state/st_2.pdf, id=4389, 919.51526pt x 493.845pt>
 File: figures/state/st_2.pdf Graphic file (type pdf)
 <use figures/state/st_2.pdf>
 Package pdftex.def Info: figures/state/st_2.pdf  used on input line 14.
@@ -2450,13 +2100,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 17.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [123 <./figures/state/st_1.pdf>]
-<figures/state/st_3.pdf, id=4543, 536.0025pt x 174.6525pt>
+ [111 <./figures/state/st_1.pdf>]
+<figures/state/st_3.pdf, id=4405, 536.0025pt x 174.6525pt>
 File: figures/state/st_3.pdf Graphic file (type pdf)
 <use figures/state/st_3.pdf>
 Package pdftex.def Info: figures/state/st_3.pdf  used on input line 21.
 (pdftex.def)             Requested size: 344.005pt x 112.09167pt.
-<figures/state/st_4.png, id=4544, 2374.8725pt x 3127.685pt>
+<figures/state/st_4.png, id=4406, 2374.8725pt x 3127.685pt>
 File: figures/state/st_4.png Graphic file (type png)
 <use figures/state/st_4.png>
 Package pdftex.def Info: figures/state/st_4.png  used on input line 28.
@@ -2465,21 +2115,19 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 31.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[124 <./figures/state/st_2.pdf> <./figures/state/st_3.pdf>]
-<figures/state/st_5.png, id=4571, 2404.985pt x 2001.4775pt>
+ [112 <./figures/state/st_2.pdf> <./figures/state/st_3.pdf>]
+<figures/state/st_5.png, id=4432, 2404.985pt x 2001.4775pt>
 File: figures/state/st_5.png Graphic file (type png)
 <use figures/state/st_5.png>
 Package pdftex.def Info: figures/state/st_5.png  used on input line 35.
 (pdftex.def)             Requested size: 344.005pt x 286.28241pt.
-)
-(../sub2/sections/4-ui-mockup.tex
+) (../sub2/sections/4-ui-mockup.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 2.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [125 <./figures/state/st_4.png>]
-<mockups//ui_1.png, id=4579, 1445.4pt x 704.6325pt>
+ [113 <./figures/state/st_4.png>]
+<mockups//ui_1.png, id=4441, 1445.4pt x 704.6325pt>
 File: mockups//ui_1.png Graphic file (type png)
 <use mockups//ui_1.png>
 Package pdftex.def Info: mockups//ui_1.png  used on input line 7.
@@ -2488,13 +2136,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 9.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [126 <./figures/state/st_5.png>]
-<mockups//ui_2.png, id=4587, 1445.4pt x 704.6325pt>
+ [114 <./figures/state/st_5.png>]
+<mockups//ui_2.png, id=4449, 1445.4pt x 704.6325pt>
 File: mockups//ui_2.png Graphic file (type png)
 <use mockups//ui_2.png>
 Package pdftex.def Info: mockups//ui_2.png  used on input line 13.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_3.png, id=4588, 1445.4pt x 704.6325pt>
+<mockups//ui_3.png, id=4450, 1445.4pt x 704.6325pt>
 File: mockups//ui_3.png Graphic file (type png)
 <use mockups//ui_3.png>
 Package pdftex.def Info: mockups//ui_3.png  used on input line 19.
@@ -2503,13 +2151,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 21.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [127 <./mockups//ui_1.png> <./mockups//ui_2.png>]
-<mockups//ui_4.png, id=4596, 1445.4pt x 704.6325pt>
+ [115 <./mockups//ui_1.png> <./mockups//ui_2.png>]
+<mockups//ui_4.png, id=4458, 1445.4pt x 704.6325pt>
 File: mockups//ui_4.png Graphic file (type png)
 <use mockups//ui_4.png>
 Package pdftex.def Info: mockups//ui_4.png  used on input line 25.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_5.png, id=4597, 1445.4pt x 703.87968pt>
+<mockups//ui_5.png, id=4459, 1445.4pt x 703.87968pt>
 File: mockups//ui_5.png Graphic file (type png)
 <use mockups//ui_5.png>
 Package pdftex.def Info: mockups//ui_5.png  used on input line 31.
@@ -2518,13 +2166,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 33.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [128 <./mockups//ui_3.png> <./mockups//ui_4.png>]
-<mockups//ui_6.png, id=4605, 1445.4pt x 703.87968pt>
+ [116 <./mockups//ui_3.png> <./mockups//ui_4.png>]
+<mockups//ui_6.png, id=4467, 1445.4pt x 703.87968pt>
 File: mockups//ui_6.png Graphic file (type png)
 <use mockups//ui_6.png>
 Package pdftex.def Info: mockups//ui_6.png  used on input line 37.
 (pdftex.def)             Requested size: 387.00153pt x 188.46048pt.
-<mockups//ui_7.png, id=4606, 1445.4pt x 704.6325pt>
+<mockups//ui_7.png, id=4468, 1445.4pt x 704.6325pt>
 File: mockups//ui_7.png Graphic file (type png)
 <use mockups//ui_7.png>
 Package pdftex.def Info: mockups//ui_7.png  used on input line 43.
@@ -2533,13 +2181,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 45.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [129 <./mockups//ui_5.png> <./mockups//ui_6.png>]
-<mockups//ui_8.png, id=4614, 1445.4pt x 704.6325pt>
+ [117 <./mockups//ui_5.png> <./mockups//ui_6.png>]
+<mockups//ui_8.png, id=4476, 1445.4pt x 704.6325pt>
 File: mockups//ui_8.png Graphic file (type png)
 <use mockups//ui_8.png>
 Package pdftex.def Info: mockups//ui_8.png  used on input line 49.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_9.png, id=4615, 1445.4pt x 704.6325pt>
+<mockups//ui_9.png, id=4477, 1445.4pt x 704.6325pt>
 File: mockups//ui_9.png Graphic file (type png)
 <use mockups//ui_9.png>
 Package pdftex.def Info: mockups//ui_9.png  used on input line 55.
@@ -2548,13 +2196,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 57.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [130 <./mockups//ui_7.png> <./mockups//ui_8.png>]
-<mockups//ui_10.png, id=4624, 1445.4pt x 704.6325pt>
+ [118 <./mockups//ui_7.png> <./mockups//ui_8.png>]
+<mockups//ui_10.png, id=4485, 1445.4pt x 704.6325pt>
 File: mockups//ui_10.png Graphic file (type png)
 <use mockups//ui_10.png>
 Package pdftex.def Info: mockups//ui_10.png  used on input line 61.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_11.png, id=4625, 1445.4pt x 703.87968pt>
+<mockups//ui_11.png, id=4486, 1445.4pt x 703.87968pt>
 File: mockups//ui_11.png Graphic file (type png)
 <use mockups//ui_11.png>
 Package pdftex.def Info: mockups//ui_11.png  used on input line 67.
@@ -2563,13 +2211,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 69.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [131 <./mockups//ui_9.png> <./mockups//ui_10.png>]
-<mockups//ui_12.png, id=4633, 1445.4pt x 704.6325pt>
+ [119 <./mockups//ui_9.png> <./mockups//ui_10.png>]
+<mockups//ui_12.png, id=4495, 1445.4pt x 704.6325pt>
 File: mockups//ui_12.png Graphic file (type png)
 <use mockups//ui_12.png>
 Package pdftex.def Info: mockups//ui_12.png  used on input line 73.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_13.png, id=4634, 1445.4pt x 704.6325pt>
+<mockups//ui_13.png, id=4496, 1445.4pt x 704.6325pt>
 File: mockups//ui_13.png Graphic file (type png)
 <use mockups//ui_13.png>
 Package pdftex.def Info: mockups//ui_13.png  used on input line 79.
@@ -2578,13 +2226,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 81.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [132 <./mockups//ui_11.png> <./mockups//ui_12.png>]
-<mockups//ui_14.png, id=4642, 1445.4pt x 704.6325pt>
+ [120 <./mockups//ui_11.png> <./mockups//ui_12.png>]
+<mockups//ui_14.png, id=4504, 1445.4pt x 704.6325pt>
 File: mockups//ui_14.png Graphic file (type png)
 <use mockups//ui_14.png>
 Package pdftex.def Info: mockups//ui_14.png  used on input line 85.
 (pdftex.def)             Requested size: 387.00153pt x 188.66205pt.
-<mockups//ui_15.png, id=4643, 1445.4pt x 703.87968pt>
+<mockups//ui_15.png, id=4505, 1445.4pt x 703.87968pt>
 File: mockups//ui_15.png Graphic file (type png)
 <use mockups//ui_15.png>
 Package pdftex.def Info: mockups//ui_15.png  used on input line 91.
@@ -2593,13 +2241,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 93.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [133 <./mockups//ui_13.png> <./mockups//ui_14.png>]
-<mockups//ui_16.png, id=4651, 1445.4pt x 703.87968pt>
+ [121 <./mockups//ui_13.png> <./mockups//ui_14.png>]
+<mockups//ui_16.png, id=4513, 1445.4pt x 703.87968pt>
 File: mockups//ui_16.png Graphic file (type png)
 <use mockups//ui_16.png>
 Package pdftex.def Info: mockups//ui_16.png  used on input line 97.
 (pdftex.def)             Requested size: 387.00153pt x 188.46048pt.
-<mockups//ui_17.png, id=4652, 1445.4pt x 703.12688pt>
+<mockups//ui_17.png, id=4514, 1445.4pt x 703.12688pt>
 File: mockups//ui_17.png Graphic file (type png)
 <use mockups//ui_17.png>
 Package pdftex.def Info: mockups//ui_17.png  used on input line 103.
@@ -2608,13 +2256,13 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 105.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [134 <./mockups//ui_15.png> <./mockups//ui_16.png>]
-<mockups//ui_18.png, id=4660, 1445.4pt x 703.12688pt>
+ [122 <./mockups//ui_15.png> <./mockups//ui_16.png>]
+<mockups//ui_18.png, id=4522, 1445.4pt x 703.12688pt>
 File: mockups//ui_18.png Graphic file (type png)
 <use mockups//ui_18.png>
 Package pdftex.def Info: mockups//ui_18.png  used on input line 109.
 (pdftex.def)             Requested size: 387.00153pt x 188.25893pt.
-<mockups//ui_19.png, id=4661, 1445.4pt x 703.12688pt>
+<mockups//ui_19.png, id=4523, 1445.4pt x 703.12688pt>
 File: mockups//ui_19.png Graphic file (type png)
 <use mockups//ui_19.png>
 Package pdftex.def Info: mockups//ui_19.png  used on input line 115.
@@ -2623,8 +2271,8 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 117.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [135 <./mockups//ui_17.png> <./mockups//ui_18.png>]
-<mockups//ui_20.png, id=4669, 1445.4pt x 703.12688pt>
+ [123 <./mockups//ui_17.png> <./mockups//ui_18.png>]
+<mockups//ui_20.png, id=4531, 1445.4pt x 703.12688pt>
 File: mockups//ui_20.png Graphic file (type png)
 <use mockups//ui_20.png>
 Package pdftex.def Info: mockups//ui_20.png  used on input line 121.
@@ -2634,157 +2282,174 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 4.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [136 <./mockups//ui_19.png> <./mockups//ui_20.png>]
+ [124 <./mockups//ui_19.png> <./mockups//ui_20.png>]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 51.
+Package pdftex.def Info: assets/hcmut.png  used on input line 47.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [137]
-<assets//react-vite.jpg, id=4684, 1927.2pt x 1084.05pt>
+ [125]
+<assets//react-vite.jpg, id=4547, 1927.2pt x 1084.05pt>
 File: assets//react-vite.jpg Graphic file (type jpg)
 <use assets//react-vite.jpg>
-Package pdftex.def Info: assets//react-vite.jpg  used on input line 56.
+Package pdftex.def Info: assets//react-vite.jpg  used on input line 68.
 (pdftex.def)             Requested size: 344.005pt x 193.49954pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 70.
+Package pdftex.def Info: assets/hcmut.png  used on input line 71.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [138 <./assets//react-vite.jpg>]
-<assets//Node.js_logo.svg.png, id=4694, 1284.8pt x 786.94pt>
+ [126]
+<assets//Node.js_logo.svg.png, id=4555, 1284.8pt x 786.94pt>
 File: assets//Node.js_logo.svg.png Graphic file (type png)
 <use assets//Node.js_logo.svg.png>
-Package pdftex.def Info: assets//Node.js_logo.svg.png  used on input line 73.
+Package pdftex.def Info: assets//Node.js_logo.svg.png  used on input line 85.
 (pdftex.def)             Requested size: 150.50424pt x 92.18327pt.
-<assets//express.png, id=4695, 1927.2pt x 891.33pt>
-File: assets//express.png Graphic file (type png)
-<use assets//express.png>
-Package pdftex.def Info: assets//express.png  used on input line 82.
-(pdftex.def)             Requested size: 301.00192pt x 139.20197pt.
-<assets//mongodb.png, id=4696, 198.7425pt x 53.9616pt>
-File: assets//mongodb.png Graphic file (type png)
-<use assets//mongodb.png>
-Package pdftex.def Info: assets//mongodb.png  used on input line 91.
-(pdftex.def)             Requested size: 215.0023pt x 58.3781pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 94.
+Package pdftex.def Info: assets/hcmut.png  used on input line 91.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [139 <./assets//Node.js_logo.svg.png> <./assets//express.png>]
-<assets//docker.png, id=4708, 225.84375pt x 225.84375pt>
+ [127 <./assets//react-vite.jpg> <./assets//Node.js_logo.svg.png>]
+<assets//express.png, id=4567, 1927.2pt x 891.33pt>
+File: assets//express.png Graphic file (type png)
+<use assets//express.png>
+Package pdftex.def Info: assets//express.png  used on input line 94.
+(pdftex.def)             Requested size: 301.00192pt x 139.20197pt.
+<assets//mongodb.png, id=4568, 198.7425pt x 53.9616pt>
+File: assets//mongodb.png Graphic file (type png)
+<use assets//mongodb.png>
+Package pdftex.def Info: assets//mongodb.png  used on input line 103.
+(pdftex.def)             Requested size: 215.0023pt x 58.3781pt.
+<assets//docker.png, id=4569, 225.84375pt x 225.84375pt>
 File: assets//docker.png Graphic file (type png)
 <use assets//docker.png>
-Package pdftex.def Info: assets//docker.png  used on input line 105.
+Package pdftex.def Info: assets//docker.png  used on input line 117.
 (pdftex.def)             Requested size: 150.50424pt x 150.51157pt.
-<assets//githubaction.png, id=4709, 1079.03125pt x 552.0625pt>
-File: assets//githubaction.png Graphic file (type png)
-<use assets//githubaction.png>
-Package pdftex.def Info: assets//githubaction.png  used on input line 117.
-(pdftex.def)             Requested size: 129.00269pt x 66.00035pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 120.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [140 <./assets//mongodb.png> <./assets//docker.png>]
+ [128 <./assets//express.png> <./assets//mongodb.png>]
+<assets//githubaction.png, id=4582, 1079.03125pt x 552.0625pt>
+File: assets//githubaction.png Graphic file (type png)
+<use assets//githubaction.png>
+Package pdftex.def Info: assets//githubaction.png  used on input line 129.
+(pdftex.def)             Requested size: 129.00269pt x 66.00035pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 146.
+Package pdftex.def Info: assets/hcmut.png  used on input line 144.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [141 <./assets//githubaction.png (PNG copy)>]
+ [129 <./assets//docker.png> <./assets//githubaction.png (PNG copy)>]
+Overfull \hbox (61.86017pt too wide) in paragraph at lines 151--152
+[]\T1/cmr/m/n/10.95 Currently, sev-eral crit-i-cal ex-ter-nal in-te-gra-tion points such as HC-MUT_SSO, HC-MUT_DATACORE,
+ []
+
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 178.
+Package pdftex.def Info: assets/hcmut.png  used on input line 164.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [142]
+[130]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 209.
+Package pdftex.def Info: assets/hcmut.png  used on input line 181.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [143])
-(../sub3/sections/2-development-view.tex
+ [131]
+Overfull \hbox (67.79497pt too wide) in paragraph at lines 183--184
+\T1/cmr/m/n/10.95 ID, bat-tery level, and state to a ded-i-cated MQTT topic (e.g., \T1/cmtt/m/n/10.95 campus/parking/zoneA/slot042/state\T1/cmr/m/n/10.95 ). 
+ []
+
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 89.
+Package pdftex.def Info: assets/hcmut.png  used on input line 198.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [144]
+[132]) (../sub3/sections/2-development-view.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 172.
+Package pdftex.def Info: assets/hcmut.png  used on input line 53.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [145]
+ [133]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 227.
+Package pdftex.def Info: assets/hcmut.png  used on input line 62.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [146]
+ [134]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 244.
+Package pdftex.def Info: assets/hcmut.png  used on input line 136.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [147]
+ [135]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 276.
+Package pdftex.def Info: assets/hcmut.png  used on input line 187.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [148]
+ [136]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 305.
+Package pdftex.def Info: assets/hcmut.png  used on input line 258.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [149])
-(../sub3/sections/3-class-diagram.tex
-<../sub3//figures/class-diagram/class-diagram.pdf, id=4815, 2254.34212pt x 1196
-.55026pt>
+ [137]
+Overfull \hbox (7.54768pt too wide) in paragraph at lines 264--265
+[]\T1/cmr/bx/n/10.95 components/: \T1/cmr/m/n/10.95 Reusable, pre-sen-ta-tional com-po-nents (but-tons, in-puts, charts, cards)
+ []
+
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 270.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+[138]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 303.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [139]
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 337.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [140]) (../sub3/sections/3-class-diagram.tex
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 4.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+ [141]
+<../sub3//figures/class-diagram/class-diagram.pdf, id=4715, 2254.34212pt x 1196.55026pt>
 File: ../sub3//figures/class-diagram/class-diagram.pdf Graphic file (type pdf)
 <use ../sub3//figures/class-diagram/class-diagram.pdf>
-Package pdftex.def Info: ../sub3//figures/class-diagram/class-diagram.pdf  used
- on input line 11.
+Package pdftex.def Info: ../sub3//figures/class-diagram/class-diagram.pdf  used on input line 11.
 (pdftex.def)             Requested size: 430.00462pt x 228.22328pt.
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 15.
+Package pdftex.def Info: assets/hcmut.png  used on input line 26.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [150]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 31.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [151 <../sub3//figures/class-diagram/class-diagram.pdf>]
+ [142 <../sub3//figures/class-diagram/class-diagram.pdf>]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 63.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [152]
+ [143]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 103.
+Package pdftex.def Info: assets/hcmut.png  used on input line 104.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [153]
+ [144]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 135.
+Package pdftex.def Info: assets/hcmut.png  used on input line 140.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [154])
-(../sub3/sections/4-method-descriptions.tex
+ [145]) (../sub3/sections/4-method-descriptions.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 36.
+Package pdftex.def Info: assets/hcmut.png  used on input line 51.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [155]
+ [146]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 93.
+Package pdftex.def Info: assets/hcmut.png  used on input line 117.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [156]
+ [147]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 139.
+Package pdftex.def Info: assets/hcmut.png  used on input line 190.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [157]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 210.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [158]
+ [148]
 Overfull \hbox (25.71935pt too wide) in paragraph at lines 227--227
 []|\T1/cmtt/m/n/10 Promise<{totalCapacity: 
  []
@@ -2799,7 +2464,11 @@ Underfull \hbox (badness 1521) in paragraph at lines 227--227
 \T1/cmtt/m/n/10 number, 
  []
 
-
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 231.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+[149]
 Overfull \hbox (51.74077pt too wide) in paragraph at lines 247--247
 []|\T1/cmr/m/n/10 Promise<DailyRevenueReport[]>|  
  []
@@ -2814,11 +2483,7 @@ Underfull \hbox (badness 1521) in paragraph at lines 247--247
 \T1/cmtt/m/n/10 number, 
  []
 
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 251.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[159]
+
 Overfull \hbox (21.08159pt too wide) in paragraph at lines 273--273
 []|\T1/cmr/m/n/10 Promise<SystemConfig[]>|  
  []
@@ -2843,41 +2508,45 @@ Overfull \hbox (2.83604pt too wide) in paragraph at lines 273--273
 []|\T1/cmr/m/n/10 Promise<AuditLog[]>|  
  []
 
-
+File: assets/hcmut.png Graphic file (type png)
+<use assets/hcmut.png>
+Package pdftex.def Info: assets/hcmut.png  used on input line 277.
+(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
+[150]
 Overfull \hbox (9.0012pt too wide) in paragraph at lines 293--293
 []|\T1/cmr/m/n/10 Promise<SystemLog[]>|  
  []
 
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 297.
+Package pdftex.def Info: assets/hcmut.png  used on input line 321.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[160]
+[151]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 347.
+Package pdftex.def Info: assets/hcmut.png  used on input line 368.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [161]
+ [152]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 401.
+Package pdftex.def Info: assets/hcmut.png  used on input line 423.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [162]
+ [153]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 467.
+Package pdftex.def Info: assets/hcmut.png  used on input line 493.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [163]
+ [154]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 541.
+Package pdftex.def Info: assets/hcmut.png  used on input line 567.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [164]) (../sub3/sections/5-test-cases.tex
+ [155]) (../sub3/sections/5-test-cases.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 1.
+Package pdftex.def Info: assets/hcmut.png  used on input line 9.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [165]
+ [156]
 Underfull \hbox (badness 1661) in paragraph at lines 28--28
 []|\T1/cmtt/m/n/10.95 method: 
  []
@@ -2887,11 +2556,7 @@ Underfull \hbox (badness 2173) in paragraph at lines 28--28
 []|\T1/cmtt/m/n/10.95 Bearer 
  []
 
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 32.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[166]
+
 Underfull \hbox (badness 1112) in paragraph at lines 50--50
 []|\T1/cmr/m/n/10.95 Validate that 
  []
@@ -2905,12 +2570,12 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 54.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[167]
+[157]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 79.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [168]
+ [158]
 Underfull \hbox (badness 1661) in paragraph at lines 96--96
 []|\T1/cmtt/m/n/10.95 userId: 
  []
@@ -2919,7 +2584,7 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 126.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[169]
+[159]
 Underfull \hbox (badness 2173) in paragraph at lines 146--146
 []|\T1/cmtt/m/n/10.95 event: 
  []
@@ -2928,88 +2593,58 @@ File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 150.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-[170]
+[160]
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 176.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [171]
+ [161]
+Overfull \hbox (24.75787pt too wide) in paragraph at lines 180--181
+[]\T1/cmr/m/n/10.95 Integration tests for the au-then-ti-ca-tion flow ver-ify the co-or-di-na-tion be-tween the \T1/cmtt/m/n/10.95 AuthService\T1/cmr/m/n/10.95 ,
+ []
+
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
 Package pdftex.def Info: assets/hcmut.png  used on input line 200.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [172]
+[162])
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 244.
+Package pdftex.def Info: assets/hcmut.png  used on input line 172.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [173]
+ [163] (./sections/gen-ai.tex) (./sections/demonstration.tex
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 296.
+Package pdftex.def Info: assets/hcmut.png  used on input line 7.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [174]
+ [164])
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 323.
+Package pdftex.def Info: assets/hcmut.png  used on input line 177.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [175]) (./sections/gen-ai.tex)
-(./sections/demonstration.tex
+ [165] (./sections/contribution.tex)
 File: assets/hcmut.png Graphic file (type png)
 <use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 1.
+Package pdftex.def Info: assets/hcmut.png  used on input line 180.
 (pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [176]
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 30.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [177])
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 176.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
- [178] (./sections/contribution.tex)
-File: assets/hcmut.png Graphic file (type png)
-<use assets/hcmut.png>
-Package pdftex.def Info: assets/hcmut.png  used on input line 179.
-(pdftex.def)             Requested size: 32.17258pt x 22.76219pt.
-
-[179] 
+ [166] 
 enddocument/afterlastpage: lastpage setting LastPage.
 (./main.aux)
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 6FEF7E9C124F648218FD4B081F174239;46968.
+(rerunfilecheck)             Checksum: 9C5F4A58DBBDC340D26540A0A30A0F1F;44348.
  ) 
 Here is how much of TeX's memory you used:
- 39442 strings out of 476034
- 906986 string characters out of 5792864
- 1870388 words of memory out of 6000000
- 58340 multiletter control sequences out of 15000+600000
- 535670 words of font info for 91 fonts, out of 8000000 for 9000
+ 39502 strings out of 476034
+ 908577 string characters out of 5792864
+ 1875388 words of memory out of 6000000
+ 58427 multiletter control sequences out of 15000+600000
+ 535698 words of font info for 91 fonts, out of 8000000 for 9000
  1137 hyphenation exceptions out of 8191
- 102i,26n,104p,725b,735s stack positions out of 10000i,1000n,20000p,200000b,200000s
- </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/public/cm/cmsy10.657pk> 
-</home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1095.600pk>
- </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk
-> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1000.600p
-k> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1200.600
-pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1095.60
-0pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.6
-00pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1200.
-600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx2488
-.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt080
-0.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm10
-00.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1
-200.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm
-1440.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecb
-x1440.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ec
-bx2074.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/e
-cbx1728.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/
-ecbx1200.600pk>
-Output written on main.pdf (188 pages, 57228708 bytes).
+ 102i,26n,104p,896b,743s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/public/cm/cmsy10.657pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1000.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1000.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt1095.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1095.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1095.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1095.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/tcrm1200.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx2488.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ectt0800.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1000.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1200.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm1440.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1440.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx2074.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1728.600pk> </home/culey/.texlive2023/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1200.600pk>
+Output written on main.pdf (174 pages, 57209272 bytes).
 PDF statistics:
- 5995 PDF objects out of 6186 (max. 8388607)
- 727 named destinations out of 1000 (max. 500000)
- 2614 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 5800 PDF objects out of 6186 (max. 8388607)
+ 691 named destinations out of 1000 (max. 500000)
+ 2494 words of extra memory for PDF output out of 10000 (max. 10000000)
 

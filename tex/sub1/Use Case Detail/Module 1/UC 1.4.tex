@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 1.4: Exit Parking for Temporary Visitors} \label{tab:uc1.4} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -29,7 +29,4 @@ Exception Flows &
 \textbf{E1: Temporary Card Lost:} If the visitor loses their temporary card, the flow transfers to UC 1.6 (Temporary Card Lost). The operator verifies information, searches for the entry record via the license plate, invalidates the card, and calculates the fee/surcharge. \par \vspace{0.5em}
 \textbf{E2: Non-standard Exit (Payment Gateway Down or Barrier Error):} If the QR payment system is down or the barrier fails to lift, the flow transfers to UC 1.5 (Manual Controlling) for the Parking Operator to manually open the gate. \\
 \hline
-\end{tabularx}
-\caption{UC 1.4: Exit Parking for Temporary Visitors}
-\label{tab:uc1.4}
-\end{table}
+\end{xltabular}

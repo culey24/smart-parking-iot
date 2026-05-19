@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 1.8: Handle Parking Full State} \label{tab:uc1.8} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -28,7 +28,4 @@ Main Flow &
 Exception Flows & 
 \textbf{E1: Sensor Miscalibration (False Full State):} The system reports ``FULL,'' but the Operator sees empty spaces physically available. The Operator uses a manual override function to correct the slot count and forcefully re-enable the entry gateway. \\
 \hline
-\end{tabularx}
-\caption{UC 1.8: Handle Parking Full State}
-\label{tab:uc1.8}
-\end{table}
+\end{xltabular}

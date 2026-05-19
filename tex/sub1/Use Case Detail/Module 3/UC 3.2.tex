@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 3.2: Pay temporary visitor fee} \label{tab:uc3.2} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -41,7 +41,4 @@ Exception Flows &
 \textbf{E1 - Card Lost/Unreadable:} The system cannot automatically calculate the fee. The flow transfers to UC 1.6 (Handle temporary card lost) for manual penalty processing. \par \vspace{0.5em}
 \textbf{E2 - BKPAY Webhook Delay/Network Issue:} If the transfer is successful on the visitor's phone but the system doesn't receive the webhook, the Operator visually verifies the transaction and uses the ``Manually Override - Force Paid'' function with a recorded note. \\
 \hline
-\end{tabularx}
-\caption{UC 3.2: Pay temporary visitor fee}
-\label{tab:uc3.2}
-\end{table}
+\end{xltabular}

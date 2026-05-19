@@ -1,7 +1,7 @@
-\begin{table}[H]
 \small
 \renewcommand{\arraystretch}{1.4}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\begin{xltabular}{\textwidth}{|>{\raggedright\arraybackslash}p{3.5cm}|>{\RaggedRight\arraybackslash}X|}
+\caption{UC 4.5: Monitor system statistics} \label{tab:uc4.5} \\
 \hline
 \rowcolor{gray!20} \textbf{Field} & \textbf{Details} \\
 \hline
@@ -33,7 +33,4 @@ Exception Flows &
 \textbf{E4: Connection to Central Database is lost:} Display message indicating the connection lost to Central Database. Returns empty lists on affected information. \par \vspace{0.5em}
 \textbf{E5: Connection to host is lost:} Display failsafe page indicating the connection lost to the host. Actor refreshes page to check connection status. \\
 \hline
-\end{tabularx}
-\caption{UC 4.5: Monitor system statistics}
-\label{tab:uc4.5}
-\end{table}
+\end{xltabular}
