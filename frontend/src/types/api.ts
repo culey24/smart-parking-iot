@@ -12,6 +12,7 @@ export interface ParkingRecord {
   vehicleType: string;
   type: 'REGISTERED' | 'TEMPORARY';
   subjectID: string;
+  userRole?: string;
 }
 
 

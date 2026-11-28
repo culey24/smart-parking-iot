@@ -1,5 +1,4 @@
 import type { PlacedDevice } from "@/types/layoutMapping";
-import type { MonitoringData } from "@/types/monitoring";
 
 export interface VehicleAgent {
   id: string;              // sessionId

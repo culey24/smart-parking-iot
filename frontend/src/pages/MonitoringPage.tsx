@@ -459,7 +459,7 @@ export function MonitoringPage() {
         } else {
           fastEnterInflight.current.delete(sessionId);
         }
-      } catch (e: any) { showToast(`❌ Fast #${i + 1} Error: ${e.message}`); fastEnterInflight.current.delete(res?.data?.sessionId); }
+      } catch (e: any) { showToast(`❌ Fast #${i + 1} Error: ${e.message}`); }
       if (fastEnterInflight.current.size === 0 || !fastEnterActive) {
         await enterOne(i + 1);
       }
@@ -497,7 +497,7 @@ export function MonitoringPage() {
       const maxDuration = Math.max(...exitAll.map(() => ANIM_DURATION + 500));
 
       setTimeout(async () => {
-        await Promise.allSettled(exitAll.map(s =>
+        await Promise.allSettled(exitAll.map((s: { sessionId: string; type: string; subjectID: string }) =>
           Promise.all([
             apiCall("POST", "/api/gates/check-out", { sessionId: s.sessionId }),
             s.type === "TEMPORARY" ? apiCall("POST", "/api/cards/return", { tempCardID: s.subjectID }) : Promise.resolve(),
